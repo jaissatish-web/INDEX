@@ -10,7 +10,7 @@ Concept groups: **The Open · Trapped Crowd · Key Lines · Momentum & Confusion
 ## Coverage note (honest status, 11 Dec 2026)
 - The channel had about **1,642 videos** as of 28 Oct 2026 (third-party channel statistics), so the full catalogue is far larger than this first register.
 - This initial register catalogues **79 videos** whose real titles were visible on the public channel page and in search results on 11 Dec 2026. No titles, dates, or view counts were invented; unknown fields are marked "—". Repeated generic titles (daily live sessions) are listed per occurrence with the date/relative time shown by the source.
-- **Status of every row: Catalogued (title only) — transcript not yet read.** Concept group/code below is a first guess from the title and must be confirmed when the transcript is read.
+- **Status: Catalogued (title only) — transcript not yet read**, except where a row says otherwise. Update 2026-12-11: of the TRAP-01 SL-hunting series (rows 7–13, 64–65), 8 videos are members-only (not read; do not attempt access) and 1 public video (row 8) has had its full transcript read. Concept group/code is a first guess from the title unless confirmed by a read transcript.
 - **Batch method to complete enumeration:** (1) enumerate the channel's video list in batches (newest → oldest, ~100 titles per batch) via channel pages/search, adding rows here; (2) teaching/weekly videos first, then evening plans and morning live trades grouped by concept, Q&A/mindset next, crypto/other parked; (3) read transcripts in concept batches (all videos for one concept together) and upgrade row status to "Transcript read" with confirmed concept codes; (4) deduplicate repeats — many daily videos teach the same concept and will merge into one blog.
 
 ## Copyright guardrail
@@ -50,13 +50,13 @@ Titles and facts only. No transcript text, screenshots, thumbnails, or other cop
 | 4 | Master Advanced Analysis: Unlocking the Secret of Flat Opening \| Part-7 | — | — | The Open | OPEN-01 | Catalogued (title only) |
 | 5 | How to Handle Extreme Stock Market Highs & Lows \| Chart Analysis | — | — | Key Lines | KEY-01 | Catalogued (title only) |
 | 6 | How to Analyze session Recap | — | — | Momentum & Confusion | MOM-01 | Catalogued (title only) |
-| 7 | What Happens to the Market When SL Is Hit or Created? | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 8 | The SL Hunting Trap: How Big Money Fuels the Next Big Move! | ~Nov 2026 | 17K | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 9 | RULES OF SL-HUNTING BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 10 | RULES OF SL-HUNTING PART 2 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 11 | RULES OF SL-HUNTING PART 3 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 12 | RULES OF SL-HUNTING PART 4 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 13 | RULES OF SL-HUNTING PART 5 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 7 | [What Happens to the Market When SL Is Hit or Created?](https://www.youtube.com/watch?v=m79HfFq8ibY) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 8 | [The SL Hunting Trap: How Big Money Fuels the Next Big Move!](https://www.youtube.com/watch?v=WKI6fGV8JAs) | 16 May 2026 | 17K | Trapped Crowd | TRAP-01 | Transcript read (public, 2026-12-11) |
+| 9 | [RULES OF SL-HUNTING BY INTRADAY HUNTER](https://www.youtube.com/watch?v=GXaiEw-_9p0) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 10 | [RULES OF SL-HUNTING PART 2 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=7UrDv5QITvU) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 11 | [RULES OF SL-HUNTING PART 3 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=Yv00Jfg8Yyg) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 12 | [RULES OF SL-HUNTING PART 4 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=PvaI_ByD4Us) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 13 | [RULES OF SL-HUNTING PART 5 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=52lHGb0_TV8) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
 | 14 | How Market or Operator Trap Buyer and Seller Position By Intraday Hunter | ~2023 | 77K | Trapped Crowd | TRAP-02 | Catalogued (title only) |
 | 15 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING | 30 Jan 2022 | 168K | Risk & Survival | RISK-01 | Catalogued (title only) |
 | 16 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING (second video, same title) | 6 Feb 2022 | 104K | Risk & Survival | RISK-01 | Catalogued (title only) |
@@ -124,8 +124,8 @@ Generic repeated title; rows distinguished by session date/relative time as show
 | # | Title | Published | Views | Concept group | Concept code | Status |
 |---:|---|---|---|---|---|---|
 | 63 | Analysis Q&A 🤔 \| Most Asked Questions | — | — | Mindset | MIND-07 | Catalogued (title only) |
-| 64 | How to Apply SL-Hunting Rules and Ultimate Q&A Series | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
-| 65 | SL-Hunting Rules and Ultimate Q&A Series - PART 2 | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 64 | [How to Apply SL-Hunting Rules and Ultimate Q&A Series](https://www.youtube.com/watch?v=5nVyWhqijOY) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
+| 65 | [SL-Hunting Rules and Ultimate Q&A Series - PART 2](https://www.youtube.com/watch?v=1gOjovy1PDM) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
 | 66 | Why Most Traders Struggle in the Market By Intraday Hunter | — | — | Mindset | MIND-02 | Catalogued (title only) |
 | 67 | This Is Why You're Not in the 1% of Profitable Traders | — | — | Mindset | MIND-05 | Catalogued (title only) |
 
@@ -151,5 +151,5 @@ Crypto sessions and off-topic items: catalogued for completeness, not part of th
 
 ## Next steps
 1. Continue enumeration in batches (newest → oldest) until the full ~1,642-video catalogue is registered; update counts above after each batch.
-2. Read transcripts for the first concept batch (suggested: TRAP-01 SL-hunting series, rows 7–13, 64–65) and confirm concept codes.
+2. TRAP-01 batch update 2026-12-11: series core (Rules 1–5, Q&A 1–2, row 7) is members-only; row 8 public transcript read. Next: public teaching videos + evening/live examples for TRAP-01; do not attempt members-only access.
 3. Merge each concept's videos into one original Dalal Desk blog draft for Satish's dictation/approval, with recreated candle charts from >30-day-old examples.

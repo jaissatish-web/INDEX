@@ -137,9 +137,9 @@ Not legal advice; get professional review before any live/paid feature.
 | 3 | Practice checklist on Market Desk | Live 2026-12-11 | 24 items, browser-saved; homepage dashboard reads real checklist/3-Check data |
 | 4 | Master blueprint (this file) | Done 2026-12-11 | In repo `docs/` |
 | 5 | Video register — initial catalogue | Done 2026-12-11 (79 videos) | `docs/video-register.md`; channel ≈1,642 videos, full enumeration continues in ~100-title batches, teaching first |
-| 6 | First 10 teaching videos → concept records | Next | SL-hunting series, flat opening, entry timing |
-| 7 | One sample concept blog + case study | Pending | For Satish approval before scaling |
-| 8 | Concept library pages + first 8–10 blogs | Pending | Satish dictation |
+| 6 | First 10 teaching videos → concept records | In progress 2026-12-11 | TRAP-01 concept record drafted; SL-hunting series checked 2026-12-11: 8 of 9 videos members-only (not read, no bypass), 1 public video transcript read — positioning/'is there fuel?' refinement added; flat opening, entry timing next |
+| 7 | One sample concept blog + case study | Draft 2026-12-11 | `blog/trap-01-stop-loss-hunting.html` draft badge/noindex, not linked as a finished lesson, awaiting Satish dictation + approval before publish |
+| 8 | Concept library pages + first 8–10 blogs | Library live 2026-12-11 | `learn.html` (8 shelves, situation chips, start-here path, honest concept status) + `blog.html` lessons index pushed live; navigation unified site-wide (Dashboard | Learn | Market Desk | Portfolio | Tools); first 8–10 concept lessons still to write from dictation |
 | 9 | Replay trainer v1 | Pending | Historical sessions, paper orders, journal |
 | 10 | Daily routine polish (tags, weekly review) | Pending | |
 | 11 | Monetisation/accounts/live-data decisions | Later | Only with traffic, revenue, legal review |
@@ -151,3 +151,4 @@ Not legal advice; get professional review before any live/paid feature.
 - 2026-12-11: Original visuals only; no copied screenshots/transcripts.
 - 2026-12-11: Premium dark design approved by Satish and pushed live (homepage dashboard + all inner pages); homepage stats/dashboard use only true/real browser data.
 - 2026-12-11: Live prediction deferred behind SEBI registration/legal review; education + replay first.
+- 2026-12-11: Satish approved the premium design and gave full freedom to rebuild from scratch to compete in the Indian market: old first-version blog/articles may be redesigned, absorbed into concept lessons, or removed if they obstruct the plan (git history preserves them). Priority now: extract knowledge from the Intraday Hunter catalogue into the concept library.
