@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050f0b">
 <title>Stop Loss Hunting in Nifty: Why Price Takes Your Stop (TRAP-01) | Dalal Desk</title>
-<meta name="description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with a real Nifty chart case study. Education only, not investment advice.">
+<meta name="description" content="Why price takes your stop-loss, then goes the other way. Five real Nifty and Bank Nifty 5-minute chart cases. Education only, not investment advice.">
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html">
 <meta property="og:title" content="Stop Loss Hunting in Nifty: Why Price Takes Your Stop (TRAP-01) | Dalal Desk">
-<meta property="og:description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with a real Nifty chart case study. Education only, not investment advice.">
+<meta property="og:description" content="Why price takes your stop-loss, then goes the other way. Five real Nifty and Bank Nifty 5-minute chart cases. Education only, not investment advice.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
@@ -97,129 +97,84 @@ section{scroll-margin-top:140px}
   <a class="logo" href="../index.html"><span class="mark">₹</span><span>Dalal Desk<small>TRADING PSYCHOLOGY</small></span></a>
   <div class="links"><a href="../index.html">Dashboard</a><a href="../learn.html" class="active">Learn</a><a href="../market.html">Market Desk</a><a href="../tools/portfolio-tracker.html">Portfolio</a><a href="../tools.html">Tools</a></div>
 </div></nav>
-
 <div class="wrap">
 <header class="hero">
   <div class="eyebrow">Trapped Crowd · Concept TRAP-01<span class="draft">Draft lesson — Satish's final dictation coming</span></div>
-  <h1>Stop-loss hunting: why price takes your stop, <em>then reverses without you.</em></h1>
-  <p class="oneline">Price often travels to where the crowd's stop-losses are parked, triggers them in one fast move, and then reverses — the stops themselves become the fuel for the real move. But first, the fuel must actually exist.</p>
-  <p class="meta">Beginner–Intermediate · Simple English · Real historical candle case · Education only</p>
+  <h1>Stop-loss hunting: why price takes your stop, <em>then goes without you.</em></h1>
+  <p class="oneline">Many traders keep their stop-loss at the same place. Price often goes there first. It takes those stops. Then it can turn. But first, ask: are people really parked there?</p>
+  <p class="meta">Beginner · Simple English · 5 real historical candle cases · Education only</p>
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../learn.html">Learn</a><span>›</span><a href="../learn.html#trapped-crowd">Trapped Crowd</a><span>›</span><span>TRAP-01</span></nav>
-<div class="pathbar"><span>Draft lesson 1 of 3</span><span class="dots"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>· 6 min read</span></div>
+<div class="pathbar" style="flex-wrap:wrap"><span>Lesson 1 of 20</span><span class="dots"><span class="dot on" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span><span class="dot" style="width:10px"></span></span><span>· 12 min read</span></div>
 <div class="summary">
-<div class="s"><div class="k">What you'll learn</div><p>Why price takes clustered stop-losses, then reverses — and when there is no fuel to hunt.</p></div>
-<div class="s"><div class="k">Practice</div><p>Pause-and-predict on the real Nifty case below, then paper-trade the checklist.</p></div>
+<div class="s"><div class="k">What you'll learn</div><p>Why price takes clustered stop-losses, then turns — and when there is no fuel.</p></div>
+<div class="s"><div class="k">Practice</div><p>Pause and predict on Case 5. Then use the checklist on paper.</p></div>
 <div class="s"><div class="k">Daily checklist</div><p>Use it with <a href="../market.html#practice-checklist" style="color:#d8b978;font-weight:700">today's practice checklist</a> and the <a href="../market.html#three-check" style="color:#d8b978;font-weight:700">3-Check</a>.</p></div>
 </div>
-<nav class="toc" aria-label="Lesson contents"><a href="#what-retail-traders-are-thinking">What retail traders are thinking</a><a href="#first-question-is-there-fuel">First question: is there fuel?</a><a href="#see-it-on-candles">See it on candles</a><a href="#real-case">Real historical case</a><a href="#when-it-works-when-it-fails">When it works, when it fails</a><a href="#practice-exercise-pause-and-predict">Practice exercise</a></nav>
-
-
-<section id="what-retail-traders-are-thinking"><h2>What retail traders are thinking</h2>
-  <p>You buy near a support everyone can see — yesterday's low, the prior close, a round number. You keep your stop-loss a little below it, with a small buffer, and feel safe. Thousands of traders do exactly the same, so one thin band below support holds a <strong>dense cluster of stop orders</strong>.</p>
-  <p>Here is the part nobody tells beginners: <strong>a buyer's stop-loss is a sell order.</strong> Whoever wants to buy a large quantity needs sellers on the other side. Your cluster of stops is that ready-made supply, sitting at one known address. The same game runs in mirror image above resistance, where sellers park their buy stops.</p>
-  <p>So the question before any entry is not only "which direction?" It is: <strong>who is trapped here, and where are their stops?</strong></p>
+<nav class="toc" aria-label="Lesson contents"><a href="#what-retail-traders-are-thinking">What retail traders are thinking</a><a href="#see-it-on-candles">See it on candles</a><a href="#five-real-cases">Five real cases</a><a href="#when-it-works-when-it-fails">When it works, when it fails</a><a href="#practice-exercise-pause-and-predict">Practice exercise</a></nav>
+<section id="what-retail-traders-are-thinking"><h2>What retail traders are thinking</h2><p>You buy near a line everyone can see. It may be yesterday's close. It may be a round number, like 22,500. You keep your stop-loss a little below the line. You feel safe.</p>
+<p>But thousands of traders do the same thing. So many stop orders sit in one small place. We call this a <strong>cluster</strong>. It means many orders together.</p>
+<p>Here is the hard truth. <strong>A buyer's stop-loss is a sell order.</strong> A big buyer needs sellers. Your cluster gives him sellers at one known place. The same game happens above a line, where sellers keep their stops.</p>
+<p>If this has happened to you, you are not foolish. The place looked safe. That is why everyone parked there. Now learn to see the crowd before you join it.</p>
+<p><strong>First question: is there fuel?</strong> Fuel means real people with real stops near the line. If nobody entered, there is nothing to collect. Then price may just keep going. Do not fight a strong move only because you expect a hunt.</p></section>
+<aside class="glossary-box" aria-label="Words we use">
+<div class="k">Words we use</div>
+<ul>
+<li><strong>Prior close</strong> — yesterday's closing price. The blue dashed line on our charts.</li>
+<li><strong>Wick</strong> — the thin line on a candle. It shows price went there, but did not stay there.</li>
+<li><strong>Close back / reclaim</strong> — a candle closes back on the other side of a line after poking past it.</li>
+<li><strong>Acceptance</strong> — candles close past a line and stay there. The move is being accepted, not rejected.</li>
+<li><strong>Invalidation</strong> — the point where the idea is finished. Past it, the read is wrong, not early.</li>
+<li><strong>Trapped crowd / fuel</strong> — traders stuck on the wrong side of a line. Their forced exits can push price further.</li>
+<li><strong>Retest</strong> — price comes back to a line it already crossed, to test it again.</li>
+<li><strong>Base rate</strong> — how often something happened in a sample. A few chosen cases are a lesson, not a statistic.</li>
+</ul>
+</aside>
+<section id="see-it-on-candles"><h2>See it on candles</h2><p>Look for three things. First, an obvious line. Second, a fast poke past the line. Third, a close back inside.</p>
+<h3>Signs to recognise</h3><ul>
+<li><strong>The poke:</strong> price goes past the line, but the candle closes back inside. The long thin part is called a <strong>wick</strong>.</li>
+<li><strong>Speed:</strong> the move into the stops is fast. The turn after it is also fast.</li>
+<li><strong>No acceptance:</strong> acceptance means candles close past the line and stay there. In a hunt, price does not stay.</li>
+<li><strong>The mirror:</strong> below a line, buyers get taken out. Above a line, sellers get taken out.</li></ul>
+<p>One line to remember: <strong>peek = collection, close-and-hold = real.</strong></p></section>
+<section id="five-real-cases"><h2>Five real cases</h2>
+<p>Real Nifty and Bank Nifty 5-minute candles. All days are more than 30 days old. This is for learning only. The blue dashed line is the <strong>prior close</strong>. That means yesterday's closing price. You can drag or pinch each chart.</p>
+<div class="scenario"><div class="scenario-kicker">Case 1 of 5 · Bigger picture</div>
+<h3>Nifty, 13 October 2026 — the first candle took the stops</h3><p>Yesterday closed at <strong>22,363</strong>. Buyers stayed overnight. Their stops sat just below that line. Today opened at 22,367. Almost flat.</p>
+<div data-chart-id="trap01-s1" aria-label="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises after that."></div><figure class="realchart" data-chart-fallback-for="trap01-s1"><img src="../assets/charts/trap01-white-2026-10-13.svg" alt="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises after that." loading="lazy"><figcaption class="caption">Real historical candles: Nifty 50, previous session 12 Oct 2026 (from 13:00) + 13 Oct 2026 open, 5-minute timeframe, IST. White chart drawn by Dalal Desk from Yahoo Finance data — not a TradingView or video screenshot. Use Overview to see yesterday into today, Zoom for the open. Education only.</figcaption></figure><ul><li><strong>Previous day — who is parked?</strong> Use Overview. Yesterday closed at 22,363. Buyers are parked above the line. Their stops are below it.</li><li><strong>09:15 — the hunt.</strong> The first candle fell to <strong>22,289</strong>. That is about 74 points below the line. Stops fired together.</li><li><strong>Same candle — the tell.</strong> It closed back above the line at <strong>22,437</strong>. Wick below. Close above. That is collection, not acceptance.</li><li><strong>By 09:55 — the shift.</strong> Price reached <strong>22,581</strong> by 09:55. The move ran without the first buyers.</li></ul></div><div class="scenario"><div class="scenario-kicker">Case 2 of 5 · Classic case</div>
+<h3>Bank Nifty, 13 October 2026 — same morning, same story</h3><p>Prior close was <strong>54,918</strong>. Bank Nifty opened at 54,877, a little below the line.</p>
+<div data-chart-id="trap01-s2" data-chart-height="380" aria-label="Interactive real Bank Nifty 5-minute chart, 13 Oct 2026: first candle wicks to 54,738 below prior close 54,918, closes at 55,151 above it, rises to 55,364."></div><p class="caption">Real Bank Nifty 5-minute candles, 13 October 2026 09:15–10:15 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close. Education only.</p><ul><li><strong>09:15 — dip and close back.</strong> Price fell to <strong>54,738</strong>. Then the same candle closed at <strong>55,151</strong>, above the line.</li><li><strong>09:55 — follow-through.</strong> Price reached <strong>55,364</strong>. Sellers who chased the first dip were now trapped.</li></ul></div><div class="scenario"><div class="scenario-kicker">Case 3 of 5 · Second case, other side</div>
+<h3>Bank Nifty, 21 October 2026 — late buyers get trapped</h3><p>Prior close was <strong>55,488</strong>. Price opened higher, at 55,703. Buyers felt brave.</p>
+<div data-chart-id="trap01-s3" data-chart-height="380" aria-label="Interactive real Bank Nifty 5-minute chart, 21 Oct 2026: price pokes to 55,867, then falls, closes below prior close 55,488 at 10:05, reaches 55,248 by 11:15."></div><p class="caption">Real Bank Nifty 5-minute candles, 21 October 2026 09:15–11:15 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close. Education only.</p><ul><li><strong>09:35 — the poke up.</strong> Price reached <strong>55,867</strong>. Late buyers chased. Their stops sat below.</li><li><strong>10:05 — close below the line.</strong> The candle closed at <strong>55,450</strong>, below prior close 55,488.</li><li><strong>11:15 — the fall.</strong> Price reached <strong>55,248</strong>. The brave buyers were now the trapped crowd.</li></ul></div><div class="scenario"><div class="scenario-kicker">Case 4 of 5 · Failure case</div>
+<h3>Nifty, 8 October 2026 — this was not a hunt</h3><p>Prior close was <strong>22,603</strong>. Nifty opened flat at 22,599. Then it fell. Many traders waited for a bounce. It did not come.</p>
+<div data-chart-id="trap01-s4" data-chart-height="380" aria-label="Interactive real Nifty 5-minute chart, 8 Oct 2026: price closes below prior close 22,603 and stays below, falling to 22,420 by 10:40."></div><p class="caption">Real Nifty 5-minute candles, 8 October 2026 09:15–11:15 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close. Education only.</p><ul><li><strong>09:15 — close below.</strong> The first candle closed at <strong>22,529</strong>, below the line. No close back inside.</li><li><strong>All morning — acceptance.</strong> Candle after candle stayed below 22,603. Price reached <strong>22,420</strong> by 10:40.</li><li><strong>Lesson:</strong> close-and-hold means real. Do not buy only because you hope for a hunt.</li></ul></div><div class="scenario"><div class="scenario-kicker">Case 5 of 5 · Lookalike — your turn</div>
+<h3>Bank Nifty, 27 October 2026 — pause and predict</h3><p>Prior close was <strong>54,367</strong>. The first candle fell to 54,212 and closed at 54,217, below the line. Then price rose. By 10:00 it reached 54,654. Stop here. Do not look at the right side yet.</p>
+<div data-chart-id="trap01-s5" data-practice="1" data-chart-height="380" aria-label="Interactive real Bank Nifty 5-minute chart, 27 Oct 2026, practice case."></div><p class="caption">Real Bank Nifty 5-minute candles, 27 October 2026 09:15–11:15 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close. Education only.</p><div class="scenario-q"><p><strong>Before you open the answer, write:</strong></p><ul><li>Who was trapped first? Who is trapped now?</li><li>Do you expect price to hold above 54,367, or fall back below it? Why?</li><li>What candle would prove you wrong?</li></ul></div>
+<details class="answer-reveal"><summary>Reveal the answer</summary><p>The hunt worked first. Price rose to <strong>54,654</strong> at 10:00. But then it slowly fell. At 11:10 it closed at <strong>54,338</strong>, back below prior close 54,367. By 11:15 it was 54,330. So even a good hunt read can die later. A close back below the line ends the idea. Do not hold and hope.</p></details></div>
+<div class="base-rate"><div class="k">Honest base rate</div><p>In these 5 chosen cases, the hunt read worked in Cases 1, 2 and 3. It failed in Case 4. Case 5 worked first, then failed. These cases were chosen to teach, so they are not statistics. In real life, a poke past a line often becomes a real break. This is a probability, not a promise. No tip. No guarantee.</p></div>
 </section>
-
-<section id="first-question-is-there-fuel"><h2>First question: is there fuel?</h2>
-  <p>Before you expect any hunt or reversal, ask one question: <strong>is there fuel — who is actually positioned here?</strong> A hunt can only collect stops that exist. If retail traders never entered, there is nothing to collect.</p>
-  <div class="two">
-    <div class="card good"><h3 style="margin-top:0">Fuel is present</h3>
-      <ul>
-        <li>Momentum has only just started, and retail is still positioned nearby.</li>
-        <li>Stops are parked close to an obvious level, in reach of one fast move.</li>
-        <li>A counter-move to collect those stops is plausible.</li>
-      </ul>
-    </div>
-    <div class="card bad"><h3 style="margin-top:0">No fuel — do not fade</h3>
-      <ul>
-        <li>Big gap-up, and retail was too afraid to buy it. Nobody is trapped above.</li>
-        <li>Retail already booked small profits early and left. Few stops remain.</li>
-        <li>Momentum simply continues. Expecting profit booking or a reversal here is the mistake.</li>
-      </ul>
-    </div>
-  </div>
-  <p>Read the <strong>positioning psychology</strong>, not the chart alone. Even the opening plan changes with it: a gap-up after strong prior momentum, with retail already out, behaves very differently from a fresh move with the crowd still inside. So the full question before any entry is: <strong>who is trapped, where are their stops — and are they even in the trade?</strong></p>
-</section>
-
-<p><strong>Before 9:15, mark</strong> the obvious level everyone sees and where stops likely park beyond it. That address is where the hunt, if fuel exists, will travel.</p>
-<section id="see-it-on-candles"><h2>See it on candles</h2>
-  <p>Read the story in three moments on the real chart below — markers 1, 2 and 3. The blue dashed line is the prior close. No demo candles here — the next section shows this exact story on the real Nifty/Bank Nifty chart, previous day included.</p>
-  <h3>Signs to recognise</h3>
-  <ul>
-    <li><strong>The poke:</strong> candles push beyond the level but <strong>close back inside</strong> — a long wick through the line. A wick is a collection; a close-and-hold is a breakout.</li>
-    <li><strong>Speed:</strong> the move into the stops is fast and vertical, and so is the reversal once the fuel is spent.</li>
-    <li><strong>No acceptance:</strong> after crossing, price does not build beyond the level.</li>
-    <li><strong>The retest tease:</strong> a small move in the real direction pulls in fresh entries — one more collection — then the actual move begins.</li>
-  </ul>
-</section>
-
-<section id="real-case"><h2>Real case: Nifty, 13 October 2026</h2>
-  <p>This is the actual chart, the way you see it on your trading screen — white background, yesterday afternoon’s candles on the left, today’s open on the right. Real Nifty 5-minute candles, 12–13 October 2026 (more than 30 days old, for education). Yesterday closed at <strong>22,363</strong>; buyers carried positions overnight, stops parked just below that line. Today opened almost flat at 22,367.</p>
-  <div id="dalal-chart" aria-label="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises to 22,571 by 10:05."></div>
-  <figure class="realchart" id="dalal-chart-fallback"><a href="../assets/charts/trap01-white-2026-10-13.svg" target="_blank" rel="noopener" title="Tap to open full-size chart"><img src="../assets/charts/trap01-white-2026-10-13.svg" alt="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises to 22,571 by 10:05." loading="lazy"></a>
-  <figcaption class="caption">Real historical candles: Nifty 50, previous session 12 Oct 2026 (from 13:00) + 13 Oct 2026 open, 5-minute timeframe, IST. White chart drawn by Dalal Desk from Yahoo Finance (^NSEI) data — not a TradingView or video screenshot. Use Overview to see yesterday into today, Zoom for the open; drag/pinch/crosshair to inspect. Education only. The small TV mark is the open-source chart-library attribution. Static image fallback: tap to zoom.</figcaption></figure>
-  <ul>
-  <li><strong>Previous day — who is parked?</strong> In Overview, watch yesterday’s closing candles into the 22,363 close: buyers carried overnight, so their stops sit just below the blue line. That parked crowd is the fuel.</li>
-  <li><strong>09:15 — the hunt.</strong> The first candle stabbed down to <strong>22,289</strong>, about 74 points below the prior close. Stops parked under the line fired together. Fear.</li>
-  <li><strong>Same candle — the tell.</strong> It closed back above the line at <strong>22,437</strong>. A wick below, a close above: collection, not acceptance. The trapped buyers were already out.</li>
-  <li><strong>By 10:05 — the shift.</strong> Price reached <strong>22,571</strong>. The reversal ran without the original crowd. Late sellers who chased the first fall were now the trapped side. Regret.</li>
-  </ul>
-  <p>Notice the fuel question from the section above: overnight buyers existed, their stops sat at one obvious address, and one candle collected them. When that fuel is absent, this same shape usually does not reverse — momentum continues instead.</p></section>
 <section id="when-it-works-when-it-fails"><h2>When it works, when it fails</h2>
-  <div class="two">
-    <div class="card good"><h3 style="margin-top:0">The hunt read is right</h3>
-      <ul>
-        <li>Fuel present: retail positioned against the level, stops nearby, momentum just started.</li>
-        <li>Wick beyond the level, close back inside, quick reclaim of the line.</li>
-        <li>The other index does not confirm the breakdown — collection, not conviction.</li>
-        <li>Retest of the line holds instead of slicing through again.</li>
-      </ul>
-    </div>
-    <div class="card bad"><h3 style="margin-top:0">It is not a hunt — invalidation</h3>
-      <ul>
-        <li>Candles <strong>close beyond the level and hold</strong>; retests are rejected. That is a real breakdown. Do not fade it.</li>
-        <li>Fast one-sided momentum across Nifty, Bank Nifty and Sensex together.</li>
-        <li>The level was already hunted — stops there are spent, nothing left to reverse on.</li>
-        <li>No fuel at all: retail never entered, or booked small profits early. Momentum continues; do not fade it.</li>
-      </ul>
-    </div>
-  </div>
-  <p>One line to remember: <strong>peek = collection, close-and-hold = real.</strong> If price closes and holds beyond the line, the hunt idea is finished. Never average against it.</p>
-  <h3>Common mistakes</h3>
-  <ul>
-    <li>Parking your stop inside the obvious cluster, a few points beyond the level everyone sees.</li>
-    <li>Entering on the first touch of support, before any collection has happened.</li>
-    <li>Calling a wick a breakout and chasing it.</li>
-    <li>Revenge re-entry at the same level after being hunted — you rebuild the next cluster.</li>
-    <li>Sizing so large that a normal wick forces you out. Size so structure, not noise, decides.</li>
-    <li>Assuming profit booking must come, and fading a strong gap-up where retail never entered — expecting a reversal with no stops to fuel it.</li>
-  </ul>
+<div class="two">
+<div class="card good"><h3 style="margin-top:0">The read is right</h3><ul><li>Fuel is present. People are parked near an obvious line.</li><li>Price pokes past the line, then closes back inside.</li><li>Price reclaims the line and holds above it on a retest. A retest means price comes back to test the line again.</li></ul></div>
+<div class="card bad"><h3 style="margin-top:0">Invalidation — idea finished</h3><ul><li>Candles close past the line and hold there. That is acceptance. The idea is finished.</li><li>Nifty and Bank Nifty both move fast in the same direction.</li><li>No fuel. Nobody entered, or everyone already left. Do not fade the move.</li></ul></div>
+</div>
+<p><p>Remember: <strong>peek = collection, close-and-hold = real.</strong> If price closes and holds past the line, exit the idea. Never average against it. Averaging means buying more when you are already wrong.</p></p>
+<h3>Common mistakes</h3><ul><li>Keeping your stop in the obvious cluster, just past the line everyone sees.</li><li>Entering on the first touch of support, before any collection.</li><li>Calling a wick a breakout and chasing it.</li><li>Revenge entry at the same line after being hunted.</li><li>Trading so big that one normal wick forces you out.</li></ul>
 </section>
-
 <section id="practice-exercise-pause-and-predict"><h2>Practice exercise — pause and predict</h2>
-  <div class="card">
-    <p>Open any old chart session (at least a month old) in replay or scroll mode. Stop the chart the moment price reaches an obvious support or resistance. Before revealing the next candles, write three answers:</p>
-    <ul>
-      <li>Who is trapped here, and where exactly are their stops parked?</li>
-      <li>Do I expect a hunt (wick and reversal) or a real break (close and hold)? Why?</li>
-      <li>What candle would prove me wrong?</li>
-    </ul>
-    <p>Reveal ten minutes. Then fifty. Score your <strong>process</strong>, not profit: did you name the trapped crowd before the move? Repeat five sessions and journal every answer.</p>
-    <a class="btn btn-p" href="../market.html#practice-checklist">Open today's practice checklist</a>
-    <a class="btn btn-g" href="../tools/position-size-calculator.html">Size your trade first</a>
-  </div>
-  <p><strong>Journal prompt:</strong> Where were the stops today? Was I inside the cluster? Did I wait for a close?</p>
+<div class="card"><p>Take an old session, at least one month old. Stop the chart when price reaches an obvious line. Write: who is trapped, where are their stops, hunt or real break? Then reveal 10 minutes. Then 50 minutes. Score your process, not your profit. Repeat for five sessions.</p>
+<a class="btn btn-p" href="../market.html#practice-checklist">Open today's practice checklist</a>
+<a class="btn btn-g" href="../tools/position-size-calculator.html">Size your trade first</a></div>
+<p><strong>Journal prompt:</strong> Where were the stops today? Was I inside the cluster? Did I wait for a close?</p>
 </section>
-
-<div class="prevnext"><a href="../learn.html"><div class="k">← Previous</div><div class="t">Back to library</div></a><a class="next" href="open-01-flat-opening.html"><div class="k">Next →</div><div class="t">OPEN-01 · The Flat Opening</div></a></div><footer class="foot">
-  <p>Dalal Desk · Concept TRAP-01 · Trapped Crowd. Education only — not investment advice, not a recommendation, no return is promised or implied. Charts are Dalal Desk drawings from real historical candle data, labelled with index, date, timeframe and source — not TradingView or video screenshots. Trading involves risk of loss; practise on paper before risking capital.</p>
-  <p style="margin-top:10px"><a href="../blog.html" style="color:#d8b978">← All lessons</a> · <a href="../market.html" style="color:#d8b978">Market Desk</a> · <a href="../index.html" style="color:#d8b978">Dashboard</a></p>
-<p style="margin-top:10px"><a href="../learn.html" style="color:#d8b978">← Back to Concept Library</a> · <a href="open-01-flat-opening.html" style="color:#d8b978">Next draft: OPEN-01 Flat Opening →</a></p>
+<div class="prevnext"><a href="../learn.html"><div class="k">← Previous</div><div class="t">Back to library</div></a><a class="next" href="open-01-flat-opening.html"><div class="k">Next →</div><div class="t">OPEN-01 · The Flat Opening</div></a></div>
+<footer class="foot">
+<p>Dalal Desk · Concept TRAP-01 · Trapped Crowd. Education only — not investment advice, not a recommendation, no return is promised or implied. Charts are Dalal Desk drawings from real historical candle data, labelled with index, date, timeframe and source — not TradingView or video screenshots. Trading involves risk of loss; practise on paper before risking capital.</p>
+<p style="margin-top:10px"><a href="../learn.html" style="color:#d8b978">← Back to Concept Library</a> · <a href="../market.html" style="color:#d8b978">Market Desk</a> · <a href="../index.html" style="color:#d8b978">Dashboard</a></p>
 </footer>
 </div>
 <script src="../assets/vendor/lightweight-charts.standalone.production.js"></script>
-<script src="../assets/charts/data/trap01-chart-data.js"></script>
+<script src="../assets/charts/data/trap01-scenarios.js"></script>
 <script src="../js/lesson-chart.js"></script>
 </body>
 </html>

@@ -11,6 +11,7 @@ Concept groups: **The Open · Trapped Crowd · Key Lines · Momentum & Confusion
 - The channel had about **1,642 videos** as of 28 Oct 2026 (third-party channel statistics), so the full catalogue is far larger than this first register.
 - This initial register catalogues **79 videos** whose real titles were visible on the public channel page and in search results on 11 Dec 2026. No titles, dates, or view counts were invented; unknown fields are marked "—". Repeated generic titles (daily live sessions) are listed per occurrence with the date/relative time shown by the source.
 - **Status: Catalogued (title only) — transcript not yet read**, except where a row says otherwise. Update 2026-12-11: of the TRAP-01 SL-hunting series (rows 7–13, 64–65), 8 videos are members-only (not read; do not attempt access) and 1 public video (row 8) has had its full transcript read. Concept group/code is a first guess from the title unless confirmed by a read transcript.
+- **Overnight update 2026-12-11 (night):** concept records created for 17 new concepts (20 total with TRAP-01/OPEN-01/LINE-01) and 20 draft lessons built/integrated — see "Overnight concept records" section near the end, including the **code-collision remap note**: several codes in the tables below were first guesses from titles and now mean something different in the canonical lesson set. Read that note before trusting a code in the tables above.
 - **Batch method to complete enumeration:** (1) enumerate the channel's video list in batches (newest → oldest, ~100 titles per batch) via channel pages/search, adding rows here; (2) teaching/weekly videos first, then evening plans and morning live trades grouped by concept, Q&A/mindset next, crypto/other parked; (3) read transcripts in concept batches (all videos for one concept together) and upgrade row status to "Transcript read" with confirmed concept codes; (4) deduplicate repeats — many daily videos teach the same concept and will merge into one blog.
 
 ## Copyright guardrail
@@ -174,7 +175,61 @@ Public teaching videos read in full transcript for concept LINE-01 (Prior Close:
 
 ---
 
+## Overnight concept records (added 2026-12-11 night)
+
+Concept records created in `docs/concepts/` for **17 new concepts**, joining the 3 records from earlier on 2026-12-11 (TRAP-01, OPEN-01, LINE-01) for **20 concept records / 20 draft lessons** total. Draft lesson pages live in `blog/` under the same codes; all are drafts awaiting Satish's dictation and review-gate scores.
+
+| Code | Concept record | Draft lesson |
+|---|---|---|
+| OPEN-02 | `docs/concepts/OPEN-02-gap-up-gap-down.md` | `blog/open-02-gap-up-gap-down.html` |
+| OPEN-03 | `docs/concepts/OPEN-03-opening-range.md` | `blog/open-03-opening-range.html` |
+| TRAP-02 | `docs/concepts/TRAP-02-trapped-at-round-numbers.md` | `blog/trap-02-trapped-at-round-numbers.html` |
+| TRAP-03 | `docs/concepts/TRAP-03-fake-breakout.md` | `blog/trap-03-fake-breakout.html` |
+| LINE-02 | `docs/concepts/LINE-02-round-numbers.md` | `blog/line-02-round-numbers.html` |
+| LINE-03 | `docs/concepts/LINE-03-support-resistance-crowd-zones.md` | `blog/line-03-support-resistance-crowd-zones.html` |
+| MOM-01 | `docs/concepts/MOM-01-momentum-confusion.md` | `blog/mom-01-momentum-confusion.html` |
+| MOM-02 | `docs/concepts/MOM-02-sideways-chop.md` | `blog/mom-02-sideways-chop.html` |
+| ENTRY-01 | `docs/concepts/ENTRY-01-early-vs-late-entry.md` | `blog/entry-01-early-vs-late-entry.html` |
+| ENTRY-02 | `docs/concepts/ENTRY-02-first-candle-entry.md` | `blog/entry-02-first-candle-entry.html` |
+| EXIT-01 | `docs/concepts/EXIT-01-booking-and-holding.md` | `blog/exit-01-booking-and-holding.html` |
+| EXIT-02 | `docs/concepts/EXIT-02-partial-booking.md` | `blog/exit-02-partial-booking.html` |
+| RISK-01 | `docs/concepts/RISK-01-position-size-survival.md` | `blog/risk-01-position-size-survival.html` |
+| RISK-02 | `docs/concepts/RISK-02-daily-loss-limit.md` | `blog/risk-02-daily-loss-limit.html` |
+| MIND-01 | `docs/concepts/MIND-01-revenge-and-recovery.md` | `blog/mind-01-revenge-and-recovery.html` |
+| MIND-02 | `docs/concepts/MIND-02-fomo.md` | `blog/mind-02-fomo.html` |
+| MIND-03 | `docs/concepts/MIND-03-journal-review.md` | `blog/mind-03-journal-review.html` |
+
+Honest source status: creating a concept record does **not** upgrade any register row. No new transcripts are claimed read by this overnight batch beyond what each concept record itself states in its Sources section — several new records explicitly have no transcript read yet, and the core entry-timing videos (rows 1–2) remain members-only and unread. Register row statuses above are unchanged; transcript batches per concept are still the way rows get upgraded.
+
+### Code-collision remap note (important)
+
+The codes in the tables above were first guesses from titles (2026-12-11 initial catalogue). The overnight lesson set fixed **canonical codes** in `docs/concepts/` + `blog/` filenames, and several codes changed meaning. **Canonical meaning wins.** Until a remap pass rewrites the affected rows, treat the table codes below as stale:
+
+| Code | Old register meaning (stale) | Canonical meaning now |
+|---|---|---|
+| OPEN-02 | Opening & closing price psychology (rows 21, 81, 85) | Gap up / gap down |
+| OPEN-03 | Evening-plan branches (rows 35–48, 82) | Opening range (evening plans are source examples, not this concept) |
+| TRAP-02 | How buyers & sellers get trapped, generic (row 14) | Trapped at round numbers |
+| MOM-01 | Session recap reading (rows 6, 27) | Momentum vs confusion |
+| MOM-02 | Price-action masterclass (row 18) | Sideways chop / confusion zone |
+| ENTRY-02 | "Right/perfect entry" (row 2) | First-candle entry |
+| EXIT-01 | Price targets (row 3) | Booking & holding |
+| EXIT-02 | Live profit-booking session (row 62) | Partial booking |
+| RISK-01 | Where the stop-loss belongs (rows 15–17) | Position size & survival |
+| RISK-02 | Power of an edge (row 29) | Daily loss limit |
+| MIND-01 | Time vs process (row 26) | Revenge & recovery |
+| MIND-02 | Hidden mistakes / why traders struggle (rows 30, 66) | FOMO |
+| MIND-03 | Psychology at all-time highs (row 31) | Journal & review |
+| KEY-01/02/03 | Extreme highs/lows, Gann, chart-trading benefits (rows 5, 22, 28) | No KEY shelf — Key Lines codes are LINE-01/02/03; these rows need fresh codes in the remap pass |
+
+Codes that kept their meaning: OPEN-01 (flat opening), TRAP-01 (stop-loss hunting), LINE-01 (prior close), LINE-02 (round numbers), ENTRY-01 (early vs late entry).
+Codes that appeared in the register but have **no lesson yet** — ENTRY-03, ENTRY-04, MOM-03, MOM-04, MIND-04, MIND-05, MIND-06, MIND-07 — are reserved by their register meanings and must not be reused for a different concept. New concepts get the next never-used number on their shelf, allocated during the remap pass, not guessed row by row.
+
+---
+
 ## Next steps
 1. Continue enumeration in batches (newest → oldest) until the full ~1,642-video catalogue is registered; update counts above after each batch.
 2. TRAP-01 batch update 2026-12-11: series core (Rules 1–5, Q&A 1–2, row 7) is members-only; row 8 public transcript read. Next: public teaching videos + evening/live examples for TRAP-01; do not attempt members-only access.
-3. Merge each concept's videos into one original Dalal Desk blog draft for Satish's dictation/approval, with recreated candle charts from >30-day-old examples.
+3. Merge each concept's videos into one original Dalal Desk blog draft for Satish's dictation/approval, with recreated candle charts from >30-day-old examples. Done as drafts for the first 20 concepts overnight 2026-12-11; dictation + review-gate scores still pending.
+4. **Code remap pass:** rewrite the stale codes listed in the code-collision remap note above to canonical codes (or fresh never-used codes where the old topic has no lesson yet), then keep codes stable forever — blog, checklist, journal and tools link by code.
+5. Transcript batches for the 17 new concepts whose records have no transcript read yet, starting with the thinnest source bases noted in each record.

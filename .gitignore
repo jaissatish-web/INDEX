@@ -1,2 +1,8 @@
 .DS_Store
 Thumbs.db
+
+# Private research data pool (Upstox terms: private use only, never publish)
+assets/charts/data/pool/
+
+__pycache__/
+*.pyc

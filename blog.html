@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050f0b">
 <title>Lessons — Dalal Desk | Trading Psychology, Candle by Candle</title>
-<meta name="description" content="Dalal Desk lessons index: foundation reads on the 3-Check Method and stop-loss hunting, inside the eight-shelf concept library. Simple English, candle examples, education only.">
+<meta name="description" content="Dalal Desk lessons index: 20 draft concept lessons across eight trading-psychology shelves, plus two foundation reads. Simple English, five real chart cases per lesson, education only.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/blog.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lessons — Dalal Desk">
-<meta property="og:description" content="Foundation reads inside the Dalal Desk concept library: classify the day, read the stop hunt. Education only.">
+<meta property="og:description" content="20 draft concept lessons across eight shelves, plus two foundation reads. Education only.">
 <meta property="og:url" content="https://jaissatish-web.github.io/INDEX/blog.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +55,13 @@ border:1px solid rgba(216,185,120,.4);background:rgba(216,185,120,.1);padding:5p
 .lesson p{font-size:15px;color:#a9bcae}
 .meta{margin-top:18px;font-size:12.5px;color:#7e978a;font-weight:700;letter-spacing:.04em}
 .read{margin-top:14px;font-size:14.5px;font-weight:800;color:#3ddc97}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-size:13.5px;font-weight:600;color:#c9d8cc;transition:.2s}
+.chip:hover{border-color:rgba(216,185,120,.6);color:#fff;transform:translateY(-1px)}
+.chip b{color:#d8b978;font-weight:800}
+.lesson.compact{padding:26px}
+.lesson.compact h3{font-size:22px;margin:13px 0 8px}
+.shelf-sec{scroll-margin-top:96px}
 .soon{border-radius:25px;padding:32px;background:linear-gradient(100deg,rgba(201,164,92,.13),rgba(61,220,151,.05));border:1px solid rgba(216,185,120,.32)}
 .soon h3{font-family:Fraunces,Georgia,serif;font-size:26px;font-weight:600;color:#fff;margin:14px 0 10px}
 .soon p{font-size:15px;color:#c9d8cc;max-width:760px}
@@ -64,7 +71,7 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e9
 @media(max-width:540px){.navin{gap:14px}.btn{padding:11px 18px;font-size:14px}.lesson,.soon{padding:24px}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","name":"Dalal Desk Lessons","url":"https://jaissatish-web.github.io/INDEX/blog.html","description":"Foundation reads inside the Dalal Desk concept library. Education only, not investment advice."}
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Dalal Desk Lessons","url":"https://jaissatish-web.github.io/INDEX/blog.html","description":"20 draft concept lessons across eight shelves, plus two foundation reads. Education only, not investment advice."}
 </script>
 </head>
 <body>
@@ -78,11 +85,12 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e9
 <header class="hero">
 <div class="eyebrow">Lessons · Inside the concept library</div>
 <h1>Read the crowd, <em>one lesson at a time.</em></h1>
-<p class="sub">Dalal Desk is no longer a blog-first site. Every lesson now lives on one of eight psychology shelves in the Concept Library — with a code you will meet again in the checklist, journal and tools. These are the foundation reads to begin with.</p>
-<div class="ctas"><a class="btn btn-p" href="learn.html">Explore the Concept Library →</a><a class="btn btn-g" href="learn.html#trapped-crowd">Trapped Crowd shelf</a></div>
+<p class="sub">Every lesson lives on one of eight psychology shelves in the Concept Library — with a code you will meet again in the checklist, journal and tools. Start with the two foundation reads, then work through the 20 draft concept lessons shelf by shelf.</p>
+<div class="ctas"><a class="btn btn-p" href="learn.html">Explore the Concept Library →</a><a class="btn btn-g" href="#foundation">Foundation reads</a></div>
+<div class="chips" aria-label="Jump to a shelf"><a class="chip" href="#shelf-the-open"><b>OPEN</b> The Open · 3</a><a class="chip" href="#shelf-trapped-crowd"><b>TRAP</b> Trapped Crowd · 3</a><a class="chip" href="#shelf-key-lines"><b>LINE</b> Key Lines · 3</a><a class="chip" href="#shelf-momentum-confusion"><b>MOM</b> Momentum &amp; Confusion · 2</a><a class="chip" href="#shelf-entry-timing"><b>ENTRY</b> Entry Timing · 2</a><a class="chip" href="#shelf-exit-booking"><b>EXIT</b> Exit &amp; Booking · 2</a><a class="chip" href="#shelf-risk-survival"><b>RISK</b> Risk &amp; Survival · 2</a><a class="chip" href="#shelf-mindset"><b>MIND</b> Mindset · 3</a></div>
 </header>
 
-<section aria-label="Foundation reads">
+<section aria-label="Foundation reads" id="foundation" class="shelf-sec">
 <div class="eyebrow">Foundation reads · Published</div>
 <h2>Start with these two</h2>
 <p class="sec-sub">Read in order, then test yourself with the quiz at the end of each article. Everything else in the library builds on these.</p>
@@ -104,23 +112,216 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e9
 </div>
 </section>
 
-<section aria-label="Draft concept lessons">
-<div class="eyebrow">Draft concept lessons · Live for review</div>
-<h2>Three drafts to read now</h2>
-<p class="sec-sub">These lessons are published as drafts so you can see the format — candle frames, simple English, practice exercise. Satish's final dictation is still coming, so treat wording as review copy, not final.</p>
+<section aria-label="The Open draft lessons" id="shelf-the-open" class="shelf-sec">
+<div class="eyebrow">Shelf 01 · OPEN · 3 draft lessons</div>
+<h2>The Open</h2>
+<p class="sec-sub">The first candles select the day's branch. Gap-up, gap-down, flat open or opening range — each one traps a different crowd.</p>
 <div class="lessons">
-<a class="lesson" href="blog/trap-01-stop-loss-hunting.html"><span class="badge">Trapped Crowd · TRAP-01 · Draft</span><h3>Stop-loss hunting: why price takes your stop, then reverses without you</h3><p>Who is trapped, where stops park, and the first question: is there fuel?</p><div class="meta">DRAFT LESSON · EDUCATION ONLY</div><div class="read">Read draft lesson →</div></a>
-<a class="lesson" href="blog/open-01-flat-opening.html"><span class="badge">The Open · OPEN-01 · Draft</span><h3>The flat opening: a question, not a signal</h3><p>Read the flat open with the prior close, the round level, and yesterday's trapped crowd.</p><div class="meta">DRAFT LESSON · EDUCATION ONLY</div><div class="read">Read draft lesson →</div></a>
-<a class="lesson" href="blog/line-01-prior-close.html"><span class="badge">Key Lines · LINE-01 · Draft</span><h3>The prior close: a map of people, not a wall</h3><p>Yesterday's close shows who is parked; acceptance shows who is trapped.</p><div class="meta">DRAFT LESSON · EDUCATION ONLY</div><div class="read">Read draft lesson →</div></a>
+<a class="lesson compact" href="blog/open-01-flat-opening.html">
+<span class="badge">The Open · OPEN-01 · Draft lesson</span>
+<h3>The flat opening: a question, not a signal</h3>
+<p>Read the flat open with the prior close and yesterday's trapped crowd — not as a buy or sell signal.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/open-02-gap-up-gap-down.html">
+<span class="badge">The Open · OPEN-02 · Draft lesson</span>
+<h3>Gap up or gap down? First ask who is trapped</h3>
+<p>A gap means yesterday's crowd wakes up winning or losing. Learn gap acceptance and gap fill.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/open-03-opening-range.html">
+<span class="badge">The Open · OPEN-03 · Draft lesson</span>
+<h3>The opening range: let the first fight finish</h3>
+<p>Mark the first 15 minutes as a box, wait for a close outside it, and stop trading the noise inside.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
 </div>
 </section>
 
-<section aria-label="Coming next">
+<section aria-label="Trapped Crowd draft lessons" id="shelf-trapped-crowd" class="shelf-sec">
+<div class="eyebrow">Shelf 02 · TRAP · 3 draft lessons</div>
+<h2>Trapped Crowd</h2>
+<p class="sec-sub">Who is trapped, where their stops are parked, and how their forced exit becomes the real move.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/trap-01-stop-loss-hunting.html">
+<span class="badge">Trapped Crowd · TRAP-01 · Draft lesson</span>
+<h3>Stop-loss hunting: why price takes your stop</h3>
+<p>Who is trapped, where stops park, and the first question to ask: is there fuel?</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/trap-02-trapped-at-round-numbers.html">
+<span class="badge">Trapped Crowd · TRAP-02 · Draft lesson</span>
+<h3>Trapped at round numbers: one small exit door</h3>
+<p>Why traders park at levels like 23,000 or 55,000, and how they get trapped when the level breaks.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/trap-03-fake-breakout.html">
+<span class="badge">Trapped Crowd · TRAP-03 · Draft lesson</span>
+<h3>The fake breakout: the break that eats the breakers</h3>
+<p>Price pokes through an obvious level, traps the chasers, then reverses. Did it stay out?</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Key Lines draft lessons" id="shelf-key-lines" class="shelf-sec">
+<div class="eyebrow">Shelf 03 · LINE · 3 draft lessons</div>
+<h2>Key Lines</h2>
+<p class="sec-sub">Prior close, round numbers, support and resistance — the lines where the crowd parks, and where fuel collects.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/line-01-prior-close.html">
+<span class="badge">Key Lines · LINE-01 · Draft lesson</span>
+<h3>The prior close: a map of people, not a wall</h3>
+<p>Yesterday's close shows who is parked where. Acceptance shows who is trapped.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/line-02-round-numbers.html">
+<span class="badge">Key Lines · LINE-02 · Draft lesson</span>
+<h3>Round numbers x000 / x500: where the crowd parks</h3>
+<p>Round numbers matter because people park orders and hope there. Watch acceptance or rejection.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/line-03-support-resistance-crowd-zones.html">
+<span class="badge">Key Lines · LINE-03 · Draft lesson</span>
+<h3>Support & resistance are crowd zones, not magic lines</h3>
+<p>Draw zones, name the people who bought, sold or got trapped there, then read the closes.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Momentum &amp; Confusion draft lessons" id="shelf-momentum-confusion" class="shelf-sec">
+<div class="eyebrow">Shelf 04 · MOM · 2 draft lessons</div>
+<h2>Momentum &amp; Confusion</h2>
+<p class="sec-sub">Fast tape versus slow tape. When momentum pays, and when the sideways confusion zone eats everyone.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/mom-01-momentum-confusion.html">
+<span class="badge">Momentum &amp; Confusion · MOM-01 · Draft lesson</span>
+<h3>Momentum vs confusion: fast tape, slow tape</h3>
+<p>Big closing candles mean travel. Small overlapping candles mean confusion. Decide what day it is.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/mom-02-sideways-chop.html">
+<span class="badge">Momentum &amp; Confusion · MOM-02 · Draft lesson</span>
+<h3>Sideways chop: the confusion zone that eats traders</h3>
+<p>Chop has no trapped crowd and no direction. The correct trade is usually no trade.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Entry Timing draft lessons" id="shelf-entry-timing" class="shelf-sec">
+<div class="eyebrow">Shelf 05 · ENTRY · 2 draft lessons</div>
+<h2>Entry Timing</h2>
+<p class="sec-sub">Early versus late, anticipation versus chasing. The cost of confirmation, and reading the first candle without forcing it.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/entry-01-early-vs-late-entry.html">
+<span class="badge">Entry Timing · ENTRY-01 · Draft lesson</span>
+<h3>Early entry vs late entry: both doors have a price</h3>
+<p>Early gets a better price with less proof. Late gets more proof at a worse price.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/entry-02-first-candle-entry.html">
+<span class="badge">Entry Timing · ENTRY-02 · Draft lesson</span>
+<h3>First-candle entry: green does not always mean buy</h3>
+<p>The first candle is only the first sentence. Read its close against the prior close.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Exit &amp; Booking draft lessons" id="shelf-exit-booking" class="shelf-sec">
+<div class="eyebrow">Shelf 06 · EXIT · 2 draft lessons</div>
+<h2>Exit &amp; Booking</h2>
+<p class="sec-sub">Booking on the stall, holding while candles travel, and controlling greed when the move is yours.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/exit-01-booking-and-holding.html">
+<span class="badge">Exit &amp; Booking · EXIT-01 · Draft lesson</span>
+<h3>When to book profit, when to hold</h3>
+<p>Book when the reason for holding is finished. Hold while candles still travel.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/exit-02-partial-booking.html">
+<span class="badge">Exit &amp; Booking · EXIT-02 · Draft lesson</span>
+<h3>Partial booking: book some, let some ride</h3>
+<p>Take some profit off the table and let the rest breathe — when it helps, and when it costs.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Risk &amp; Survival draft lessons" id="shelf-risk-survival" class="shelf-sec">
+<div class="eyebrow">Shelf 07 · RISK · 2 draft lessons</div>
+<h2>Risk &amp; Survival</h2>
+<p class="sec-sub">Position size and the daily loss limit. Survival first — the market rewards who stays.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/risk-01-position-size-survival.html">
+<span class="badge">Risk &amp; Survival · RISK-01 · Draft lesson</span>
+<h3>Position size: decide size from your stop</h3>
+<p>Wider stop, smaller size — so one wrong trade cannot finish you.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/risk-02-daily-loss-limit.html">
+<span class="badge">Risk &amp; Survival · RISK-02 · Draft lesson</span>
+<h3>Daily loss limit: stop before the day stops you</h3>
+<p>A written daily loss limit protects your capital and your mind.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Mindset draft lessons" id="shelf-mindset" class="shelf-sec">
+<div class="eyebrow">Shelf 08 · MIND · 3 draft lessons</div>
+<h2>Mindset</h2>
+<p class="sec-sub">Revenge trading, FOMO, and the journal that keeps you honest. The shelf you will re-read most.</p>
+<div class="lessons">
+<a class="lesson compact" href="blog/mind-01-revenge-and-recovery.html">
+<span class="badge">Mindset · MIND-01 · Draft lesson</span>
+<h3>Revenge trading: why one loss becomes three</h3>
+<p>The next trade must earn its place, not heal the last loss. Plus a slow recovery plan.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/mind-02-fomo.html">
+<span class="badge">Mindset · MIND-02 · Draft lesson</span>
+<h3>FOMO: the trade you chase is not your trade</h3>
+<p>Missing a move costs zero. Chasing it gives a worse price and a wider stop.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+<a class="lesson compact" href="blog/mind-03-journal-review.html">
+<span class="badge">Mindset · MIND-03 · Draft lesson</span>
+<h3>Journal & review: your memory lies, your journal doesn't</h3>
+<p>A simple 5-minute journal and weekly review, tagging mornings by concept code.</p>
+<div class="meta">DRAFT LESSON · 5 REAL CHART CASES · EDUCATION ONLY</div>
+<div class="read">Read draft lesson →</div>
+</a>
+</div>
+</section>
+
+<section aria-label="Draft status">
 <div class="soon">
-<span class="badge">In preparation</span>
-<h3>The library fills shelf by shelf</h3>
-<p>Momentum, Entry Timing, Exit, Risk and Mindset shelves follow, one deeply studied concept at a time, while the three draft lessons receive Satish's final dictation. Status for every planned concept is shown honestly in the library.</p>
-<div class="read"><a href="learn.html">See all eight shelves and their status →</a></div>
+<span class="badge">Honest status · Drafts for review</span>
+<h3>20 draft lessons — final dictation still coming</h3>
+<p>All 20 concept lessons above are published as drafts so you can see the format — simple English, five real historical chart cases each, a practice exercise. Satish's final dictation is still coming and each lesson must pass the review gate before it is called final, so treat wording as review copy. The two foundation reads are final. Education only — no tips, no calls, no guaranteed returns.</p>
+<div class="read"><a href="learn.html">See the library by shelf and situation →</a></div>
 </div>
 </section>
 

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jaissatish-web.github.io/INDEX/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/learn.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jaissatish-web.github.io/INDEX/blog.html</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/blog/stoploss-hunting.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/blog/3-check-method.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/market.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -20,7 +20,24 @@
   <url><loc>https://jaissatish-web.github.io/INDEX/tools/watchlist-notes.html</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/tools/monthly-pnl-tracker.html</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/tools/day-classifier.html</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/blog/open-01-flat-opening.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/open-02-gap-up-gap-down.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/open-03-opening-range.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/trap-02-trapped-at-round-numbers.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/trap-03-fake-breakout.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jaissatish-web.github.io/INDEX/blog/line-01-prior-close.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/line-02-round-numbers.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/line-03-support-resistance-crowd-zones.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/mom-01-momentum-confusion.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/mom-02-sideways-chop.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/entry-01-early-vs-late-entry.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/entry-02-first-candle-entry.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/exit-01-booking-and-holding.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/exit-02-partial-booking.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/risk-01-position-size-survival.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/risk-02-daily-loss-limit.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/mind-01-revenge-and-recovery.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/mind-02-fomo.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jaissatish-web.github.io/INDEX/blog/mind-03-journal-review.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

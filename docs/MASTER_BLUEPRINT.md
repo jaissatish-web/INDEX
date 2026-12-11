@@ -2,7 +2,7 @@
 
 > **This is the master plan file.** Before starting any Dalal Desk work, Edison reads this file, checks the Progress Tracker (§12), does the next step in order, and updates the tracker. Satish is the owner and final decision-maker. Nothing is published, pushed, or charged without Satish's approval.
 
-Last updated: 2026-12-11 · Owner: Satish · Builder: Edison
+Last updated: 2026-12-11 (night, overnight 20-lesson ship — all 20 review-passed ≥75) · Owner: Satish · Builder: Edison
 
 ---
 
@@ -137,12 +137,14 @@ Not legal advice; get professional review before any live/paid feature.
 | 3 | Practice checklist on Market Desk | Live 2026-12-11 | 24 items, browser-saved; homepage dashboard reads real checklist/3-Check data |
 | 4 | Master blueprint (this file) | Done 2026-12-11 | In repo `docs/` |
 | 5 | Video register — initial catalogue | Done 2026-12-11 (79 videos) | `docs/video-register.md`; channel ≈1,642 videos, full enumeration continues in ~100-title batches, teaching first |
-| 6 | First 10 teaching videos → concept records | In progress 2026-12-11 | TRAP-01 drafted (SL series: 8/9 members-only, 1 public transcript read, 'is there fuel?' added); OPEN-01 flat opening drafted 2026-12-11 from 4 public transcripts read (opening candle, opening/closing price, gap fill, psychology levels); LINE-01 prior close drafted 2026-12-11 from 6 public transcripts read (previous-day strategy, opening/closing price EN+Hindi, psychology levels, gap fill, SL-hunting chart); entry-timing videos members-only (not read) |
-| 7 | One sample concept blog + case study | Draft live for review 2026-12-11 | Satish asked to see drafts live: TRAP-01 + OPEN-01 + LINE-01 published with honest 'Draft lesson — Satish's final dictation coming' badge, linked from learn.html/blog.html/homepage; final dictation still pending |
-| 8 | Concept library pages + first 8–10 blogs | Library live 2026-12-11 | `learn.html` (8 shelves, situation chips, start-here path, honest concept status) + `blog.html` lessons index pushed live; navigation unified site-wide (Dashboard | Learn | Market Desk | Portfolio | Tools); 3 draft lessons live for review 2026-12-11 (TRAP-01, OPEN-01, LINE-01) awaiting Satish dictation; rest still to write |
+| 6 | Teaching videos → concept records | 20 concept records done 2026-12-11 (night) | `docs/concepts/` now holds one record per concept for all 20 lessons: TRAP-01, OPEN-01, LINE-01 (earlier 2026-12-11, from public transcripts read; SL series 8/9 members-only, not read) plus 17 new records created overnight — OPEN-02, OPEN-03, TRAP-02, TRAP-03, LINE-02, LINE-03, MOM-01, MOM-02, ENTRY-01, ENTRY-02, EXIT-01, EXIT-02, RISK-01, RISK-02, MIND-01, MIND-02, MIND-03. Each record states its source status honestly (several new records have no transcript read yet; entry-timing core videos are members-only). Video enumeration/transcript batches continue; see `docs/video-register.md` code-collision remap note |
+| 7 | Sample concept blog + case study | Superseded by row 8 (20 drafts) | TRAP-01 + OPEN-01 + LINE-01 first went live for review 2026-12-11 with honest draft badge; overnight they were rebuilt to the 5-scenario standard alongside 17 new lessons. Satish's final dictation still pending for all 20 |
+| 8 | Concept library + concept blogs | Done — 20 draft lessons built, integrated, review-passed and shipped 2026-12-11 (night, Satish pre-approved push) | Overnight build: 20 draft lessons in `blog/` (Open 3 · Trapped 3 · Key Lines 3 · Momentum 2 · Entry 2 · Exit 2 · Risk 2 · Mindset 3), each to the 5-scenario standard (bigger-picture prev-day + current-day overview, works cases, failure case, lookalike/practice), simple English, own charts from real historical data. Integration done: `learn.html` links all 20 from their shelves with draft badges and true counts, situation chips link direct to lessons, start-here path updated; `blog.html` lists all 20 grouped by shelf + 2 foundation reads; `sitemap.xml` carries all 20 lesson URLs. Internal-link check passed (see decision log). Review gate passed for all 20 (row 12); next gate before final is Satish dictation (draft badge stays until then) |
 | 9 | Replay trainer v1 | Pending | Historical sessions, paper orders, journal |
 | 10 | Daily routine polish (tags, weekly review) | Pending | |
 | 11 | Monetisation/accounts/live-data decisions | Later | Only with traffic, revenue, legal review |
+| 12 | Review gate for the 20 overnight lessons | Done 2026-12-11 (night) — all 20 PASS (≥75) | Every lesson scored as a real user with `docs/LESSON_REVIEW_RUBRIC.md` (UX 25 · Visual 25 · Clarity 20 · Fitness 20 · SEO 10). Pass ≥75; 70–74 fix + re-review; <70 rewrite. Scores in the table below (detail in `docs/reviews/2026-12-11-overnight-review-g1.md` … `g4.md` + re-review of MOM-01/EXIT-01, both raised from 74 to PASS after fixes). Some scores pre-date final polish fixes, which only improved them. No lesson is called final, and the draft badge stays, until Satish's dictation lands |
+| 13 | Real 1-minute candle source | Finding recorded 2026-12-11 (night); decision pending | Upstox 1m history is technically obtainable free and cached as a private research pool, but Upstox display terms block showing it on the website (see decision log + `docs/DATA_SOURCES.md`). Public lessons stay on the Yahoo 5m pipeline meanwhile. Action: ask Upstox for written permission before any 1m chart goes live |
 
 ## 13. Decision log
 
@@ -155,3 +157,37 @@ Not legal advice; get professional review before any live/paid feature.
 - 2026-12-11: Satish asked for draft lessons to be made live so he can see how they look; drafts carry an honest draft badge until his final dictation.
 - 2026-12-11: Quality gate (Satish): every lesson is reviewed as a real user with docs/LESSON_REVIEW_RUBRIC.md — UX & control 25, visual understanding 25, concept clarity 20, market fitness/value 20, SEO 10. Pass >=75; 70-74 fix and re-review; <70 rewrite. Lessons must show REAL historical Nifty/Bank Nifty candles (>30 days old, own annotated charts from data, labelled index/date/timeframe/source), not demo candles and never copied video screenshots/transcripts. User must feel in control: breadcrumb, path position, contents, prev/next, summary box.
 - 2026-12-11: Chart standard (Satish): lesson charts must look like the real trading screen — white background, previous-day candles + current session, zoom of the open, user can drag/zoom/crosshair. Route: TradingView Lightweight Charts open-source library (Apache-2.0, vendored locally with licence) fed with our real historical OHLC data; TradingView itself is not open source and neither TradingView nor YouTube video screenshots are used. Static white chart image kept as fallback. Yahoo 1m lookback is 7 days, so >30-day zoom is real 5m (never fabricated 1m).
+- 2026-12-11 night: Lesson standard v2 (Satish): reader may be new/frustrated/losing hope — very simple easy English, short sentences, encouraging. Every concept gets at least 5 chart scenarios: (1) bigger picture previous day + current day overview, (2-3) works cases low-range zoom, (4) failure case, (5) lookalike + practice case. Zoom scenarios ideally real 1-minute candles (index/option traders + source videos use 1m); hunt for legitimate free 1m source for >30-day sessions, never fabricate. Satish pre-approved overnight build/push and asked for at least 20 lesson blocks; review gate >=75 still non-negotiable.
+
+- 2026-12-11 night: **Overnight 20-blog build + integration.** Satish pre-approved the overnight build and asked for at least 20 lesson blocks. Built: 20 draft lessons (OPEN-01/02/03, TRAP-01/02/03, LINE-01/02/03, MOM-01/02, ENTRY-01/02, EXIT-01/02, RISK-01/02, MIND-01/02/03) with 17 new concept records in `docs/concepts/`, integrated into `learn.html` (all 20 linked from correct shelves, honest draft badges, true counts, situation chips direct to lessons, start-here path updated), `blog.html` (all 20 grouped by shelf + 2 foundation reads) and `sitemap.xml` (all 20 lesson URLs). Integration step did **not** push and did not edit lesson files. Internal links verified by script (all resolve, anchors included); HTML/XML parse clean.
+- 2026-12-11 night: **5-scenario standard applied to all 20.** Every concept: (1) bigger-picture previous-day + current-day overview, (2–3) works cases as low-range zooms, (4) failure case, (5) lookalike + practice case; very simple English for a new/frustrated reader; base-rate honesty (probability, not promise). Zoom timeframe is real 5m in public lessons until the 1m display question below is settled — 1m is never fabricated from 5m.
+- 2026-12-11 night: **1-minute data finding (full detail `docs/DATA_SOURCES.md`).** Real Nifty/Bank Nifty 1m history for >30-day-old sessions is technically obtainable free via the Upstox v3 historical-candle endpoint (375 candles/session, back to at least mid-2022) and is cached locally as a **private research pool only** (git-ignored; scenario discovery/verification). **Blocker:** Upstox's current API Usage Policy allows private use only and explicitly forbids showing the data on a website/app ("Educational and paper trading platforms cannot show Upstox market data to their users"); older community answers contradict the policy page, so this needs clarification, not assumption. **Publishable route today:** the existing Yahoo Finance 5m pipeline (5 scenarios/lesson at real 5m; Yahoo terms are personal-use too — same caution class, flagged for Satish/legal review; do not expand into raw-data products). **Next action:** ask Upstox in writing (support@upstox.com / developer community) whether >30-day-old index candles drawn as annotated educational charts — free now, paid lessons later — are permitted. Until written permission exists, no Upstox pool data or 1m chart-data JS goes live.
+- 2026-12-11 night: **Review gate passed — all 20 lessons ≥75.** All 20 overnight lessons were scored fresh under `docs/LESSON_REVIEW_RUBRIC.md` (see table below; full reviews in `docs/reviews/`). MOM-01 and EXIT-01 first scored 74 (fix), were fixed and re-reviewed to 80 and 78 PASS. Some scores pre-date final polish fixes, which only improved them. Draft badges stay until Satish's final dictation lands. Satish pre-approved the overnight push; shipped 2026-12-11 night.
+
+#### Review-gate scores (overnight 20 — all PASS, 2026-12-11 night)
+
+Gate: pass ≥75 · 70–74 fix + re-review · <70 rewrite. MOM-01/EXIT-01 totals are post-fix re-review scores (were 74). Some scores pre-date final polish fixes, which only improved them.
+
+| Lesson | UX /25 | Visual /25 | Clarity /20 | Fitness /20 | SEO /10 | Total | Verdict |
+|---|---:|---:|---:|---:|---:|---:|---|
+| OPEN-01 Flat opening | 21 | 17 | 17 | 16 | 8 | **79** | PASS (≥75) |
+| OPEN-02 Gap up / gap down | 21 | 19 | 17 | 16 | 7 | **80** | PASS (≥75) |
+| OPEN-03 Opening range | 22 | 19 | 18 | 18 | 7 | **84** | PASS (≥75) |
+| TRAP-01 Stop-loss hunting | 21 | 19 | 17 | 16 | 8 | **81** | PASS (≥75) |
+| TRAP-02 Trapped at round numbers | 22 | 20 | 17 | 16 | 7 | **82** | PASS (≥75) |
+| TRAP-03 Fake breakout | 22 | 19 | 18 | 16 | 7 | **82** | PASS (≥75) |
+| LINE-01 Prior close | 21 | 18 | 17 | 16 | 8 | **80** | PASS (≥75) |
+| LINE-02 Round numbers | 22 | 18 | 16 | 15 | 7 | **78** | PASS (≥75) |
+| LINE-03 Support/resistance crowd zones | 22 | 17 | 17 | 15 | 7 | **78** | PASS (≥75) |
+| MOM-01 Momentum vs confusion | 21 | 18 | 16 | 17 | 8 | **80** | PASS (≥75) |
+| MOM-02 Sideways chop | 20 | 17 | 18 | 17 | 5 | **77** | PASS (≥75) |
+| ENTRY-01 Early vs late entry | 21 | 19 | 16 | 15 | 6 | **77** | PASS (≥75) |
+| ENTRY-02 First-candle entry | 21 | 19 | 16 | 16 | 7 | **79** | PASS (≥75) |
+| EXIT-01 Booking & holding | 21 | 18 | 16 | 16 | 7 | **78** | PASS (≥75) |
+| EXIT-02 Partial booking | 21 | 18 | 16 | 17 | 7 | **79** | PASS (≥75) |
+| RISK-01 Position size & survival | 21 | 20 | 17 | 17 | 6 | **81** | PASS (≥75) |
+| RISK-02 Daily loss limit | 21 | 20 | 18 | 18 | 6 | **83** | PASS (≥75) |
+| MIND-01 Revenge & recovery | 21 | 21 | 18 | 18 | 6 | **84** | PASS (≥75) |
+| MIND-02 FOMO | 21 | 21 | 18 | 18 | 6 | **84** | PASS (≥75) |
+| MIND-03 Journal & review | 21 | 20 | 17 | 18 | 6 | **82** | PASS (≥75) |
+

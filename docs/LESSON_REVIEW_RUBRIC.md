@@ -18,3 +18,14 @@ who wants value in simple English and must feel in control — never jumping aro
 - **70–74: FIX** — fix every listed item, then re-review.
 - **<70: REWRITE** — restructure/rewrite the lesson and re-review from zero.
 Scores must be honest: synthetic/demo candles cap Visual at 10/25; missing contents/breadcrumb caps UX at 15/25; copied transcript/screenshots = automatic fail regardless of total.
+
+## Lesson standard v2 (Satish, 2026-12-11 night)
+- Reader may be **new, frustrated, or losing hope**. Very simple, clear, easy English. Short sentences. Encouraging tone. No jargon without a plain explanation. Never make the reader feel stupid.
+- **At least 5 chart scenarios per concept:**
+  1. Bigger picture: previous day + current day overview (5m, white interactive).
+  2. Classic works case — low-range zoom, real **1-minute** candles preferred (index/option traders and source videos use 1m).
+  3. Second works case — other index or another day, 1m zoom preferred.
+  4. Failure case — the concept fails; honesty builds trust.
+  5. Lookalike/trap case + practice case (question to reader, answer reveal).
+  If real 1m data for >30-day-old sessions is not legitimately available free, use real 5m zooms labelled honestly — never fabricate 1m from 5m. Fewer than 3 real scenarios caps Visual at 15/25; 5 real scenarios required for Visual >20.
+- Base-rate honesty note in every lesson (how often this roughly happens / it is a probability, not a promise).

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050f0b">
 <title>Learn — The Concept Library | Dalal Desk</title>
-<meta name="description" content="Dalal Desk concept library: trading psychology in eight shelves — the open, trapped crowd, key lines, momentum, entry timing, exit, risk and mindset. Simple English, candle examples, education only.">
+<meta name="description" content="Dalal Desk concept library: 20 draft lessons across eight trading-psychology shelves — the open, trapped crowd, key lines, momentum, entry, exit, risk and mindset. Simple English, five real chart cases per lesson, education only.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/learn.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,6 +40,9 @@ h1 em{font-style:italic;background:linear-gradient(100deg,#3ddc97,#d8b978);-webk
 section{padding:40px 0}
 h2{font-family:Fraunces,Georgia,serif;font-size:38px;line-height:1.1;font-weight:600;margin:12px 0 10px;color:#f4f7f2}
 .sec-sub{color:#a9bcae;font-size:16.5px;max-width:720px;margin-bottom:26px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat{padding:10px 16px;border-radius:999px;border:1px solid rgba(216,185,120,.4);background:rgba(216,185,120,.08);font-size:13.5px;font-weight:700;color:#e8efe9}
+.stat b{color:#d8b978;font-weight:900}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{padding:10px 17px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-size:14px;font-weight:600;color:#c9d8cc;transition:.2s}
 .chip:hover{border-color:rgba(216,185,120,.6);color:#fff;transform:translateY(-1px)}
@@ -55,13 +58,16 @@ h2{font-family:Fraunces,Georgia,serif;font-size:38px;line-height:1.1;font-weight
 background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1)}
 .shelf::after{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(216,185,120,.55),transparent)}
 .shelf-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:12px}
+.shelf-head>div{min-width:0}
 .ic{width:48px;height:48px;flex:none;border-radius:14px;display:grid;place-items:center;background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.28);color:#3ddc97}
 .shelf small.code{font-size:10.5px;font-weight:900;letter-spacing:.16em;color:#d8b978}
 .shelf h3{font-family:Fraunces,Georgia,serif;font-size:27px;font-weight:600;color:#fff;line-height:1.15}
 .lvl{margin-left:auto;flex:none;font-size:10px;font-weight:900;letter-spacing:.12em;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#b9c9bd;text-transform:uppercase}
 .shelf>p{font-size:15px;color:#a9bcae;margin-bottom:18px}
 .concepts{list-style:none;padding:0}
-.concepts li{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.07);font-size:14.5px;color:#d7e2d8}
+.concepts li{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.07);font-size:14.5px;color:#d7e2d8}
+.concepts li a{flex:1 1 170px;min-width:0;font-weight:600}
+.concepts li a:hover{color:#fff;text-decoration:underline;text-decoration-color:rgba(61,220,151,.6);text-underline-offset:3px}
 .concepts .cc{font-size:11px;font-weight:900;letter-spacing:.1em;color:#d8b978;min-width:74px}
 .status{margin-left:auto;flex:none;font-size:10px;font-weight:900;letter-spacing:.1em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
 .st-draft{color:#08170f;background:linear-gradient(180deg,#ffe9b0,#d8b978)}
@@ -88,134 +94,137 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e9
 <div class="eyebrow">Learn · Trading psychology, candle by candle</div>
 <h1>The Concept <em>Library</em></h1>
 <p class="sub">Eight shelves. One human mind. Every lesson teaches one psychology concept in simple English — what retail traders are thinking, how it looks on candles, when it works and when it fails. The concepts work in any market; the examples come from Nifty &amp; Bank Nifty.</p>
+<div class="stats" aria-label="Library counts"><span class="stat"><b>20</b> draft lessons</span><span class="stat"><b>8</b> shelves</span><span class="stat"><b>5</b> real chart cases per lesson</span><span class="stat"><b>2</b> foundation reads</span></div>
 </header>
 
 <section aria-label="Search by situation">
 <div class="eyebrow">Find your situation</div>
 <h2>What is today showing you?</h2>
-<p class="sec-sub">Start from the day in front of you, not from chapter one. Pick your situation and go straight to the right shelf.</p>
+<p class="sec-sub">Start from the day in front of you, not from chapter one. Pick your situation and go straight to the lesson that matches it.</p>
 <div class="chips">
-<a class="chip" href="#the-open"><b>Gap-up day</b> — chase or wait?</a>
+<a class="chip" href="blog/open-02-gap-up-gap-down.html"><b>Gap-up / gap-down day</b> — chase or wait?</a>
 <a class="chip" href="blog/open-01-flat-opening.html"><b>Flat opening</b> — what is the secret?</a>
-<a class="chip" href="#momentum-confusion"><b>Sideways market</b> — confusion zone</a>
+<a class="chip" href="blog/open-03-opening-range.html"><b>First 15 minutes</b> — noisy box</a>
+<a class="chip" href="blog/mom-02-sideways-chop.html"><b>Sideways market</b> — confusion zone</a>
+<a class="chip" href="blog/mom-01-momentum-confusion.html"><b>Fast move or slow tape?</b></a>
 <a class="chip" href="blog/trap-01-stop-loss-hunting.html"><b>My stop-loss got hunted</b></a>
+<a class="chip" href="blog/trap-03-fake-breakout.html"><b>Fake breakout</b> — it reversed on me</a>
 <a class="chip" href="blog/line-01-prior-close.html"><b>Price at prior close</b></a>
-<a class="chip" href="#entry-timing"><b>I always enter late</b></a>
-<a class="chip" href="#exit-booking"><b>Profit booking</b> — hold or exit?</a>
-<a class="chip" href="#risk-survival"><b>Expiry day</b> — how much risk?</a>
-<a class="chip" href="#mindset"><b>Revenge feeling</b> after a loss</a>
+<a class="chip" href="blog/line-02-round-numbers.html"><b>Price at a round number</b></a>
+<a class="chip" href="blog/entry-01-early-vs-late-entry.html"><b>I always enter late</b></a>
+<a class="chip" href="blog/entry-02-first-candle-entry.html"><b>First candle is green</b> — buy?</a>
+<a class="chip" href="blog/exit-01-booking-and-holding.html"><b>Profit booking</b> — hold or exit?</a>
+<a class="chip" href="blog/risk-01-position-size-survival.html"><b>How much size</b> is safe?</a>
+<a class="chip" href="blog/risk-02-daily-loss-limit.html"><b>Losing day</b> — when to stop?</a>
+<a class="chip" href="blog/mind-01-revenge-and-recovery.html"><b>Revenge feeling</b> after a loss</a>
+<a class="chip" href="blog/mind-02-fomo.html"><b>FOMO</b> — everyone else is in</a>
 </div>
 </section>
 
 <section aria-label="Beginner start here path">
 <div class="eyebrow">New here?</div>
 <h2>Start here, in this order</h2>
-<p class="sec-sub">Four steps before anything advanced. Draft lessons are live for review with real historical Nifty/Bank Nifty candle cases. Paper practice only — your first job is to see the crowd, not to trade it.</p>
+<p class="sec-sub">Four steps before anything advanced, then work through the shelves in order — Open, Trapped, Key Lines, Momentum, Entry, Exit, Risk, Mindset. All 20 lessons are drafts for review with real historical Nifty/Bank Nifty candle cases. Paper practice only — your first job is to see the crowd, not to trade it. Tick the <a href="market.html#practice-checklist" style="color:#3ddc97;font-weight:700">daily checklist</a> alongside.</p>
 <div class="path">
 <a class="step" href="blog/3-check-method.html"><small>STEP 1 · FOUNDATION READ</small><h3>Classify the day</h3><p>The 3-Check Method: momentum, trade/OI and the gap tell you if today is FAST, WAIT or NEVER.</p></a>
 <a class="step" href="blog/line-01-prior-close.html"><small>STEP 2 · LINE-01 DRAFT LESSON</small><h3>Respect the prior close</h3><p>Yesterday's closing price is the line the whole crowd watches. Learn why it matters before any entry.</p></a>
-<a class="step" href="blog/trap-01-stop-loss-hunting.html"><small>STEP 3 · TRAP-01 DRAFT LESSON</small><h3>See the stop hunt</h3><p>Why your stop-loss keeps getting hit, where the crowd parks stops, and how the trap is built.</p></a>
-<a class="step" href="market.html#practice-checklist"><small>STEP 4 · DAILY HABIT</small><h3>Run the checklist</h3><p>24 rules, ticked in your browser every day. Process quality first; profit is a by-product.</p></a>
+<a class="step" href="blog/open-01-flat-opening.html"><small>STEP 3 · OPEN-01 DRAFT LESSON</small><h3>Read the open calmly</h3><p>Flat, gap or opening range — the first candles select the day's branch and trap a different crowd.</p></a>
+<a class="step" href="blog/trap-01-stop-loss-hunting.html"><small>STEP 4 · TRAP-01 DRAFT LESSON</small><h3>See the stop hunt</h3><p>Why your stop-loss keeps getting hit, where the crowd parks stops, and how the trap is built.</p></a>
 </div>
 </section>
 
 <section aria-label="Concept shelves">
 <div class="eyebrow">The eight shelves</div>
 <h2>One language across the platform</h2>
-<p class="sec-sub">Every concept carries a code — TRAP-01, OPEN-01 — that you will meet again in the checklist, journal and tools. Lessons are being built shelf by shelf from deep study; status is shown honestly on every concept.</p>
+<p class="sec-sub">20 draft lessons, every shelf filled. Each concept carries a code — TRAP-01, OPEN-01 — that you will meet again in the checklist, journal and tools. Every lesson is a draft until Satish's final dictation and the review gate pass it; the badge on each lesson says so honestly.</p>
 
 <div class="shelves">
 
 <article class="shelf" id="the-open">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3M5.6 5.6l2.2 2.2M18.4 5.6l-2.2 2.2M3 18h18M7 18a5 5 0 0 1 10 0"/></svg></span>
-<div><small class="code">OPEN · SHELF 01</small><h3>The Open</h3></div><span class="lvl">Beginner</span></div>
-<p>The first candles select the day's branch. Gap-up, gap-down, flat open or runaway gap — each one traps a different crowd.</p>
+<div><small class="code">OPEN · SHELF 01 · 3 DRAFT LESSONS</small><h3>The Open</h3></div><span class="lvl">Beginner</span></div>
+<p>The first candles select the day's branch. Gap-up, gap-down, flat open or opening range — each one traps a different crowd.</p>
 <ul class="concepts">
-<li><span class="cc">OPEN-01</span> <a href="blog/open-01-flat-opening.html">The flat opening secret</a> <span class="status st-draft">Draft lesson</span> <a class="read" href="blog/open-01-flat-opening.html">Read draft lesson →</a></li>
-<li><span class="cc">OPEN-02</span> Opening &amp; closing price psychology <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">OPEN-03</span> Evening plan branches: gap, flat, gap-down <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">OPEN-01</span> <a href="blog/open-01-flat-opening.html">The flat opening: a question, not a signal</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">OPEN-02</span> <a href="blog/open-02-gap-up-gap-down.html">Gap up or gap down? First ask who is trapped</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">OPEN-03</span> <a href="blog/open-03-opening-range.html">The opening range: let the first fight finish</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 </article>
 
 <article class="shelf" id="trapped-crowd">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span>
-<div><small class="code">TRAP · SHELF 02</small><h3>Trapped Crowd</h3></div><span class="lvl">Beginner+</span></div>
+<div><small class="code">TRAP · SHELF 02 · 3 DRAFT LESSONS</small><h3>Trapped Crowd</h3></div><span class="lvl">Beginner+</span></div>
 <p>Who is trapped, where their stops are parked, and how their forced exit becomes the real move.</p>
 <ul class="concepts">
-<li><span class="cc">TRAP-01</span> <a href="blog/trap-01-stop-loss-hunting.html">Stop-loss hunting</a> <span class="status st-draft">Draft lesson</span> <a class="read" href="blog/trap-01-stop-loss-hunting.html">Read draft lesson →</a></li>
-<li><span class="cc">TRAP-02</span> How buyers &amp; sellers get trapped <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">TRAP-01</span> <a href="blog/trap-01-stop-loss-hunting.html">Stop-loss hunting: why price takes your stop</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">TRAP-02</span> <a href="blog/trap-02-trapped-at-round-numbers.html">Trapped at round numbers: one small exit door</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">TRAP-03</span> <a href="blog/trap-03-fake-breakout.html">The fake breakout: the break that eats the breakers</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
-<a class="read" href="blog/stoploss-hunting.html">Read the foundation article →</a>
+<a class="read" href="blog/stoploss-hunting.html">Read the foundation article on stop-loss hunting →</a>
 </article>
 
 <article class="shelf" id="key-lines">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18" stroke-dasharray="4 3"/><path d="M7 19V9M12 16V6M17 19V8"/></svg></span>
-<div><small class="code">LINE · SHELF 03</small><h3>Key Lines</h3></div><span class="lvl">Beginner</span></div>
+<div><small class="code">LINE · SHELF 03 · 3 DRAFT LESSONS</small><h3>Key Lines</h3></div><span class="lvl">Beginner</span></div>
 <p>Prior close, round numbers, support and resistance — the lines where the crowd parks, and where fuel collects.</p>
 <ul class="concepts">
-<li><span class="cc">LINE-01</span> <a href="blog/line-01-prior-close.html">Prior close: the key line</a> <span class="status st-draft">Draft lesson</span> <a class="read" href="blog/line-01-prior-close.html">Read draft lesson →</a></li>
-<li><span class="cc">LINE-02</span> Round numbers &amp; crowd parking <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">LINE-01</span> <a href="blog/line-01-prior-close.html">The prior close: a map of people, not a wall</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">LINE-02</span> <a href="blog/line-02-round-numbers.html">Round numbers x000 / x500: where the crowd parks</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">LINE-03</span> <a href="blog/line-03-support-resistance-crowd-zones.html">Support & resistance are crowd zones, not magic lines</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 </article>
 
 <article class="shelf" id="momentum-confusion">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/></svg></span>
-<div><small class="code">MOM · SHELF 04</small><h3>Momentum &amp; Confusion</h3></div><span class="lvl">Intermediate</span></div>
-<p>Fast tape versus slow tape. When momentum pays, when the sideways confusion zone eats everyone, and what index divergence warns.</p>
+<div><small class="code">MOM · SHELF 04 · 2 DRAFT LESSONS</small><h3>Momentum &amp; Confusion</h3></div><span class="lvl">Intermediate</span></div>
+<p>Fast tape versus slow tape. When momentum pays, and when the sideways confusion zone eats everyone.</p>
 <ul class="concepts">
-<li><span class="cc">MOM-01</span> Reading the session recap <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MOM-02</span> Price action, candle by candle <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MOM-03</span> Chart patterns in a live market <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MOM-04</span> Weekly trend &amp; opportunity scan <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">MOM-01</span> <a href="blog/mom-01-momentum-confusion.html">Momentum vs confusion: fast tape, slow tape</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">MOM-02</span> <a href="blog/mom-02-sideways-chop.html">Sideways chop: the confusion zone that eats traders</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 </article>
 
 <article class="shelf" id="entry-timing">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>
-<div><small class="code">ENTRY · SHELF 05</small><h3>Entry Timing</h3></div><span class="lvl">Intermediate</span></div>
-<p>Early versus late, anticipation versus chasing. The cost of confirmation, and planning the trade before the candle forces you.</p>
+<div><small class="code">ENTRY · SHELF 05 · 2 DRAFT LESSONS</small><h3>Entry Timing</h3></div><span class="lvl">Intermediate</span></div>
+<p>Early versus late, anticipation versus chasing. The cost of confirmation, and reading the first candle without forcing it.</p>
 <ul class="concepts">
-<li><span class="cc">ENTRY-01</span> Early entry vs late entry <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">ENTRY-02</span> Taking the right entry <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">ENTRY-03</span> Using a setup without forcing it <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">ENTRY-04</span> Plan one trade, completely <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">ENTRY-01</span> <a href="blog/entry-01-early-vs-late-entry.html">Early entry vs late entry: both doors have a price</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">ENTRY-02</span> <a href="blog/entry-02-first-candle-entry.html">First-candle entry: green does not always mean buy</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 </article>
 
 <article class="shelf" id="exit-booking">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M4 10l6-5 4 4 6-6"/><path d="M15 3h5v5"/></svg></span>
-<div><small class="code">EXIT · SHELF 06</small><h3>Exit &amp; Booking</h3></div><span class="lvl">Intermediate</span></div>
-<p>Normal targets, booking on the stall, and controlling greed when the move is yours.</p>
+<div><small class="code">EXIT · SHELF 06 · 2 DRAFT LESSONS</small><h3>Exit &amp; Booking</h3></div><span class="lvl">Intermediate</span></div>
+<p>Booking on the stall, holding while candles travel, and controlling greed when the move is yours.</p>
 <ul class="concepts">
-<li><span class="cc">EXIT-01</span> Reading price targets <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">EXIT-02</span> Profit booking without regret <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">EXIT-01</span> <a href="blog/exit-01-booking-and-holding.html">When to book profit, when to hold</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">EXIT-02</span> <a href="blog/exit-02-partial-booking.html">Partial booking: book some, let some ride</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 </article>
 
 <article class="shelf" id="risk-survival">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-<div><small class="code">RISK · SHELF 07</small><h3>Risk &amp; Survival</h3></div><span class="lvl">Beginner</span></div>
-<p>Invalidation, position size, expiry caution and the daily loss limit. Survival first — the market rewards who stays.</p>
+<div><small class="code">RISK · SHELF 07 · 2 DRAFT LESSONS</small><h3>Risk &amp; Survival</h3></div><span class="lvl">Beginner</span></div>
+<p>Position size and the daily loss limit. Survival first — the market rewards who stays.</p>
 <ul class="concepts">
-<li><span class="cc">RISK-01</span> Where the stop-loss belongs <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">RISK-02</span> The power of a small edge <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">RISK-01</span> <a href="blog/risk-01-position-size-survival.html">Position size: decide size from your stop</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">RISK-02</span> <a href="blog/risk-02-daily-loss-limit.html">Daily loss limit: stop before the day stops you</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
 <a class="read" href="tools/position-size-calculator.html">Practise with the position-size tool →</a>
 </article>
 
 <article class="shelf" id="mindset">
 <div class="shelf-head"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-3.5-8-6.6-8-11a5 5 0 0 1 8-3.4A5 5 0 0 1 20 10c0 4.4-4 7.5-8 11z"/></svg></span>
-<div><small class="code">MIND · SHELF 08</small><h3>Mindset</h3></div><span class="lvl">All levels</span></div>
-<p>Patience, revenge trading, overtrading and accepting WAIT days. The shelf you will re-read most.</p>
+<div><small class="code">MIND · SHELF 08 · 3 DRAFT LESSONS</small><h3>Mindset</h3></div><span class="lvl">All levels</span></div>
+<p>Revenge trading, FOMO, and the journal that keeps you honest. The shelf you will re-read most.</p>
 <ul class="concepts">
-<li><span class="cc">MIND-01</span> Time vs process <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-02</span> Hidden mistakes behind losses <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-03</span> Psychology at all-time highs <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-04</span> Decisions without panic <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-05</span> Progress over time <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-06</span> Patience as a position <span class="status st-prep">In preparation</span></li>
-<li><span class="cc">MIND-07</span> Most-asked questions <span class="status st-prep">In preparation</span></li>
+<li><span class="cc">MIND-01</span> <a href="blog/mind-01-revenge-and-recovery.html">Revenge trading: why one loss becomes three</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">MIND-02</span> <a href="blog/mind-02-fomo.html">FOMO: the trade you chase is not your trade</a> <span class="status st-draft">Draft lesson</span></li>
+<li><span class="cc">MIND-03</span> <a href="blog/mind-03-journal-review.html">Journal & review: your memory lies, your journal doesn't</a> <span class="status st-draft">Draft lesson</span></li>
 </ul>
+<a class="read" href="tools/trade-journal.html">Open the trade journal tool →</a>
 </article>
 
 </div>
@@ -224,7 +233,7 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e9
 <section>
 <div class="note-panel">
 <h3>How this library is being built</h3>
-<p>Each concept is studied deeply, then taught in Dalal Desk's own words with our own recreated candle examples — setup, ten minutes later, fifty minutes later — including the days the concept fails. Three draft lessons are live for review — TRAP-01, OPEN-01 and LINE-01 — with Satish's final dictation still coming; the other shelves fill one concept at a time. No tips, no calls, no guaranteed returns — education only, so your understanding grows in every market.</p>
+<p>Each concept is studied deeply, then taught in Dalal Desk's own words with real historical candle cases — a bigger-picture previous-day + current-day overview, cases where it works, a case where it fails, and a practice case. All 20 lessons across the eight shelves are drafts for review: Satish's final dictation is still coming, and each lesson must pass the review gate before it is called final. No tips, no calls, no guaranteed returns — education only, so your understanding grows in every market.</p>
 </div>
 </section>
 

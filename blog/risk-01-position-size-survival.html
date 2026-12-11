@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#050f0b">
+<title>Position Size for Beginners: Decide Size From Your Stop (RISK-01) | Dalal Desk</title>
+<meta name="description" content="Simple position-size maths with five real Nifty and Bank Nifty chart cases: wider stop, smaller size, so one wrong trade cannot finish you. Education only, not investment advice.">
+<link rel="canonical" href="https://jaissatish-web.github.io/INDEX/blog/risk-01-position-size-survival.html">
+<meta property="og:title" content="Position Size for Beginners: Decide Size From Your Stop (RISK-01) | Dalal Desk">
+<meta property="og:description" content="Simple position-size maths with five real Nifty and Bank Nifty chart cases: wider stop, smaller size, so one wrong trade cannot finish you. Education only, not investment advice.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jaissatish-web.github.io/INDEX/blog/risk-01-position-size-survival.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<!-- DRAFT LIVE FOR REVIEW — Satish approved publishing drafts to see how they look; his final dictation is still coming. Do not present this draft text as final. -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#d7e2d8;line-height:1.65;
+background:radial-gradient(900px 520px at 85% -5%,rgba(20,160,105,.25),transparent 60%),radial-gradient(760px 480px at -10% 22%,rgba(201,164,92,.12),transparent 60%),#050f0b}
+a{text-decoration:none;color:inherit}.wrap{max-width:920px;margin:auto;padding:0 26px;position:relative}
+body>nav{position:sticky;top:0;z-index:9;background:rgba(5,15,11,.96);border-bottom:1px solid rgba(255,255,255,.07)}
+.navin{display:flex;align-items:center;gap:30px;padding:15px 0;max-width:1280px;margin:auto;padding-left:26px;padding-right:26px}
+.logo{display:flex;align-items:center;gap:12px;font-family:Fraunces,Georgia,serif;font-size:23px;color:#f4f7f2}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#0a1f15;font-weight:900;background:linear-gradient(140deg,#f0d79a,#c9a45c 55%,#9a7a36);box-shadow:0 8px 22px rgba(201,164,92,.35)}
+.logo small{display:block;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.3em;color:#8fae9c;font-weight:700}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:600;color:#b9c9bd;flex-wrap:wrap}
+.links a:hover{color:#fff}
+.hero{padding:64px 0 10px}
+.eyebrow{letter-spacing:.26em;font-size:11.5px;font-weight:800;color:#d8b978;text-transform:uppercase}
+.draft{display:inline-block;margin-left:12px;padding:3px 11px;border-radius:999px;border:1px solid rgba(216,185,120,.55);color:#d8b978;font-size:11px;letter-spacing:.14em;font-weight:800;vertical-align:2px}
+h1{font-family:Fraunces,Georgia,serif;font-size:54px;line-height:1.06;font-weight:600;color:#f4f7f2;margin:18px 0 16px}
+h1 em{font-style:italic;background:linear-gradient(100deg,#3ddc97,#d8b978);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oneline{font-size:20px;color:#e8efe9;border-left:3px solid #c9a45c;padding:6px 0 6px 18px;margin:22px 0 8px;max-width:760px}
+.meta{color:#8fae9c;font-size:13.5px;font-weight:600;letter-spacing:.04em}
+section{padding:34px 0 6px}
+h2{font-family:Fraunces,Georgia,serif;font-size:32px;font-weight:600;color:#f4f7f2;margin-bottom:12px}
+h3{font-size:17px;color:#f0d79a;margin:18px 0 6px}
+p{margin:0 0 14px;font-size:17px;max-width:780px}
+strong{color:#fff}
+ul{margin:0 0 16px 20px;font-size:16.5px;max-width:780px}li{margin-bottom:8px}
+.card{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:26px 28px;margin:20px 0;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 8px}
+.frame{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:16px}
+.frame .t{font-size:11px;letter-spacing:.2em;font-weight:800;color:#d8b978;text-transform:uppercase;margin-bottom:8px}
+.frame p{font-size:14.5px;color:#b9c9bd;margin:10px 0 0}
+.frame p b{color:#f4f7f2}
+svg{width:100%;height:auto;display:block}
+.caption{font-size:13px;color:#8fae9c;font-style:italic}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.good{border-top:3px solid #3ddc97}.bad{border-top:3px solid #ff7a66}
+.btn{display:inline-block;padding:13px 25px;border-radius:999px;font-weight:700;font-size:15px;margin:6px 10px 6px 0}
+.btn-p{color:#08170f;background:linear-gradient(180deg,#ffe9b0,#e3c276 45%,#c9a45c);box-shadow:0 12px 30px rgba(201,164,92,.3)}
+.btn-g{border:1px solid rgba(255,255,255,.2);color:#e8efe9;background:rgba(255,255,255,.04)}
+.foot{border-top:1px solid rgba(255,255,255,.08);margin-top:56px;padding:30px 0 46px;color:#8fae9c;font-size:13.5px}
+@media(max-width:760px){h1{font-size:38px}.frames,.two{grid-template-columns:1fr}.links{gap:16px;font-size:13.5px}.hero{padding-top:42px}}
+
+.crumbs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:#8fae9c;font-size:13.5px;font-weight:700;margin:26px 0 0}
+.crumbs a{color:#d8b978}.crumbs a:hover{text-decoration:underline}
+.pathbar{display:flex;gap:10px;align-items:center;margin:14px 0 0;color:#b9c9bd;font-size:13.5px;font-weight:700}
+.pathbar .dots{display:flex;gap:6px}.pathbar .dot{width:34px;height:6px;border-radius:99px;background:rgba(255,255,255,.14)}
+.pathbar .dot.on{background:linear-gradient(90deg,#3ddc97,#d8b978)}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 4px}
+.summary .s{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:18px}
+.summary .k{font-size:11px;letter-spacing:.2em;font-weight:800;color:#d8b978;text-transform:uppercase;margin-bottom:7px}
+.summary p{font-size:15px;color:#cfe0d3;margin:0}
+.toc{position:sticky;top:66px;z-index:8;display:flex;gap:8px;overflow-x:auto;padding:12px 2px;margin:18px 0 0;background:rgba(5,15,11,.97);backdrop-filter:blur(8px);scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{white-space:nowrap;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);font-size:13.5px;font-weight:700;color:#cfe0d3;background:rgba(255,255,255,.04)}
+.toc a:hover{border-color:#d8b978;color:#fff}
+.tvchart{background:#fff;border-radius:14px;overflow:hidden;margin:22px 0 8px;border:1px solid #d1d4dc;color:#131722}
+.tvchart-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid #e0e3eb;background:#fff}
+.tvchart-legend{font-size:14px;color:#131722}.tvchart-legend strong{color:#131722}.tvchart-legend span{color:#5d606b;font-size:13px}
+.tvchart-btns{display:flex;gap:6px;flex-wrap:wrap}
+.tvchart-btns button{font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:8px;border:1px solid #d1d4dc;background:#f0f3fa;color:#363a45;cursor:pointer}
+.tvchart-btns button.on{background:#2962ff;border-color:#2962ff;color:#fff}
+.tvchart-canvas{width:100%;height:460px}
+.tvchart-foot{padding:8px 12px;font-size:12.5px;color:#787b86;border-top:1px solid #e0e3eb;background:#fff}
+@media(max-width:760px){.tvchart-canvas{height:380px}}
+.realchart{margin:22px 0 8px}.realchart img{width:100%;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);display:block}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:44px 0 0}
+.prevnext a{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;background:rgba(255,255,255,.03)}
+.prevnext .k{font-size:11px;letter-spacing:.2em;font-weight:800;color:#d8b978;text-transform:uppercase}
+.prevnext .t{font-family:Fraunces,Georgia,serif;font-size:20px;color:#f4f7f2;margin-top:5px}
+.prevnext .next{text-align:right}
+@media(max-width:760px){.summary,.prevnext{grid-template-columns:1fr}.toc{top:60px}}
+section{scroll-margin-top:140px}
+@media(max-width:760px){.links a:nth-child(3),.links a:nth-child(4),.links a:nth-child(5){display:none}.toc{top:62px}.logo{font-size:19px}.logo small{display:none}.mark{width:34px;height:34px}.navin{gap:16px;padding-top:12px;padding-bottom:12px}.links{flex-wrap:nowrap;gap:14px}section{scroll-margin-top:128px}}
+</style>
+</head>
+<body>
+<nav><div class="navin">
+  <a class="logo" href="../index.html"><span class="mark">₹</span><span>Dalal Desk<small>TRADING PSYCHOLOGY</small></span></a>
+  <div class="links"><a href="../index.html">Dashboard</a><a href="../learn.html" class="active">Learn</a><a href="../market.html">Market Desk</a><a href="../tools/portfolio-tracker.html">Portfolio</a><a href="../tools.html">Tools</a></div>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">Risk &amp; Survival · Concept RISK-01<span class="draft">Draft lesson — Satish's final dictation coming</span></div>
+  <h1>Position size: first decide how much you can lose, <em>then decide size.</em></h1>
+  <p class="oneline">Your first job is not profit. Your first job is to stay in the game. Size comes from your stop distance — never from hope, and never from the profit you want.</p>
+  <p class="meta">Beginner · Simple English · Five real historical candle cases · Education only</p>
+</header>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../learn.html">Learn</a><span>›</span><a href="../learn.html#risk-survival">Risk &amp; Survival</a><span>›</span><span>RISK-01</span></nav>
+<div class="pathbar"><span>Risk &amp; Survival · Lesson 1 of 2</span><span class="dots"><span class="dot on"></span><span class="dot"></span></span><span>· 12 min read</span></div>
+<div class="summary">
+<div class="s"><div class="k">What you'll learn</div><p>How to set size from stop distance, so one wrong idea stays a small, planned loss.</p></div>
+<div class="s"><div class="k">Practice</div><p>Do the size maths on all five cases before you look at what price did next.</p></div>
+<div class="s"><div class="k">Daily checklist</div><p>Use it with <a href="../market.html#practice-checklist" style="color:#d8b978;font-weight:700">today's practice checklist</a>, the <a href="../market.html#three-check" style="color:#d8b978;font-weight:700">3-Check</a> and the <a href="../tools/trade-journal.html" style="color:#d8b978;font-weight:700">trade journal</a>.</p></div>
+</div>
+<nav class="toc" aria-label="Lesson contents"><a href="#what-retail-traders-are-thinking">What retail traders are thinking</a><a href="#see-it-on-candles">See it on candles</a><a href="#five-real-cases">Five real cases</a><a href="#when-it-works-when-it-fails">When it works, when it fails</a><a href="#practice-exercise-pause-and-predict">Practice exercise</a></nav>
+
+<section id="what-retail-traders-are-thinking"><h2>What retail traders are thinking</h2>
+<p>If you have lost big once, please read this slowly. You are not alone, and you are not foolish. Almost every trader has taken a size that was too big. The feeling is normal. The fix is also simple, and you can learn it.</p>
+<p>Many of us think: “Bigger size means faster recovery.” Or: “This setup looks very good, small size is a waste.” So we keep the same quantity in every trade. Then one fast day comes. The stop is far away, the size is big, and one trade takes what five good trades made.</p>
+<p>Here is the kind truth: <strong>direction can be wrong often. Size must never be wrong big.</strong> A small planned loss is tuition. An oversized loss can end your learning.</p>
+</section>
+
+<aside class="glossary-box" aria-label="Words we use">
+<div class="k">Words we use</div>
+<ul>
+<li><strong>Prior close</strong> — yesterday's closing price. The blue dashed line on our charts.</li>
+<li><strong>Wick</strong> — the thin line on a candle. It shows price went there, but did not stay there.</li>
+<li><strong>Close back / reclaim</strong> — a candle closes back on the other side of a line after poking past it.</li>
+<li><strong>Acceptance</strong> — candles close past a line and stay there. The move is being accepted, not rejected.</li>
+<li><strong>Invalidation</strong> — the point where the idea is finished. Past it, the read is wrong, not early.</li>
+<li><strong>Trapped crowd / fuel</strong> — traders stuck on the wrong side of a line. Their forced exits can push price further.</li>
+<li><strong>Retest</strong> — price comes back to a line it already crossed, to test it again.</li>
+<li><strong>Base rate</strong> — how often something happened in a sample. A few chosen cases are a lesson, not a statistic.</li>
+</ul>
+</aside>
+<section id="see-it-on-candles"><h2>See it on candles</h2>
+<p>Risk is not a candle pattern. But candles tell you where your honest stop is. The stop is the line where your idea is proved wrong — for example, below the prior close if you are long (buying). “Long” means you gain if price rises. “Short” means you gain if price falls.</p>
+<h3>Signs to recognise</h3>
+<ul>
+<li><strong>Wide candles = wide stop = smaller size.</strong> If one 5-minute candle travels 200 points, a 30-point stop is inside the noise.</li>
+<li><strong>Calm candles near a line:</strong> stop distance is small, so the same rupee risk allows a bigger size. Same risk, different size.</li>
+<li><strong>No nearby line:</strong> there is no honest stop. That means no trade, or a very small size. Never full size on hope.</li>
+<li><strong>Price closes beyond your line and holds:</strong> the idea is finished. Adding more (“averaging”) makes size biggest exactly when you are most wrong.</li>
+</ul>
+<div class="card"><h3 style="margin-top:0">Simple worked numbers (education only — not advice for your money)</h3>
+<p>Say your planned risk on one trade is <strong>₹500</strong>. This is only an example number.</p><p><strong>Important:</strong> index points are not option premium. The numbers below are an index-point illustration — they treat the stop distance as rupees lost per unit. If you buy options, the premium usually moves less than the index, and by a different amount depending on strike, expiry and time decay. So do not copy an index stop distance straight into an option size. Work out the premium loss per unit first, then divide.</p>
+<ul>
+<li>Stop distance is ₹10 per unit → size = 500 ÷ 10 = <strong>50 units</strong>.</li>
+<li>Stop distance is ₹25 per unit → size = 500 ÷ 25 = <strong>20 units</strong>.</li>
+<li>Stop distance is ₹50 per unit → size = 500 ÷ 50 = <strong>10 units</strong>.</li>
+</ul>
+<p>The stop got wider. The size got smaller. The rupee risk stayed the same. That is the whole lesson. Charges and slippage (a slightly worse price than expected) can make the real loss a little bigger, so keep some margin. No size formula can promise profit.</p></div>
+</section>
+
+<section id="five-real-cases"><h2>Five real cases</h2>
+  <p>Real Nifty / Bank Nifty 5-minute candles, more than 30 days old, for education. Blue dashed line = prior close (previous session's close in this data, rounded in the text). Drag, pinch or scroll to inspect each chart. The candles show the situation that creates the emotion — your decision at that moment is the lesson.</p>
+
+  <div class="scenario">
+    <div class="scenario-kicker">Case 1 of 5 · Bigger picture</div>
+    <h3>Bank Nifty, 23 Oct 2026 — a fast fall where size decided survival</h3>
+    <p>Yesterday Bank Nifty closed near 54,926 (blue line). Today it opened at 54,980, almost flat. Then sellers took control, candle after candle. This is the bigger picture: yesterday into today.</p>
+    <div data-chart-id="risk-01-s1" aria-label="Interactive real Bank Nifty 5-minute chart, 23 Oct 2026: a fast fall where size decided survival. Previous session 22 Oct 2026 from 13:00 plus today to 11:15."></div>
+    <figure class="realchart" data-chart-fallback-for="risk-01-s1"><img src="../assets/charts/risk-01-white-2026-10-23.svg" alt="Interactive real Bank Nifty 5-minute chart, 23 Oct 2026: a fast fall where size decided survival. Previous session 22 Oct 2026 from 13:00 plus 23 Oct 2026 to 11:15, prior close line near 54,926." loading="lazy">
+    <figcaption class="caption">Real historical candles: Bank Nifty, previous session 22 Oct 2026 (from 13:00) + 23 Oct 2026 to 11:15, 5-minute timeframe, IST. White chart drawn by Dalal Desk from Yahoo Finance data — not a TradingView or video screenshot. Use Overview to see yesterday into today, Zoom for the open. Education only.</figcaption></figure>
+    <ul>
+      <li><strong>Previous day — who is parked?</strong> Price closed near 54,926. Buyers who stayed overnight had stops below that line.</li>
+      <li><strong>09:15 — the first candle falls hard.</strong> It opened at 54,980 and closed at 54,757, with a low of 54,699. In five minutes, price was already about 227 points below the prior close.</li>
+      <li><strong>By 10:05 — about 54,233.</strong> A long trade with a planned stop below the line was out with a small loss. A long trade with big size and no stop was now in deep pain — and tempted to average.</li>
+    </ul>
+  </div>
+  <div class="scenario">
+    <div class="scenario-kicker">Case 2 of 5 · Classic case</div>
+    <h3>Nifty 50, 29 Oct 2026 — calm candles, small stop distance</h3>
+    <p>Prior close was near 22,699. Nifty opened at 22,691, almost on the line. Candles stayed small and price slowly climbed. This is the classic calm case.</p>
+    <div data-chart-id="risk-01-s2" data-chart-height="380" aria-label="Interactive real Nifty 50 5-minute chart, 29 Oct 2026: calm candles, small stop distance."></div>
+    <p class="caption">Real Nifty 50 5-minute candles, 29 Oct 2026 09:15–11:00 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close (near 22,699). Education only.</p>
+    <ul>
+      <li><strong>09:15 — small first candle.</strong> Low 22,657, close 22,717. The line was close, so an honest stop was not far away.</li>
+      <li><strong>By 10:05 — 22,793.</strong> Price moved about 94 points above the prior close, in small steps. No panic candles.</li>
+      <li><strong>Lesson:</strong> when stop distance is small, the same ₹500 example risk allows more units. Calm tape, normal size. Fast tape, smaller size.</li>
+    </ul>
+  </div>
+  <div class="scenario">
+    <div class="scenario-kicker">Case 3 of 5 · Second case</div>
+    <h3>Bank Nifty, 29 Oct 2026 — same morning, bigger points, smaller size</h3>
+    <p>Same date, other index. Bank Nifty prior close was near 54,267. It opened lower at 54,168, dipped to 54,051, then climbed through the line.</p>
+    <div data-chart-id="risk-01-s3" data-chart-height="380" aria-label="Interactive real Bank Nifty 5-minute chart, 29 Oct 2026: same morning, bigger points, smaller size."></div>
+    <p class="caption">Real Bank Nifty 5-minute candles, 29 Oct 2026 09:15–11:00 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close (near 54,267). Education only.</p>
+    <ul>
+      <li><strong>09:15 — dip first.</strong> Low 54,051, close 54,246. The first candle alone travelled about 259 points from high to low.</li>
+      <li><strong>By 10:05 — 54,514.</strong> Price was above the prior close and climbing.</li>
+      <li><strong>Lesson:</strong> Bank Nifty points are bigger than Nifty points. If your stop must sit below 54,051, the distance is large — so size must be smaller for the same rupee risk.</li>
+    </ul>
+  </div>
+  <div class="scenario">
+    <div class="scenario-kicker">Case 4 of 5 · Failure / pain case</div>
+    <h3>Nifty 50, 23 Oct 2026 — the pain case: averaging into a fall</h3>
+    <p>This is the failure case, and it is important. Prior close near 22,688. Nifty opened higher at 22,742. It looked strong for one candle. Then it fell all morning.</p>
+    <div data-chart-id="risk-01-s4" data-chart-height="380" aria-label="Interactive real Nifty 50 5-minute chart, 23 Oct 2026: the pain case: averaging into a fall."></div>
+    <p class="caption">Real Nifty 50 5-minute candles, 23 Oct 2026 09:15–11:00 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close (near 22,688). Education only.</p>
+    <ul>
+      <li><strong>09:30 — back below the line.</strong> Close 22,682. A long idea based on the prior close was now in trouble.</li>
+      <li><strong>By 10:05 — 22,523.</strong> Anyone averaging a long here was adding size while the idea was being proved wrong.</li>
+      <li><strong>By 11:00 — near 22,424 low.</strong> About 264 points below the prior close. With planned size, this is one planned loss. With big size and averaging, this one morning can damage the whole account.</li>
+    </ul>
+  </div>
+  <div class="scenario">
+    <div class="scenario-kicker">Case 5 of 5 · Lookalike — your turn</div>
+    <h3>Nifty 50, 4 Nov 2026 — pause and predict</h3>
+    <p>Prior close near 23,811. Nifty opened lower at 23,734. The first candle was very wide: low 23,701, high 23,882, close 23,870. Stop here. Do not decide size yet — first decide where the honest stop is.</p>
+    <div data-chart-id="risk-01-s5" data-practice="1" data-chart-height="380" aria-label="Interactive real Nifty 50 5-minute chart, 4 Nov 2026: pause and predict."></div>
+    <p class="caption">Real Nifty 50 5-minute candles, 4 Nov 2026 09:15–10:45 IST, drawn by Dalal Desk from Yahoo Finance data. Blue dashed line = prior close (near 23,811). Education only.</p>
+    <div class="scenario-q">
+      <p><strong>Before you open the answer, write:</strong></p>
+      <ul>
+        <li>Where is the honest stop for a long trade here — just below 23,811, or below the first candle low of 23,701?</li>
+        <li>If the stop must be below 23,701, is your size bigger or smaller than in Case 2? Why?</li>
+        <li>What candle would prove the long idea wrong?</li>
+      </ul>
+    </div>
+    <details class="answer-reveal">
+      <summary>Reveal the answer</summary>
+      <p>Price rose to 23,946 by 09:30 and was still near 23,931 at 10:05. So a long trade worked this time. But look at the first candle: it travelled 181 points from low to high. A tight stop just below the prior close (23,811) sat inside that candle's noise — the low of 23,701 was already below it.</p>
+<p>So this is the lookalike: it <em>looks</em> like “tight stop, big size.” In truth the honest stop was below 23,701, the distance was wide, and the size had to be smaller. Right direction with wrong size can still hurt you on the next such day.</p>
+    </details>
+  </div>
+
+  <div class="base-rate">
+    <div class="k">Honest base rate</div>
+    <p>In these five mornings, three had a first candle or a fall wide enough to punish a tight stop with big size. Five cases are a small sample — they teach the maths, they do not give a probability. Wide mornings are common enough that size must be decided before entry, every time. This is a probability game, not a promise.</p>
+  </div>
+</section>
+
+<section id="when-it-works-when-it-fails"><h2>When it works, when it fails</h2>
+  <div class="two">
+    <div class="card good"><h3 style="margin-top:0">The rule is working</h3>
+      <ul><li>Planned rupee risk is written before entry.</li><li>Stop line is marked first; size = risk ÷ stop distance.</li><li>Size falls when candles get wider.</li><li>Exit at invalidation, without averaging.</li></ul></div>
+    <div class="card bad"><h3 style="margin-top:0">Invalidation — idea finished</h3>
+      <ul><li>Size is chosen from the profit you want.</li><li>Stop is widened mid-trade but size stays the same.</li><li>You average a losing trade to “improve price.”</li><li>One trade can lose more than your daily limit.</li></ul></div>
+  </div>
+  <h3>Common mistakes</h3>
+  <ul><li>Same quantity in every trade, whatever the stop distance.</li><li>Keeping the stop inside the obvious crowd cluster, a few points beyond the line.</li><li>Calling averaging “confidence.” It is usually pain in disguise.</li><li>Trying to recover a big loss with bigger size the same day.</li></ul>
+</section>
+
+<section id="practice-exercise-pause-and-predict"><h2>Practice exercise — pause and predict</h2>
+  <div class="card">
+    <p>Take the five cases above. For each one, write: entry line, stop line, stop distance in points, and size for a fixed example risk of ₹500. Include Case 5, where the honest answer may be “smaller size” or “no trade.” Score yourself on the maths and on following your own rule — not on profit.</p>
+    <a class="btn btn-p" href="../market.html#practice-checklist">Open today's practice checklist</a>
+    <a class="btn btn-g" href="../tools/position-size-calculator.html">Size your trade first</a>
+    <a class="btn btn-g" href="../tools/trade-journal.html">Open the trade journal</a>
+  </div>
+  <p><strong>Journal prompt:</strong> What size did I take today, what was my stop distance, and did the size match my planned risk?</p>
+</section>
+
+<div class="prevnext"><a href="line-03-support-resistance-crowd-zones.html"><div class="k">← Previous</div><div class="t">LINE-03 · Support &amp; Resistance Crowd Zones</div></a><a class="next" href="risk-02-daily-loss-limit.html"><div class="k">Next →</div><div class="t">RISK-02 · Daily Loss Limit</div></a></div>
+<footer class="foot">
+  <p>Dalal Desk · Concept RISK-01 · Risk &amp; Survival. Education only — not investment advice, not a recommendation, no return is promised or implied. Worked rupee numbers are simple examples to teach arithmetic, not advice for your money. Charts are Dalal Desk drawings from real historical candle data, labelled with index, date, timeframe and source — not TradingView or video screenshots. Trading involves risk of loss; practise on paper before risking capital.</p>
+  <p style="margin-top:10px"><a href="../learn.html" style="color:#d8b978">← Back to Concept Library</a> · <a href="../market.html" style="color:#d8b978">Market Desk</a> · <a href="../index.html" style="color:#d8b978">Dashboard</a></p>
+</footer>
+</div>
+<script src="../assets/vendor/lightweight-charts.standalone.production.js"></script>
+<script src="../assets/charts/data/risk-01-scenarios.js"></script>
+<script src="../js/lesson-chart.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="56" y="26" font-family="Arial" font-size="17" font-weight="bold" fill="#131722">Bank Nifty · 5m · 19 Oct 2026 13:00 → 21 Oct 2026 11:15 IST</text>
+<line x1="56" x2="904" y1="450.0" y2="450.0" stroke="#e0e3eb"/><text x="910" y="454.0" font-family="Arial" font-size="11" fill="#5d606b">55,211</text>
+<line x1="56" x2="904" y1="347.5" y2="347.5" stroke="#e0e3eb"/><text x="910" y="351.5" font-family="Arial" font-size="11" fill="#5d606b">55,384</text>
+<line x1="56" x2="904" y1="245.0" y2="245.0" stroke="#e0e3eb"/><text x="910" y="249.0" font-family="Arial" font-size="11" fill="#5d606b">55,557</text>
+<line x1="56" x2="904" y1="142.5" y2="142.5" stroke="#e0e3eb"/><text x="910" y="146.5" font-family="Arial" font-size="11" fill="#5d606b">55,730</text>
+<line x1="56" x2="904" y1="40.0" y2="40.0" stroke="#e0e3eb"/><text x="910" y="44.0" font-family="Arial" font-size="11" fill="#5d606b">55,904</text>
+<line x1="56" x2="904" y1="286.0" y2="286.0" stroke="#2962ff" stroke-dasharray="6 5"/><text x="60" y="280.0" font-family="Arial" font-size="12" fill="#2962ff">Prior close 55,488</text>
+<line x1="527.1" x2="527.1" y1="36" y2="460" stroke="#c9a45c" stroke-dasharray="4 4"/><text x="532.1" y="478" font-family="Arial" font-size="12" fill="#7a5c14">21 Oct 2026 open</text>
+<line x1="56.0" x2="56.0" y1="180.2" y2="244.1" stroke="#089981"/><rect x="51.2" y="210.9" width="9.6" height="30.5" fill="#089981"/>
+<line x1="71.7" x2="71.7" y1="204.5" y2="243.3" stroke="#f23645"/><rect x="66.9" y="208.5" width="9.6" height="31.1" fill="#f23645"/>
+<line x1="87.4" x2="87.4" y1="234.6" y2="256.8" stroke="#f23645"/><rect x="82.6" y="237.9" width="9.6" height="9.3" fill="#f23645"/>
+<line x1="103.1" x2="103.1" y1="245.4" y2="289.9" stroke="#f23645"/><rect x="98.3" y="246.6" width="9.6" height="36.0" fill="#f23645"/>
+<line x1="118.8" x2="118.8" y1="267.3" y2="320.9" stroke="#f23645"/><rect x="114.0" y="284.7" width="9.6" height="33.7" fill="#f23645"/>
+<line x1="134.5" x2="134.5" y1="297.8" y2="329.1" stroke="#f23645"/><rect x="129.7" y="318.2" width="9.6" height="10.9" fill="#f23645"/>
+<line x1="150.2" x2="150.2" y1="299.4" y2="336.3" stroke="#089981"/><rect x="145.4" y="328.1" width="9.6" height="2.8" fill="#089981"/>
+<line x1="165.9" x2="165.9" y1="295.3" y2="328.6" stroke="#089981"/><rect x="161.1" y="301.8" width="9.6" height="24.7" fill="#089981"/>
+<line x1="181.6" x2="181.6" y1="275.7" y2="342.7" stroke="#f23645"/><rect x="176.8" y="301.1" width="9.6" height="34.3" fill="#f23645"/>
+<line x1="197.3" x2="197.3" y1="310.5" y2="366.8" stroke="#089981"/><rect x="192.6" y="314.0" width="9.6" height="23.3" fill="#089981"/>
+<line x1="213.0" x2="213.0" y1="298.4" y2="330.5" stroke="#089981"/><rect x="208.3" y="302.7" width="9.6" height="11.8" fill="#089981"/>
+<line x1="228.7" x2="228.7" y1="295.3" y2="307.9" stroke="#f23645"/><rect x="224.0" y="304.2" width="9.6" height="2.0" fill="#f23645"/>
+<line x1="244.4" x2="244.4" y1="272.4" y2="312.4" stroke="#089981"/><rect x="239.7" y="283.9" width="9.6" height="22.7" fill="#089981"/>
+<line x1="260.1" x2="260.1" y1="258.3" y2="300.8" stroke="#f23645"/><rect x="255.4" y="283.6" width="9.6" height="14.6" fill="#f23645"/>
+<line x1="275.9" x2="275.9" y1="274.9" y2="305.3" stroke="#089981"/><rect x="271.1" y="299.7" width="9.6" height="1.5" fill="#089981"/>
+<line x1="291.6" x2="291.6" y1="291.6" y2="313.2" stroke="#089981"/><rect x="286.8" y="299.6" width="9.6" height="2.2" fill="#089981"/>
+<line x1="307.3" x2="307.3" y1="265.2" y2="311.2" stroke="#f23645"/><rect x="302.5" y="299.5" width="9.6" height="8.5" fill="#f23645"/>
+<line x1="323.0" x2="323.0" y1="300.1" y2="326.3" stroke="#089981"/><rect x="318.2" y="303.2" width="9.6" height="4.5" fill="#089981"/>
+<line x1="338.7" x2="338.7" y1="283.3" y2="318.1" stroke="#089981"/><rect x="333.9" y="293.6" width="9.6" height="9.1" fill="#089981"/>
+<line x1="354.4" x2="354.4" y1="289.8" y2="317.2" stroke="#f23645"/><rect x="349.6" y="292.9" width="9.6" height="20.8" fill="#f23645"/>
+<line x1="370.1" x2="370.1" y1="253.3" y2="316.9" stroke="#089981"/><rect x="365.3" y="267.4" width="9.6" height="45.2" fill="#089981"/>
+<line x1="385.8" x2="385.8" y1="260.1" y2="291.6" stroke="#f23645"/><rect x="381.0" y="264.5" width="9.6" height="25.9" fill="#f23645"/>
+<line x1="401.5" x2="401.5" y1="265.4" y2="297.5" stroke="#089981"/><rect x="396.7" y="289.0" width="9.6" height="1.5" fill="#089981"/>
+<line x1="417.2" x2="417.2" y1="253.4" y2="301.8" stroke="#089981"/><rect x="412.4" y="266.0" width="9.6" height="21.4" fill="#089981"/>
+<line x1="432.9" x2="432.9" y1="259.7" y2="295.8" stroke="#f23645"/><rect x="428.1" y="268.1" width="9.6" height="18.6" fill="#f23645"/>
+<line x1="448.6" x2="448.6" y1="277.8" y2="327.3" stroke="#f23645"/><rect x="443.8" y="285.1" width="9.6" height="35.7" fill="#f23645"/>
+<line x1="464.3" x2="464.3" y1="289.7" y2="330.8" stroke="#089981"/><rect x="459.5" y="289.7" width="9.6" height="29.5" fill="#089981"/>
+<line x1="480.0" x2="480.0" y1="289.7" y2="289.7" stroke="#089981"/><rect x="475.2" y="289.7" width="9.6" height="1.5" fill="#089981"/>
+<line x1="495.7" x2="495.7" y1="289.7" y2="289.7" stroke="#089981"/><rect x="490.9" y="289.7" width="9.6" height="1.5" fill="#089981"/>
+<line x1="511.4" x2="511.4" y1="286.0" y2="289.7" stroke="#089981"/><rect x="506.6" y="286.0" width="9.6" height="3.7" fill="#089981"/>
+<line x1="527.1" x2="527.1" y1="116.1" y2="222.2" stroke="#f23645"/><rect x="522.3" y="159.0" width="9.6" height="46.0" fill="#f23645"/>
+<line x1="542.8" x2="542.8" y1="154.2" y2="213.3" stroke="#089981"/><rect x="538.0" y="173.9" width="9.6" height="33.0" fill="#089981"/>
+<line x1="558.5" x2="558.5" y1="121.5" y2="173.1" stroke="#089981"/><rect x="553.7" y="127.9" width="9.6" height="43.4" fill="#089981"/>
+<line x1="574.2" x2="574.2" y1="78.6" y2="132.8" stroke="#089981"/><rect x="569.4" y="88.2" width="9.6" height="38.9" fill="#089981"/>
+<line x1="589.9" x2="589.9" y1="62.0" y2="104.1" stroke="#089981"/><rect x="585.1" y="73.7" width="9.6" height="14.9" fill="#089981"/>
+<line x1="605.6" x2="605.6" y1="66.6" y2="105.3" stroke="#f23645"/><rect x="600.8" y="73.5" width="9.6" height="27.3" fill="#f23645"/>
+<line x1="621.3" x2="621.3" y1="99.4" y2="183.1" stroke="#f23645"/><rect x="616.6" y="101.4" width="9.6" height="75.0" fill="#f23645"/>
+<line x1="637.0" x2="637.0" y1="175.3" y2="221.0" stroke="#f23645"/><rect x="632.3" y="175.3" width="9.6" height="36.2" fill="#f23645"/>
+<line x1="652.7" x2="652.7" y1="200.6" y2="241.4" stroke="#f23645"/><rect x="648.0" y="213.6" width="9.6" height="26.6" fill="#f23645"/>
+<line x1="668.4" x2="668.4" y1="219.8" y2="278.8" stroke="#f23645"/><rect x="663.7" y="243.8" width="9.6" height="35.0" fill="#f23645"/>
+<line x1="684.1" x2="684.1" y1="274.7" y2="328.2" stroke="#f23645"/><rect x="679.4" y="276.7" width="9.6" height="32.0" fill="#f23645"/>
+<line x1="699.9" x2="699.9" y1="291.8" y2="396.7" stroke="#f23645"/><rect x="695.1" y="303.8" width="9.6" height="35.5" fill="#f23645"/>
+<line x1="715.6" x2="715.6" y1="302.8" y2="354.9" stroke="#089981"/><rect x="710.8" y="334.8" width="9.6" height="3.4" fill="#089981"/>
+<line x1="731.3" x2="731.3" y1="328.2" y2="364.3" stroke="#089981"/><rect x="726.5" y="332.9" width="9.6" height="2.1" fill="#089981"/>
+<line x1="747.0" x2="747.0" y1="294.3" y2="343.1" stroke="#089981"/><rect x="742.2" y="301.8" width="9.6" height="31.0" fill="#089981"/>
+<line x1="762.7" x2="762.7" y1="259.6" y2="323.7" stroke="#089981"/><rect x="757.9" y="260.4" width="9.6" height="41.8" fill="#089981"/>
+<line x1="778.4" x2="778.4" y1="238.7" y2="280.5" stroke="#f23645"/><rect x="773.6" y="258.5" width="9.6" height="15.9" fill="#f23645"/>
+<line x1="794.1" x2="794.1" y1="219.3" y2="279.3" stroke="#f23645"/><rect x="789.3" y="271.5" width="9.6" height="3.8" fill="#f23645"/>
+<line x1="809.8" x2="809.8" y1="244.2" y2="284.8" stroke="#089981"/><rect x="805.0" y="251.0" width="9.6" height="25.8" fill="#089981"/>
+<line x1="825.5" x2="825.5" y1="250.4" y2="299.2" stroke="#f23645"/><rect x="820.7" y="250.8" width="9.6" height="39.3" fill="#f23645"/>
+<line x1="841.2" x2="841.2" y1="286.6" y2="324.3" stroke="#f23645"/><rect x="836.4" y="290.2" width="9.6" height="13.6" fill="#f23645"/>
+<line x1="856.9" x2="856.9" y1="268.0" y2="309.5" stroke="#089981"/><rect x="852.1" y="271.9" width="9.6" height="31.0" fill="#089981"/>
+<line x1="872.6" x2="872.6" y1="268.5" y2="365.7" stroke="#f23645"/><rect x="867.8" y="269.4" width="9.6" height="86.4" fill="#f23645"/>
+<line x1="888.3" x2="888.3" y1="341.7" y2="385.7" stroke="#f23645"/><rect x="883.5" y="356.3" width="9.6" height="11.7" fill="#f23645"/>
+<line x1="904.0" x2="904.0" y1="367.5" y2="428.0" stroke="#f23645"/><rect x="899.2" y="367.5" width="9.6" height="60.5" fill="#f23645"/>
+<text x="56" y="504" font-family="Arial" font-size="12" fill="#787b86">Real historical 5-minute candles · Dalal Desk drawing from Yahoo Finance data · Education only</text></svg>
