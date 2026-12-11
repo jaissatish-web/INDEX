@@ -44,8 +44,8 @@ Titles and facts only. No transcript text, screenshots, thumbnails, or other cop
 
 | # | Title | Published | Views | Concept group | Concept code | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Early Entry vs Late Entry: आपके लिए कौन सी सही है? Stock Market Entry Strategy | — | — | Entry Timing | ENTRY-01 | Catalogued (title only) |
-| 2 | Right Entry in Intraday Trading –Perfect Entry कैसे लें? | — | — | Entry Timing | ENTRY-02 | Catalogued (title only) |
+| 1 | [Early Entry vs Late Entry: आपके लिए कौन सी सही है? Stock Market Entry Strategy](https://www.youtube.com/watch?v=K9aPIvP5nfc) | — | — | Entry Timing | ENTRY-01 | Members-only — not read (checked 2026-12-11) |
+| 2 | [Right Entry in Intraday Trading –Perfect Entry कैसे लें?](https://www.youtube.com/watch?v=LQGBATpIakA) | — | — | Entry Timing | ENTRY-02 | Members-only — not read (checked 2026-12-11) |
 | 3 | Master Advanced Analysis: How to Predict Price Targets in Intraday \| Part-8 | — | — | Exit & Booking | EXIT-01 | Catalogued (title only) |
 | 4 | Master Advanced Analysis: Unlocking the Secret of Flat Opening \| Part-7 | — | — | The Open | OPEN-01 | Catalogued (title only) |
 | 5 | How to Handle Extreme Stock Market Highs & Lows \| Chart Analysis | — | — | Key Lines | KEY-01 | Catalogued (title only) |
@@ -146,6 +146,31 @@ Crypto sessions and off-topic items: catalogued for completeness, not part of th
 | 77 | 🚀 Live Crypto Trading 📈 23 MAY 2026 \| The Next BIG Move ahead! | 23 May 2026 | — | — | — | Catalogued (title only) |
 | 78 | 🚀 Live Crypto Trading 📈 09 MAY 2026 \| The Next BIG Move Starts Now! | 9 May 2026 | — | — | — | Catalogued (title only) |
 | 79 | Live Crypto Trading 📈 19 APRIL 2026 \| Don't Miss This Crypto Wave!! | 19 Apr 2026 | — | — | — | Catalogued (title only) |
+
+---
+
+## OPEN-01 batch (added 2026-12-11, transcripts read)
+
+Public teaching videos read in full transcript for concept OPEN-01 (The Flat Opening); paraphrase only, no quotes stored.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 80 | [Smart Money or Opening Candle Real Concept](https://www.youtube.com/watch?v=-oMhp6gls_g) | — | — | The Open | OPEN-01 | Transcript read (public, 19:16, 2026-12-11) |
+| 81 | [Opening/closing price importance (Hindi)](https://www.youtube.com/watch?v=wIk4fHNCql0) | — | — | The Open | OPEN-01/02 | Transcript read (public, 17:26, 2026-12-11); English auto-dub of same lesson: [jPuXxt5bUTc](https://www.youtube.com/watch?v=jPuXxt5bUTc) |
+| 82 | [Stock Market Gap Fillup Strategy](https://www.youtube.com/watch?v=_8I91JShc4w) | — | — | The Open | OPEN-01/03 | Transcript read (public, 11:59, 2026-12-11) |
+| 83 | [How To Trade with Psychology Levels](https://www.youtube.com/watch?v=TGlqGXV9J3g) | — | — | Key Lines | OPEN-01/LINE-02 | Transcript read (public, 10:44, 2026-12-11) |
+
+---
+
+## LINE-01 batch (added 2026-12-11, transcripts read)
+
+Public teaching videos read in full transcript for concept LINE-01 (Prior Close: The Key Line); paraphrase only, no quotes stored. Rows 81–83 above also feed this concept.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 84 | [90% of Traders Ignore This Previous Day Chart Strategy](https://www.youtube.com/watch?v=ywHZfvKsy5Q) | — | — | Key Lines | LINE-01 | Transcript read (public, 16:00, 2026-12-11) |
+| 85 | [How to Trade with Opening and Closing Prices](https://www.youtube.com/watch?v=jPuXxt5bUTc) | — | — | Key Lines | LINE-01/OPEN-02 | Transcript read (public, 17:45, 2026-12-11) |
+| 86 | [How to Understand Chart for SL Hunting](https://www.youtube.com/watch?v=rtGy81c64zs) | — | — | Key Lines | LINE-01/TRAP-01 | Transcript read (public, 12:00, 2026-12-11) |
 
 ---
 
