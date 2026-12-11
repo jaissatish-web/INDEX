@@ -33,11 +33,28 @@ window.addEventListener('scroll', ttSync, { passive: true });
 ttSync();
 toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-/* ---------- reveal on scroll ---------- */
-const revealObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+/* ---------- reveal on scroll ----------
+   IntersectionObserver for the smooth entrance, plus a position
+   fallback so content can never stay invisible after a fast
+   scroll, an anchor jump, or find-in-page. */
+const revealEls = [...document.querySelectorAll('.reveal')];
+const revealCheck = () => {
+  revealEls.forEach(el => {
+    if (!el.classList.contains('in') && el.getBoundingClientRect().top < window.innerHeight * 0.94) {
+      el.classList.add('in');
+    }
+  });
+};
+if ('IntersectionObserver' in window) {
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+  revealEls.forEach(el => revealObs.observe(el));
+}
+window.addEventListener('scroll', revealCheck, { passive: true });
+window.addEventListener('resize', revealCheck);
+revealCheck();
+setTimeout(revealCheck, 350);
 
 /* ---------- market status (real IST clock) ---------- */
 function istNow() {
@@ -323,7 +340,7 @@ function coverThreeChecks(el) {
     const cy = 78 + i * 74, cx = 96;
     out += `<circle cx="${cx}" cy="${cy}" r="24" fill="#ffffff" stroke="#0a7c42" stroke-width="2"/>
       <text x="${cx}" y="${cy + 6}" text-anchor="middle" font-size="17" fill="#0a7c42" font-family="Georgia, serif">${c[0]}</text>
-      <text x="${cx + 34}" y="${cy + 5}" font-size="14.5" fill="#101b16" ${COVER_FONT}>Trade &amp; OI</text>
+      <text x="${cx + 34}" y="${cy + 5}" font-size="14.5" fill="#101b16" ${COVER_FONT}>${c[1].replace('&', '&amp;')}</text>
       <path d="M ${cx + 130} ${cy} H 300" stroke="#d5dacf" stroke-width="2" marker-end="url(#arrw)"/>`;
   });
   out += `<defs><marker id="arrw" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#d5dacf"/></marker></defs>`;
