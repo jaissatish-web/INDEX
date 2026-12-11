@@ -28,3 +28,29 @@ LINE-01 Nifty-sized zone, OPEN-01 round level marked, learn.html chips link dire
 
 Remaining before final (not draft): Satish dictation; real failure-case chart per lesson;
 base-rate honesty note; phone chart label size. Draft badge stays until dictation.
+
+## White interactive chart upgrade re-review (2026-12-11, preview9)
+Route: TradingView Lightweight Charts open-source library (Apache-2.0, vendored
+locally with licence) fed with real Yahoo Finance 5m OHLC; white theme,
+previous session (13:00→close) + today overview, zoom of the open, drag/pinch/
+crosshair, prior-close line, numbered markers. Static white SVG fallback kept.
+TradingView/video screenshots not used. Yahoo 1m lookback is 7 days, so zoom is
+real 5m (1m >30 days old not obtainable; never fabricated).
+Sessions: TRAP-01 Nifty 12–13 Oct 2026; OPEN-01 Bank Nifty 29–30 Sep 2026;
+LINE-01 Nifty 22–23 Oct 2026. Source-video exact session dates not identifiable
+from research notes; sessions chosen to demonstrate concepts, not claimed as
+video days.
+
+| Lesson | UX /25 | Visual /25 | Clarity /20 | Fitness /20 | SEO /10 | Total | Verdict |
+|---|---:|---:|---:|---:|---:|---:|---|
+| TRAP-01 | 19 | 22 | 18 | 17 | 7 | **83** | PASS |
+| OPEN-01 | 19 | 21 | 17 | 17 | 8 | **82** | PASS |
+| LINE-01 | 18 | 20 | 18 | 17 | 8 | **81** | PASS |
+
+Reviewer top fixes then applied: sticky breadcrumb/header collision scoped to
+site header, mobile header compacted, TOC offset, demo-frame copy reworded,
+previous-session truncation disclosed in intro, OPEN loading-phase honesty note,
+LINE footer loop removed, TRAP meta updated, TV attribution caption clause,
+zoom price margins tightened, elapsed-time marker labels.
+Remaining before final: Satish dictation; failure-case chart per lesson;
+base-rate honesty note.

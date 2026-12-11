@@ -4,7 +4,7 @@ Group: The Open · Level: Beginner · Status: **Draft — awaiting Satish's dict
 Draft lesson page: `blog/open-01-flat-opening.html` (unlinked, noindex until approved)
 Related: LINE-01 (prior close), TRAP-01 (stop-loss hunting), OPEN-02 (opening & closing price), OPEN-03 (evening plan branches), ENTRY-01/02 (entry timing)
 
-> Written in Dalal Desk's own words from public transcripts read 2026-12-11 (paraphrase only). No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Examples in the lesson are synthetic candles, not market data.
+> Written in Dalal Desk's own words from public transcripts read 2026-12-11 (paraphrase only). No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Lesson charts are own white TradingView-style renderings from real historical OHLC data (see Chart session note).
 
 ## One-line definition
 
@@ -102,3 +102,6 @@ Note: register row 4 ("Master Advanced Analysis: Unlocking the Secret of Flat Op
 5. What does yesterday's closing tell you before today's open — who is trapped, how do you know?
 6. Your rule for the first fifteen minutes: when do you enter, when do you simply wait?
 7. One line every Dalal Desk reader should remember about flat openings.
+
+## Chart session note (2026-12-11)
+Source teaching videos do not identify one exact session date in the research notes, so the lesson chart is a chosen real session demonstrating the concept — Bank Nifty 29–30 Sep 2026 — not claimed as a video’s exact day. White TradingView-style chart (own rendering, Lightweight Charts library) from Yahoo Finance 5m data; previous session + today overview and zoom of the open. 1m >30 days old not obtainable from Yahoo (7-day lookback); zoom is real 5m.

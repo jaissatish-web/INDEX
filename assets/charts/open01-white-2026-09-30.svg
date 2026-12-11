@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 960" role="img" aria-label="Real case: Bank Nifty flat open, then acceptance">
+<rect width="1240" height="960" fill="#ffffff"/>
+<rect x="0" y="0" width="1240" height="430" fill="#ffffff"/>
+<line x1="0" x2="1166" y1="400.0" y2="400.0" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="404.0" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,090</text>
+<line x1="0" x2="1166" y1="329.2" y2="329.2" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="333.2" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,244</text>
+<line x1="0" x2="1166" y1="258.4" y2="258.4" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="262.4" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,398</text>
+<line x1="0" x2="1166" y1="187.6" y2="187.6" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="191.6" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,551</text>
+<line x1="0" x2="1166" y1="116.8" y2="116.8" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="120.8" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,705</text>
+<line x1="0" x2="1166" y1="46.0" y2="46.0" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="50.0" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,859</text>
+<line x1="10.6" x2="10.6" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="10.6" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">29 Sep 13:00</text>
+<line x1="159.0" x2="159.0" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="159.0" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">29 Sep 13:35</text>
+<line x1="307.4" x2="307.4" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="307.4" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">29 Sep 14:10</text>
+<line x1="455.8" x2="455.8" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="455.8" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">29 Sep 14:45</text>
+<line x1="604.2" x2="604.2" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="604.2" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">29 Sep 15:20</text>
+<line x1="752.6" x2="752.6" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="752.6" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:40</text>
+<line x1="901.0" x2="901.0" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="901.0" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:15</text>
+<line x1="1049.4" x2="1049.4" y1="46" y2="400" stroke="#eef0f4"/>
+<text x="1049.4" y="420" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:50</text>
+<line x1="636.0" x2="636.0" y1="46" y2="400" stroke="#b2b5be" stroke-dasharray="4 4"/>
+<text x="642.0" y="62" font-size="12.5" font-weight="bold" fill="#363a45" font-family="Arial,sans-serif">30 Sep 2026</text>
+<text x="630.0" y="62" font-size="12.5" fill="#787b86" text-anchor="end" font-family="Arial,sans-serif">Previous session</text>
+<line x1="0" x2="1166" y1="321.8" y2="321.8" stroke="#2962ff" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="1168" y="311.8" width="70" height="20" fill="#2962ff"/>
+<text x="1174" y="325.8" font-size="12.5" fill="#ffffff" font-family="Arial,sans-serif">54,260</text>
+<text x="8" y="315.8" font-size="12.5" font-weight="bold" fill="#2962ff" font-family="Arial,sans-serif">Prior close 54,260</text>
+<line x1="0" x2="1166" y1="211.2" y2="211.2" stroke="#ff9800" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="1168" y="201.2" width="70" height="20" fill="#ff9800"/>
+<text x="1174" y="215.2" font-size="12.5" fill="#ffffff" font-family="Arial,sans-serif">54,500</text>
+<text x="8" y="205.2" font-size="12.5" font-weight="bold" fill="#ff9800" font-family="Arial,sans-serif">Round level 54,500</text>
+<line x1="10.6" x2="10.6" y1="307.5" y2="327.4" stroke="#f23645" stroke-width="1.3"/>
+<rect x="4.0" y="314.2" width="13.1" height="9.1" fill="#f23645"/>
+<line x1="31.8" x2="31.8" y1="286.7" y2="329.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="25.2" y="296.3" width="13.1" height="27.6" fill="#089981"/>
+<line x1="53.0" x2="53.0" y1="296.3" y2="327.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="46.4" y="296.3" width="13.1" height="22.5" fill="#f23645"/>
+<line x1="74.2" x2="74.2" y1="316.8" y2="343.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="67.6" y="320.4" width="13.1" height="23.2" fill="#f23645"/>
+<line x1="95.4" x2="95.4" y1="337.0" y2="353.8" stroke="#f23645" stroke-width="1.3"/>
+<rect x="88.8" y="343.5" width="13.1" height="4.9" fill="#f23645"/>
+<line x1="116.6" x2="116.6" y1="324.3" y2="355.0" stroke="#089981" stroke-width="1.3"/>
+<rect x="110.0" y="346.4" width="13.1" height="2.0" fill="#089981"/>
+<line x1="137.8" x2="137.8" y1="331.0" y2="350.7" stroke="#f23645" stroke-width="1.3"/>
+<rect x="131.2" y="346.5" width="13.1" height="1.4" fill="#f23645"/>
+<line x1="159.0" x2="159.0" y1="335.8" y2="373.0" stroke="#f23645" stroke-width="1.3"/>
+<rect x="152.4" y="348.5" width="13.1" height="14.0" fill="#f23645"/>
+<line x1="180.2" x2="180.2" y1="343.4" y2="368.0" stroke="#089981" stroke-width="1.3"/>
+<rect x="173.6" y="347.6" width="13.1" height="15.0" fill="#089981"/>
+<line x1="201.4" x2="201.4" y1="314.2" y2="349.6" stroke="#089981" stroke-width="1.3"/>
+<rect x="194.8" y="320.9" width="13.1" height="27.3" fill="#089981"/>
+<line x1="222.6" x2="222.6" y1="293.2" y2="322.6" stroke="#089981" stroke-width="1.3"/>
+<rect x="216.0" y="304.3" width="13.1" height="17.4" fill="#089981"/>
+<line x1="243.8" x2="243.8" y1="293.2" y2="316.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="237.2" y="303.5" width="13.1" height="1.6" fill="#089981"/>
+<line x1="265.0" x2="265.0" y1="293.3" y2="329.5" stroke="#f23645" stroke-width="1.3"/>
+<rect x="258.4" y="305.3" width="13.1" height="20.9" fill="#f23645"/>
+<line x1="286.2" x2="286.2" y1="293.8" y2="329.0" stroke="#089981" stroke-width="1.3"/>
+<rect x="279.6" y="295.5" width="13.1" height="32.1" fill="#089981"/>
+<line x1="307.4" x2="307.4" y1="284.1" y2="311.8" stroke="#f23645" stroke-width="1.3"/>
+<rect x="300.8" y="296.2" width="13.1" height="9.1" fill="#f23645"/>
+<line x1="328.6" x2="328.6" y1="300.4" y2="318.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="322.0" y="311.7" width="13.1" height="3.4" fill="#f23645"/>
+<line x1="349.8" x2="349.8" y1="307.2" y2="327.5" stroke="#f23645" stroke-width="1.3"/>
+<rect x="343.2" y="315.1" width="13.1" height="8.9" fill="#f23645"/>
+<line x1="371.0" x2="371.0" y1="298.5" y2="326.5" stroke="#089981" stroke-width="1.3"/>
+<rect x="364.4" y="306.6" width="13.1" height="17.0" fill="#089981"/>
+<line x1="392.2" x2="392.2" y1="281.4" y2="313.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="385.6" y="304.7" width="13.1" height="3.0" fill="#089981"/>
+<line x1="413.4" x2="413.4" y1="282.8" y2="308.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="406.8" y="287.1" width="13.1" height="19.8" fill="#089981"/>
+<line x1="434.6" x2="434.6" y1="283.9" y2="311.5" stroke="#f23645" stroke-width="1.3"/>
+<rect x="428.0" y="290.6" width="13.1" height="10.0" fill="#f23645"/>
+<line x1="455.8" x2="455.8" y1="289.6" y2="314.3" stroke="#089981" stroke-width="1.3"/>
+<rect x="449.2" y="293.2" width="13.1" height="7.1" fill="#089981"/>
+<line x1="477.0" x2="477.0" y1="283.6" y2="301.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="470.4" y="284.9" width="13.1" height="7.6" fill="#089981"/>
+<line x1="498.2" x2="498.2" y1="271.7" y2="297.8" stroke="#f23645" stroke-width="1.3"/>
+<rect x="491.6" y="282.6" width="13.1" height="12.5" fill="#f23645"/>
+<line x1="519.4" x2="519.4" y1="285.3" y2="314.2" stroke="#f23645" stroke-width="1.3"/>
+<rect x="512.8" y="295.1" width="13.1" height="14.0" fill="#f23645"/>
+<line x1="540.6" x2="540.6" y1="281.1" y2="314.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="534.0" y="288.9" width="13.1" height="20.7" fill="#089981"/>
+<line x1="561.8" x2="561.8" y1="262.4" y2="287.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="555.2" y="273.8" width="13.1" height="11.7" fill="#089981"/>
+<line x1="583.0" x2="583.0" y1="273.5" y2="273.5" stroke="#089981" stroke-width="1.3"/>
+<rect x="576.4" y="273.5" width="13.1" height="1.4" fill="#089981"/>
+<line x1="604.2" x2="604.2" y1="273.5" y2="273.5" stroke="#089981" stroke-width="1.3"/>
+<rect x="597.6" y="273.5" width="13.1" height="1.4" fill="#089981"/>
+<line x1="625.4" x2="625.4" y1="273.5" y2="321.8" stroke="#f23645" stroke-width="1.3"/>
+<rect x="618.8" y="273.5" width="13.1" height="48.3" fill="#f23645"/>
+<line x1="646.6" x2="646.6" y1="194.4" y2="327.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="640.0" y="244.2" width="13.1" height="83.8" fill="#089981"/>
+<line x1="667.8" x2="667.8" y1="153.4" y2="242.8" stroke="#089981" stroke-width="1.3"/>
+<rect x="661.2" y="167.0" width="13.1" height="75.9" fill="#089981"/>
+<line x1="689.0" x2="689.0" y1="156.5" y2="195.4" stroke="#f23645" stroke-width="1.3"/>
+<rect x="682.4" y="167.4" width="13.1" height="7.6" fill="#f23645"/>
+<line x1="710.2" x2="710.2" y1="179.2" y2="226.0" stroke="#f23645" stroke-width="1.3"/>
+<rect x="703.6" y="180.9" width="13.1" height="38.9" fill="#f23645"/>
+<line x1="731.4" x2="731.4" y1="188.2" y2="220.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="724.8" y="204.0" width="13.1" height="15.4" fill="#089981"/>
+<line x1="752.6" x2="752.6" y1="155.3" y2="212.2" stroke="#089981" stroke-width="1.3"/>
+<rect x="746.0" y="155.6" width="13.1" height="49.7" fill="#089981"/>
+<line x1="773.8" x2="773.8" y1="131.0" y2="170.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="767.2" y="155.6" width="13.1" height="3.5" fill="#f23645"/>
+<line x1="795.0" x2="795.0" y1="135.1" y2="167.7" stroke="#089981" stroke-width="1.3"/>
+<rect x="788.4" y="138.2" width="13.1" height="21.1" fill="#089981"/>
+<line x1="816.2" x2="816.2" y1="132.2" y2="159.3" stroke="#f23645" stroke-width="1.3"/>
+<rect x="809.6" y="139.1" width="13.1" height="18.1" fill="#f23645"/>
+<line x1="837.4" x2="837.4" y1="124.2" y2="167.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="830.8" y="128.3" width="13.1" height="29.6" fill="#089981"/>
+<line x1="858.6" x2="858.6" y1="104.0" y2="130.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="852.0" y="109.9" width="13.1" height="19.6" fill="#089981"/>
+<line x1="879.8" x2="879.8" y1="80.0" y2="110.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="873.2" y="82.3" width="13.1" height="27.6" fill="#089981"/>
+<line x1="901.0" x2="901.0" y1="73.0" y2="94.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="894.4" y="79.0" width="13.1" height="3.8" fill="#089981"/>
+<line x1="922.2" x2="922.2" y1="76.8" y2="95.8" stroke="#f23645" stroke-width="1.3"/>
+<rect x="915.6" y="80.5" width="13.1" height="12.3" fill="#f23645"/>
+<line x1="943.4" x2="943.4" y1="83.4" y2="104.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="936.8" y="94.1" width="13.1" height="8.5" fill="#f23645"/>
+<line x1="964.6" x2="964.6" y1="101.9" y2="153.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="958.0" y="102.7" width="13.1" height="36.9" fill="#f23645"/>
+<line x1="985.8" x2="985.8" y1="107.4" y2="159.0" stroke="#089981" stroke-width="1.3"/>
+<rect x="979.2" y="109.1" width="13.1" height="31.6" fill="#089981"/>
+<line x1="1007.0" x2="1007.0" y1="98.3" y2="147.7" stroke="#f23645" stroke-width="1.3"/>
+<rect x="1000.4" y="108.1" width="13.1" height="36.2" fill="#f23645"/>
+<line x1="1028.2" x2="1028.2" y1="110.1" y2="146.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="1021.6" y="116.1" width="13.1" height="29.2" fill="#089981"/>
+<line x1="1049.4" x2="1049.4" y1="103.1" y2="120.2" stroke="#089981" stroke-width="1.3"/>
+<rect x="1042.8" y="111.3" width="13.1" height="5.3" fill="#089981"/>
+<line x1="1070.6" x2="1070.6" y1="109.5" y2="138.0" stroke="#f23645" stroke-width="1.3"/>
+<rect x="1064.0" y="111.9" width="13.1" height="21.9" fill="#f23645"/>
+<line x1="1091.8" x2="1091.8" y1="86.9" y2="139.3" stroke="#089981" stroke-width="1.3"/>
+<rect x="1085.2" y="97.8" width="13.1" height="36.9" fill="#089981"/>
+<line x1="1113.0" x2="1113.0" y1="98.0" y2="115.7" stroke="#f23645" stroke-width="1.3"/>
+<rect x="1106.4" y="98.5" width="13.1" height="13.3" fill="#f23645"/>
+<line x1="1134.2" x2="1134.2" y1="104.7" y2="117.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="1127.6" y="110.6" width="13.1" height="1.4" fill="#089981"/>
+<line x1="1155.4" x2="1155.4" y1="111.2" y2="129.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="1148.8" y="112.1" width="13.1" height="4.0" fill="#f23645"/>
+<text x="10" y="22" font-size="16" font-weight="bold" fill="#131722" font-family="Arial,sans-serif">NIFTY BANK · 5 · NSE — overview: previous session + today</text>
+<text x="10" y="40" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">29 Sep 13:00 → 30 Sep 2026 11:15 IST · real 5-minute candles   O 54,715  H 54,717  L 54,677  C 54,706</text>
+<rect x="0" y="0" width="1240" height="430" fill="none" stroke="#d1d4dc"/>
+<rect x="0" y="456" width="1240" height="470" fill="#ffffff"/>
+<line x1="0" x2="1166" y1="896.0" y2="896.0" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="900.0" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,197</text>
+<line x1="0" x2="1166" y1="817.2" y2="817.2" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="821.2" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,327</text>
+<line x1="0" x2="1166" y1="738.4" y2="738.4" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="742.4" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,458</text>
+<line x1="0" x2="1166" y1="659.6" y2="659.6" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="663.6" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,589</text>
+<line x1="0" x2="1166" y1="580.8" y2="580.8" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="584.8" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,719</text>
+<line x1="0" x2="1166" y1="502.0" y2="502.0" stroke="#e0e3eb" stroke-width="1"/>
+<text x="1174" y="506.0" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">54,850</text>
+<line x1="30.7" x2="30.7" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="30.7" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:15</text>
+<line x1="153.4" x2="153.4" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="153.4" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:25</text>
+<line x1="276.2" x2="276.2" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="276.2" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:35</text>
+<line x1="398.9" x2="398.9" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="398.9" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:45</text>
+<line x1="521.6" x2="521.6" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="521.6" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 09:55</text>
+<line x1="644.4" x2="644.4" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="644.4" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:05</text>
+<line x1="767.1" x2="767.1" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="767.1" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:15</text>
+<line x1="889.8" x2="889.8" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="889.8" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:25</text>
+<line x1="1012.6" x2="1012.6" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="1012.6" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:35</text>
+<line x1="1135.3" x2="1135.3" y1="502" y2="896" stroke="#eef0f4"/>
+<text x="1135.3" y="916" font-size="12.5" fill="#5d606b" text-anchor="middle" font-family="Arial,sans-serif">30 Sep 10:45</text>
+<line x1="0" x2="1166" y1="857.9" y2="857.9" stroke="#2962ff" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="1168" y="847.9" width="70" height="20" fill="#2962ff"/>
+<text x="1174" y="861.9" font-size="12.5" fill="#ffffff" font-family="Arial,sans-serif">54,260</text>
+<text x="8" y="851.9" font-size="12.5" font-weight="bold" fill="#2962ff" font-family="Arial,sans-serif">Prior close 54,260</text>
+<line x1="0" x2="1166" y1="713.1" y2="713.1" stroke="#ff9800" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="1168" y="703.1" width="70" height="20" fill="#ff9800"/>
+<text x="1174" y="717.1" font-size="12.5" fill="#ffffff" font-family="Arial,sans-serif">54,500</text>
+<text x="8" y="707.1" font-size="12.5" font-weight="bold" fill="#ff9800" font-family="Arial,sans-serif">Round level 54,500</text>
+<line x1="30.7" x2="30.7" y1="691.1" y2="865.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="22.7" y="756.2" width="16.0" height="109.7" fill="#089981"/>
+<line x1="92.1" x2="92.1" y1="637.4" y2="754.5" stroke="#089981" stroke-width="1.3"/>
+<rect x="84.1" y="655.1" width="16.0" height="99.4" fill="#089981"/>
+<line x1="153.4" x2="153.4" y1="641.4" y2="692.4" stroke="#f23645" stroke-width="1.3"/>
+<rect x="145.4" y="655.7" width="16.0" height="10.0" fill="#f23645"/>
+<line x1="214.8" x2="214.8" y1="671.1" y2="732.4" stroke="#f23645" stroke-width="1.3"/>
+<rect x="206.8" y="673.3" width="16.0" height="51.0" fill="#f23645"/>
+<line x1="276.2" x2="276.2" y1="682.9" y2="724.7" stroke="#089981" stroke-width="1.3"/>
+<rect x="268.2" y="703.6" width="16.0" height="20.2" fill="#089981"/>
+<line x1="337.5" x2="337.5" y1="639.9" y2="714.4" stroke="#089981" stroke-width="1.3"/>
+<rect x="329.5" y="640.2" width="16.0" height="65.1" fill="#089981"/>
+<line x1="398.9" x2="398.9" y1="608.0" y2="659.9" stroke="#f23645" stroke-width="1.3"/>
+<rect x="390.9" y="640.3" width="16.0" height="4.6" fill="#f23645"/>
+<line x1="460.3" x2="460.3" y1="613.4" y2="656.1" stroke="#089981" stroke-width="1.3"/>
+<rect x="452.3" y="617.4" width="16.0" height="27.6" fill="#089981"/>
+<line x1="521.6" x2="521.6" y1="609.6" y2="645.1" stroke="#f23645" stroke-width="1.3"/>
+<rect x="513.6" y="618.6" width="16.0" height="23.7" fill="#f23645"/>
+<line x1="583.0" x2="583.0" y1="599.1" y2="655.3" stroke="#089981" stroke-width="1.3"/>
+<rect x="575.0" y="604.5" width="16.0" height="38.7" fill="#089981"/>
+<line x1="644.4" x2="644.4" y1="572.7" y2="606.8" stroke="#089981" stroke-width="1.3"/>
+<rect x="636.4" y="580.3" width="16.0" height="25.7" fill="#089981"/>
+<line x1="705.7" x2="705.7" y1="541.3" y2="581.7" stroke="#089981" stroke-width="1.3"/>
+<rect x="697.7" y="544.2" width="16.0" height="36.1" fill="#089981"/>
+<line x1="767.1" x2="767.1" y1="532.1" y2="559.7" stroke="#089981" stroke-width="1.3"/>
+<rect x="759.1" y="539.9" width="16.0" height="4.9" fill="#089981"/>
+<line x1="828.5" x2="828.5" y1="537.0" y2="562.0" stroke="#f23645" stroke-width="1.3"/>
+<rect x="820.5" y="541.9" width="16.0" height="16.1" fill="#f23645"/>
+<line x1="889.8" x2="889.8" y1="545.6" y2="573.5" stroke="#f23645" stroke-width="1.3"/>
+<rect x="881.8" y="559.7" width="16.0" height="11.2" fill="#f23645"/>
+<line x1="951.2" x2="951.2" y1="569.9" y2="637.6" stroke="#f23645" stroke-width="1.3"/>
+<rect x="943.2" y="570.9" width="16.0" height="48.4" fill="#f23645"/>
+<line x1="1012.6" x2="1012.6" y1="577.1" y2="644.7" stroke="#089981" stroke-width="1.3"/>
+<rect x="1004.6" y="579.3" width="16.0" height="41.5" fill="#089981"/>
+<line x1="1073.9" x2="1073.9" y1="565.2" y2="629.9" stroke="#f23645" stroke-width="1.3"/>
+<rect x="1065.9" y="578.0" width="16.0" height="47.4" fill="#f23645"/>
+<line x1="1135.3" x2="1135.3" y1="580.7" y2="628.9" stroke="#089981" stroke-width="1.3"/>
+<rect x="1127.3" y="588.6" width="16.0" height="38.3" fill="#089981"/>
+<circle cx="30.7" cy="865.9" r="6" fill="none" stroke="#131722" stroke-width="2.2"/>
+<text x="30.7" y="890.0" font-size="15" font-weight="bold" fill="#131722" text-anchor="middle" font-family="Arial,sans-serif" stroke="#ffffff" stroke-width="4" paint-order="stroke">1 · Flat open at prior close</text>
+<circle cx="153.4" cy="665.7" r="6" fill="none" stroke="#131722" stroke-width="2.2"/>
+<text x="169.4" y="653.7" font-size="15" font-weight="bold" fill="#131722" text-anchor="start" font-family="Arial,sans-serif" stroke="#ffffff" stroke-width="4" paint-order="stroke">2 · +10 min: acceptance</text>
+<circle cx="767.1" cy="532.1" r="6" fill="none" stroke="#131722" stroke-width="2.2"/>
+<text x="767.1" y="516.0" font-size="15" font-weight="bold" fill="#131722" text-anchor="middle" font-family="Arial,sans-serif" stroke="#ffffff" stroke-width="4" paint-order="stroke">3 · +60 min: answer is up</text>
+<text x="10" y="478" font-size="16" font-weight="bold" fill="#131722" font-family="Arial,sans-serif">NIFTY BANK · 5 · NSE — zoom: 30 Sep 2026 open</text>
+<text x="10" y="496" font-size="13" fill="#5d606b" font-family="Arial,sans-serif">09:15–10:45 IST · real 5-minute candles · prior close 54,260   O 54,643  H 54,720  L 54,640  C 54,706</text>
+<rect x="0" y="456" width="1240" height="470" fill="none" stroke="#d1d4dc"/>
+<text x="10" y="950" font-size="13" fill="#787b86" font-family="Arial,sans-serif">Chart drawn by Dalal Desk from Yahoo Finance (^NSEBANK) historical data · 30 Sep 2026 session, more than 30 days old · education only, not a recommendation</text>
+</svg>

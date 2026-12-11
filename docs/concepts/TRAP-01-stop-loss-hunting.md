@@ -4,7 +4,7 @@ Group: Trapped Crowd · Level: Beginner–Intermediate · Status: **Draft — aw
 Draft lesson page: `blog/trap-01-stop-loss-hunting.html` (unlinked until approved)
 Related: LINE-01 (prior close), OPEN-01 (flat opening), ENTRY-01/02 (entry timing), RISK-01 (stop placement)
 
-> Written in Dalal Desk's own words. No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Examples in the lesson are synthetic candles, not market data.
+> Written in Dalal Desk's own words. No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Lesson charts are own white TradingView-style renderings from real historical OHLC data (see Chart session note).
 
 ## One-line definition
 
@@ -112,3 +112,6 @@ Next research step: the Rules/Q&A core of the series is members-only, so build i
 5. What mistake do you see beginners repeat again and again at support and resistance?
 6. Your warning to a new trader who just got hunted and wants revenge entry — what should he do instead?
 7. One line you want every Dalal Desk reader to remember from this lesson.
+
+## Chart session note (2026-12-11)
+Source-video session date is not identifiable from the public transcript/research notes (teaching video, published 2026-05-16; example days not dated), so the lesson chart is a chosen real session demonstrating the concept — Nifty 12–13 Oct 2026 — and is not claimed to be the video’s exact day. White TradingView-style chart (own rendering, Lightweight Charts library) from Yahoo Finance 5m data; previous session + today overview and zoom of the open. 1m data >30 days old is not obtainable from Yahoo (1m lookback 7 days), so zoom is real 5m, never fabricated.

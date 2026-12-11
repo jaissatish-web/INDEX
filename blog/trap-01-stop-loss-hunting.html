@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050f0b">
 <title>Stop Loss Hunting in Nifty: Why Price Takes Your Stop (TRAP-01) | Dalal Desk</title>
-<meta name="description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with candle frames. Education only, not investment advice.">
+<meta name="description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with a real Nifty chart case study. Education only, not investment advice.">
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html">
 <meta property="og:title" content="Stop Loss Hunting in Nifty: Why Price Takes Your Stop (TRAP-01) | Dalal Desk">
-<meta property="og:description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with candle frames. Education only, not investment advice.">
+<meta property="og:description" content="Why price takes your stop-loss, then reverses without you. A Dalal Desk trading-psychology lesson with a real Nifty chart case study. Education only, not investment advice.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://jaissatish-web.github.io/INDEX/blog/trap-01-stop-loss-hunting.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
@@ -23,7 +23,7 @@
 body{font-family:Manrope,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#d7e2d8;line-height:1.65;
 background:radial-gradient(900px 520px at 85% -5%,rgba(20,160,105,.25),transparent 60%),radial-gradient(760px 480px at -10% 22%,rgba(201,164,92,.12),transparent 60%),#050f0b}
 a{text-decoration:none;color:inherit}.wrap{max-width:920px;margin:auto;padding:0 26px;position:relative}
-nav{position:sticky;top:0;z-index:9;background:rgba(5,15,11,.82);border-bottom:1px solid rgba(255,255,255,.07)}
+body>nav{position:sticky;top:0;z-index:9;background:rgba(5,15,11,.96);border-bottom:1px solid rgba(255,255,255,.07)}
 .navin{display:flex;align-items:center;gap:30px;padding:15px 0;max-width:1280px;margin:auto;padding-left:26px;padding-right:26px}
 .logo{display:flex;align-items:center;gap:12px;font-family:Fraunces,Georgia,serif;font-size:23px;color:#f4f7f2}
 .mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#0a1f15;font-weight:900;background:linear-gradient(140deg,#f0d79a,#c9a45c 55%,#9a7a36);box-shadow:0 8px 22px rgba(201,164,92,.35)}
@@ -68,10 +68,19 @@ svg{width:100%;height:auto;display:block}
 .summary .s{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:18px}
 .summary .k{font-size:11px;letter-spacing:.2em;font-weight:800;color:#d8b978;text-transform:uppercase;margin-bottom:7px}
 .summary p{font-size:15px;color:#cfe0d3;margin:0}
-.toc{position:sticky;top:66px;z-index:8;display:flex;gap:8px;overflow-x:auto;padding:12px 2px;margin:18px 0 0;background:rgba(5,15,11,.9);backdrop-filter:blur(8px);scrollbar-width:none}
+.toc{position:sticky;top:66px;z-index:8;display:flex;gap:8px;overflow-x:auto;padding:12px 2px;margin:18px 0 0;background:rgba(5,15,11,.97);backdrop-filter:blur(8px);scrollbar-width:none}
 .toc::-webkit-scrollbar{display:none}
 .toc a{white-space:nowrap;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);font-size:13.5px;font-weight:700;color:#cfe0d3;background:rgba(255,255,255,.04)}
 .toc a:hover{border-color:#d8b978;color:#fff}
+.tvchart{background:#fff;border-radius:14px;overflow:hidden;margin:22px 0 8px;border:1px solid #d1d4dc;color:#131722}
+.tvchart-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid #e0e3eb;background:#fff}
+.tvchart-legend{font-size:14px;color:#131722}.tvchart-legend strong{color:#131722}.tvchart-legend span{color:#5d606b;font-size:13px}
+.tvchart-btns{display:flex;gap:6px;flex-wrap:wrap}
+.tvchart-btns button{font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:8px;border:1px solid #d1d4dc;background:#f0f3fa;color:#363a45;cursor:pointer}
+.tvchart-btns button.on{background:#2962ff;border-color:#2962ff;color:#fff}
+.tvchart-canvas{width:100%;height:460px}
+.tvchart-foot{padding:8px 12px;font-size:12.5px;color:#787b86;border-top:1px solid #e0e3eb;background:#fff}
+@media(max-width:760px){.tvchart-canvas{height:380px}}
 .realchart{margin:22px 0 8px}.realchart img{width:100%;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);display:block}
 .prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:44px 0 0}
 .prevnext a{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;background:rgba(255,255,255,.03)}
@@ -80,7 +89,7 @@ svg{width:100%;height:auto;display:block}
 .prevnext .next{text-align:right}
 @media(max-width:760px){.summary,.prevnext{grid-template-columns:1fr}.toc{top:60px}}
 section{scroll-margin-top:140px}
-@media(max-width:760px){.links a:nth-child(3),.links a:nth-child(4),.links a:nth-child(5){display:none}.toc{top:64px}}
+@media(max-width:760px){.links a:nth-child(3),.links a:nth-child(4),.links a:nth-child(5){display:none}.toc{top:62px}.logo{font-size:19px}.logo small{display:none}.mark{width:34px;height:34px}.navin{gap:16px;padding-top:12px;padding-bottom:12px}.links{flex-wrap:nowrap;gap:14px}section{scroll-margin-top:128px}}
 </style>
 </head>
 <body>
@@ -135,51 +144,7 @@ section{scroll-margin-top:140px}
 
 <p><strong>Before 9:15, mark</strong> the obvious level everyone sees and where stops likely park beyond it. That address is where the hunt, if fuel exists, will travel.</p>
 <section id="see-it-on-candles"><h2>See it on candles</h2>
-  <p>One setup, three moments, three minds. The dashed line is the support / prior close. The frames below are a simple pattern diagram; the real historical case after them shows actual Nifty/Bank Nifty candles.</p>
-  <div class="frames">
-    <div class="frame"><div class="t">T · The setup — hope</div>
-      <svg viewBox="0 0 260 170" role="img" aria-label="Candles holding above support, stops parked below">
-        <line x1="8" y1="118" x2="252" y2="118" stroke="#d8b978" stroke-dasharray="5 5" stroke-width="1.4"/>
-        <rect x="8" y="122" width="244" height="20" fill="rgba(255,122,102,.14)"/>
-        <text x="10" y="112" fill="#d8b978" font-size="10.5" font-weight="700">SUPPORT / PRIOR CLOSE</text>
-        <text x="10" y="137" fill="#ff9d8a" font-size="10.5" font-weight="700">STOP CLUSTER</text>
-        <g stroke-width="2"><line x1="45" y1="62" x2="45" y2="104" stroke="#3ddc97"/><rect x="36" y="70" width="18" height="28" fill="#3ddc97"/>
-        <line x1="85" y1="52" x2="85" y2="96" stroke="#3ddc97"/><rect x="76" y="60" width="18" height="30" fill="#3ddc97"/>
-        <line x1="125" y1="58" x2="125" y2="100" stroke="#ff7a66"/><rect x="116" y="64" width="18" height="26" fill="#ff7a66"/>
-        <line x1="165" y1="66" x2="165" y2="110" stroke="#3ddc97"/><rect x="156" y="74" width="18" height="28" fill="#3ddc97"/>
-        <line x1="205" y1="72" x2="205" y2="112" stroke="#3ddc97"/><rect x="196" y="80" width="18" height="24" fill="#3ddc97"/></g>
-      </svg>
-      <p><b>Hope.</b> Price holds above the line. Buyers feel safe. Stops sit just below support, all together.</p>
-    </div>
-    <div class="frame"><div class="t">T+10 min · The hunt — fear</div>
-      <svg viewBox="0 0 260 170" role="img" aria-label="Sharp fall through support triggering stops, wick below the line">
-        <line x1="8" y1="84" x2="252" y2="84" stroke="#d8b978" stroke-dasharray="5 5" stroke-width="1.4"/>
-        <rect x="8" y="88" width="244" height="20" fill="rgba(255,122,102,.14)"/>
-        <text x="10" y="78" fill="#d8b978" font-size="10.5" font-weight="700">SUPPORT / PRIOR CLOSE</text>
-        <text x="182" y="103" fill="#ff9d8a" font-size="10.5" font-weight="700">STOPS FIRE</text>
-        <g stroke-width="2"><line x1="40" y1="40" x2="40" y2="78" stroke="#3ddc97"/><rect x="31" y="48" width="18" height="24" fill="#3ddc97"/>
-        <line x1="78" y1="46" x2="78" y2="82" stroke="#3ddc97"/><rect x="69" y="54" width="18" height="22" fill="#3ddc97"/>
-        <line x1="120" y1="52" x2="120" y2="146" stroke="#ff7a66"/><rect x="111" y="58" width="18" height="52" fill="#ff7a66"/>
-        <line x1="162" y1="96" x2="162" y2="150" stroke="#ff7a66"/><rect x="153" y="104" width="18" height="26" fill="#ff7a66"/>
-        <line x1="205" y1="88" x2="205" y2="128" stroke="#3ddc97"/><rect x="196" y="96" width="18" height="20" fill="#3ddc97"/></g>
-      </svg>
-      <p><b>Fear.</b> One sharp fall breaks the line. Stops fire together — trapped buyers exit, and their selling <i>is</i> the move.</p>
-    </div>
-    <div class="frame"><div class="t">T+50 min · The shift — regret</div>
-      <svg viewBox="0 0 260 170" role="img" aria-label="Price reclaims support and climbs, leaving hunted buyers behind">
-        <line x1="8" y1="104" x2="252" y2="104" stroke="#d8b978" stroke-dasharray="5 5" stroke-width="1.4"/>
-        <text x="10" y="98" fill="#d8b978" font-size="10.5" font-weight="700">LINE RECLAIMED</text>
-        <g stroke-width="2"><line x1="38" y1="104" x2="38" y2="148" stroke="#ff7a66"/><rect x="29" y="112" width="18" height="22" fill="#ff7a66"/>
-        <line x1="78" y1="84" x2="78" y2="132" stroke="#3ddc97"/><rect x="69" y="92" width="18" height="30" fill="#3ddc97"/>
-        <line x1="118" y1="66" x2="118" y2="104" stroke="#3ddc97"/><rect x="109" y="74" width="18" height="24" fill="#3ddc97"/>
-        <line x1="158" y1="52" x2="158" y2="90" stroke="#3ddc97"/><rect x="149" y="60" width="18" height="24" fill="#3ddc97"/>
-        <line x1="198" y1="38" x2="198" y2="74" stroke="#3ddc97"/><rect x="189" y="46" width="18" height="22" fill="#3ddc97"/>
-        <line x1="232" y1="30" x2="232" y2="60" stroke="#3ddc97"/><rect x="223" y="38" width="18" height="18" fill="#3ddc97"/></g>
-      </svg>
-      <p><b>Regret.</b> Fuel spent, price reclaims the line and climbs — without the original buyers. Now late sellers are trapped.</p>
-    </div>
-  </div>
-  <p class="caption">Illustrative synthetic candles — not live or historical market data. The same pattern mirrors above resistance.</p>
+  <p>Read the story in three moments on the real chart below — markers 1, 2 and 3. The blue dashed line is the prior close. No demo candles here — the next section shows this exact story on the real Nifty/Bank Nifty chart, previous day included.</p>
   <h3>Signs to recognise</h3>
   <ul>
     <li><strong>The poke:</strong> candles push beyond the level but <strong>close back inside</strong> — a long wick through the line. A wick is a collection; a close-and-hold is a breakout.</li>
@@ -190,10 +155,12 @@ section{scroll-margin-top:140px}
 </section>
 
 <section id="real-case"><h2>Real case: Nifty, 13 October 2026</h2>
-  <p>This is not a demo drawing. These are <strong>real Nifty 5-minute candles</strong> from 13 October 2026 (more than 30 days old, for education). Prior close: <strong>22,363</strong>. The market opened almost flat at 22,367 — buyers who carried positions felt safe, stops parked just below the line.</p>
-  <figure class="realchart"><a href="../assets/charts/trap01-nifty-2026-10-13.svg" target="_blank" rel="noopener" title="Tap to open full-size chart"><img src="../assets/charts/trap01-nifty-2026-10-13.svg" alt="Real Nifty 5-minute candles, 13 October 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, then rises to 22,571 by 10:05." loading="lazy"></a>
-  <figcaption class="caption">Real historical candles: Nifty 50, 13 Oct 2026, 09:15–10:10 IST, 5-minute timeframe. Chart drawn by Dalal Desk from Yahoo Finance (^NSEI) data. Education only, not a recommendation. Tap chart to zoom.</figcaption></figure>
+  <p>This is the actual chart, the way you see it on your trading screen — white background, yesterday afternoon’s candles on the left, today’s open on the right. Real Nifty 5-minute candles, 12–13 October 2026 (more than 30 days old, for education). Yesterday closed at <strong>22,363</strong>; buyers carried positions overnight, stops parked just below that line. Today opened almost flat at 22,367.</p>
+  <div id="dalal-chart" aria-label="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises to 22,571 by 10:05."></div>
+  <figure class="realchart" id="dalal-chart-fallback"><a href="../assets/charts/trap01-white-2026-10-13.svg" target="_blank" rel="noopener" title="Tap to open full-size chart"><img src="../assets/charts/trap01-white-2026-10-13.svg" alt="Interactive real Nifty 5-minute chart, previous session 12 Oct 2026 and 13 Oct 2026: first candle wicks below prior close 22,363 to 22,289, closes back above at 22,437, rises to 22,571 by 10:05." loading="lazy"></a>
+  <figcaption class="caption">Real historical candles: Nifty 50, previous session 12 Oct 2026 (from 13:00) + 13 Oct 2026 open, 5-minute timeframe, IST. White chart drawn by Dalal Desk from Yahoo Finance (^NSEI) data — not a TradingView or video screenshot. Use Overview to see yesterday into today, Zoom for the open; drag/pinch/crosshair to inspect. Education only. The small TV mark is the open-source chart-library attribution. Static image fallback: tap to zoom.</figcaption></figure>
   <ul>
+  <li><strong>Previous day — who is parked?</strong> In Overview, watch yesterday’s closing candles into the 22,363 close: buyers carried overnight, so their stops sit just below the blue line. That parked crowd is the fuel.</li>
   <li><strong>09:15 — the hunt.</strong> The first candle stabbed down to <strong>22,289</strong>, about 74 points below the prior close. Stops parked under the line fired together. Fear.</li>
   <li><strong>Same candle — the tell.</strong> It closed back above the line at <strong>22,437</strong>. A wick below, a close above: collection, not acceptance. The trapped buyers were already out.</li>
   <li><strong>By 10:05 — the shift.</strong> Price reached <strong>22,571</strong>. The reversal ran without the original crowd. Late sellers who chased the first fall were now the trapped side. Regret.</li>
@@ -246,10 +213,13 @@ section{scroll-margin-top:140px}
 </section>
 
 <div class="prevnext"><a href="../learn.html"><div class="k">← Previous</div><div class="t">Back to library</div></a><a class="next" href="open-01-flat-opening.html"><div class="k">Next →</div><div class="t">OPEN-01 · The Flat Opening</div></a></div><footer class="foot">
-  <p>Dalal Desk · Concept TRAP-01 · Trapped Crowd. Education only — not investment advice, not a recommendation, no return is promised or implied. Pattern diagrams are illustrative; the real case uses historical candles labelled with index, date and source. Trading involves risk of loss; practise on paper before risking capital.</p>
+  <p>Dalal Desk · Concept TRAP-01 · Trapped Crowd. Education only — not investment advice, not a recommendation, no return is promised or implied. Charts are Dalal Desk drawings from real historical candle data, labelled with index, date, timeframe and source — not TradingView or video screenshots. Trading involves risk of loss; practise on paper before risking capital.</p>
   <p style="margin-top:10px"><a href="../blog.html" style="color:#d8b978">← All lessons</a> · <a href="../market.html" style="color:#d8b978">Market Desk</a> · <a href="../index.html" style="color:#d8b978">Dashboard</a></p>
 <p style="margin-top:10px"><a href="../learn.html" style="color:#d8b978">← Back to Concept Library</a> · <a href="open-01-flat-opening.html" style="color:#d8b978">Next draft: OPEN-01 Flat Opening →</a></p>
 </footer>
 </div>
+<script src="../assets/vendor/lightweight-charts.standalone.production.js"></script>
+<script src="../assets/charts/data/trap01-chart-data.js"></script>
+<script src="../js/lesson-chart.js"></script>
 </body>
 </html>

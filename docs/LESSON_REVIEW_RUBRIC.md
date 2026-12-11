@@ -8,7 +8,7 @@ who wants value in simple English and must feel in control — never jumping aro
 | Area | Weight | What earns marks |
 |---|---:|---|
 | UX & control | 25 | Breadcrumb (Learn > Shelf > Lesson), position in path, sticky contents, prev/next, back-to-shelf, read time, summary box (learn/practice/checklist), consistent section order, mobile no-overflow, one clear next action |
-| Visual understanding | 25 | REAL Nifty/Bank Nifty historical candles (>30 days old), index/date/timeframe/source labelled, annotations tied to actual candles, T/T+10/T+50 story visible, no demo-only candles, no copied video screenshots |
+| Visual understanding | 25 | REAL Nifty/Bank Nifty historical candles (>30 days old) on a WHITE TradingView-style chart (own rendering from data, e.g. Lightweight Charts library; never TradingView/video screenshots), previous session + current session overview and zoom of the open, index/date/timeframe/source labelled, annotations tied to actual candles, T/T+10/T+50 story visible, user can drag/zoom/crosshair, no demo candles |
 | Concept clarity | 20 | Simple English, one concept, who is trapped, conditions, invalidation/failure case, common mistakes, no transcript copying, no jargon without explanation |
 | Market fitness / value | 20 | User can apply next session: pre-open marks, checklist/journal link, practice exercise, honest probability (no tips/guarantees), SEBI-safe education framing |
 | SEO & discoverability | 10 | Title/meta description, one H1, semantic headings/anchors, internal links (library, related lesson, tool), image alt text, sitemap entry |

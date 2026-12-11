@@ -4,7 +4,7 @@ Group: Key Lines · Level: Beginner · Status: **Draft — awaiting Satish's dic
 Draft lesson page: `blog/line-01-prior-close.html` (unlinked, noindex until approved)
 Related: OPEN-01 (flat opening), TRAP-01 (stop-loss hunting), LINE-02 (round numbers & crowd parking), OPEN-02/03 (opening/closing price, evening branches)
 
-> Written in Dalal Desk's own words from public transcripts read 2026-12-11 (paraphrase only). No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Examples in the lesson are synthetic candles, not market data.
+> Written in Dalal Desk's own words from public transcripts read 2026-12-11 (paraphrase only). No transcript text, screenshots, or branding copied from any channel; no endorsement implied. Lesson charts are own white TradingView-style renderings from real historical OHLC data (see Chart session note).
 
 ## One-line definition
 
@@ -104,3 +104,6 @@ Next research step: 2–4 evening/live examples including one failure, plus a >3
 5. What mistake do beginners repeat at the prior close and round numbers?
 6. How wide do you treat the prior-close zone on Nifty and Bank Nifty, and why not an exact line?
 7. One line every Dalal Desk reader should remember about the prior close.
+
+## Chart session note (2026-12-11)
+Source teaching videos do not identify one exact session date in the research notes, so the lesson chart is a chosen real session demonstrating the concept — Nifty 22–23 Oct 2026 — not claimed as a video’s exact day. White TradingView-style chart (own rendering, Lightweight Charts library) from Yahoo Finance 5m data; previous session + today overview and zoom of the open. 1m >30 days old not obtainable from Yahoo (7-day lookback); zoom is real 5m.
