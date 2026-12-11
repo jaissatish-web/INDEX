@@ -1,0 +1,155 @@
+# Video Register — Intraday Hunter (Dalal Desk Psychology Library)
+
+Source channel: Intraday Hunter — https://www.youtube.com/channel/UCJq6I2JomkH1V9Arzv9VKyg
+
+## Purpose
+This register is the master catalogue for Dalal Desk's trading-psychology library. Every video we study gets one row here, sorted by type and concept group, so that 3–5 related videos can later merge into one original Dalal Desk concept blog (1 teaching video + 2–4 evening-plan/live examples, including failures), with our own recreated candle charts and Satish's dictation as the article voice.
+
+Concept groups: **The Open · Trapped Crowd · Key Lines · Momentum & Confusion · Entry Timing · Exit & Booking · Risk & Survival · Mindset**
+
+## Coverage note (honest status, 11 Dec 2026)
+- The channel had about **1,642 videos** as of 28 Oct 2026 (third-party channel statistics), so the full catalogue is far larger than this first register.
+- This initial register catalogues **79 videos** whose real titles were visible on the public channel page and in search results on 11 Dec 2026. No titles, dates, or view counts were invented; unknown fields are marked "—". Repeated generic titles (daily live sessions) are listed per occurrence with the date/relative time shown by the source.
+- **Status of every row: Catalogued (title only) — transcript not yet read.** Concept group/code below is a first guess from the title and must be confirmed when the transcript is read.
+- **Batch method to complete enumeration:** (1) enumerate the channel's video list in batches (newest → oldest, ~100 titles per batch) via channel pages/search, adding rows here; (2) teaching/weekly videos first, then evening plans and morning live trades grouped by concept, Q&A/mindset next, crypto/other parked; (3) read transcripts in concept batches (all videos for one concept together) and upgrade row status to "Transcript read" with confirmed concept codes; (4) deduplicate repeats — many daily videos teach the same concept and will merge into one blog.
+
+## Copyright guardrail
+Titles and facts only. No transcript text, screenshots, thumbnails, or other copied expression from the channel is stored here or published on Dalal Desk. Concepts will be restated in Dalal Desk's own words with original recreated charts; no endorsement by the channel is implied.
+
+## Category summary (this initial register)
+| Type | Count |
+|---|---:|
+| Teaching/Weekly | 34 |
+| Evening Plan | 14 |
+| Morning Live Trade | 14 |
+| Q&A/Mindset | 5 |
+| Other/Parked | 12 |
+| **Total catalogued** | **79** |
+
+| Concept group | Count |
+|---|---:|
+| The Open | 16 |
+| Trapped Crowd | 23 |
+| Key Lines | 3 |
+| Momentum & Confusion | 5 |
+| Entry Timing | 5 |
+| Exit & Booking | 2 |
+| Risk & Survival | 4 |
+| Mindset | 9 |
+| Parked (no group) | 12 |
+
+---
+
+## Teaching/Weekly
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Early Entry vs Late Entry: आपके लिए कौन सी सही है? Stock Market Entry Strategy | — | — | Entry Timing | ENTRY-01 | Catalogued (title only) |
+| 2 | Right Entry in Intraday Trading –Perfect Entry कैसे लें? | — | — | Entry Timing | ENTRY-02 | Catalogued (title only) |
+| 3 | Master Advanced Analysis: How to Predict Price Targets in Intraday \| Part-8 | — | — | Exit & Booking | EXIT-01 | Catalogued (title only) |
+| 4 | Master Advanced Analysis: Unlocking the Secret of Flat Opening \| Part-7 | — | — | The Open | OPEN-01 | Catalogued (title only) |
+| 5 | How to Handle Extreme Stock Market Highs & Lows \| Chart Analysis | — | — | Key Lines | KEY-01 | Catalogued (title only) |
+| 6 | How to Analyze session Recap | — | — | Momentum & Confusion | MOM-01 | Catalogued (title only) |
+| 7 | What Happens to the Market When SL Is Hit or Created? | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 8 | The SL Hunting Trap: How Big Money Fuels the Next Big Move! | ~Nov 2026 | 17K | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 9 | RULES OF SL-HUNTING BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 10 | RULES OF SL-HUNTING PART 2 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 11 | RULES OF SL-HUNTING PART 3 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 12 | RULES OF SL-HUNTING PART 4 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 13 | RULES OF SL-HUNTING PART 5 BY INTRADAY HUNTER | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 14 | How Market or Operator Trap Buyer and Seller Position By Intraday Hunter | ~2023 | 77K | Trapped Crowd | TRAP-02 | Catalogued (title only) |
+| 15 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING | 30 Jan 2022 | 168K | Risk & Survival | RISK-01 | Catalogued (title only) |
+| 16 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING (second video, same title) | 6 Feb 2022 | 104K | Risk & Survival | RISK-01 | Catalogued (title only) |
+| 17 | How to Trade in Stock Market Using Stoploss | ~2022 | 89K | Risk & Survival | RISK-01 | Catalogued (title only) |
+| 18 | Price Action Trading Masterclass By Intraday Hunter | 27 Feb 2022 | 157K | Momentum & Confusion | MOM-02 | Catalogued (title only) |
+| 19 | How To Use My Intraday Trading Setup By Intraday Hunter | 24 Apr 2022 | 114K | Entry Timing | ENTRY-03 | Catalogued (title only) |
+| 20 | HOW TO FIND CHART PATTERNS IN LIVE MARKET \| BEGINNER'S GUIDE | 9 Jan 2022 | 97K | Momentum & Confusion | MOM-03 | Catalogued (title only) |
+| 21 | How to Trade with Opening and Closing Prices by Intraday Hunter | ~2023 | 79K | The Open | OPEN-02 | Catalogued (title only) |
+| 22 | GANN SQUARE OF NINE INTRADAY TRADING STRATEGY FOR BEGINNERS | ~2022 | 78K | Key Lines | KEY-02 | Catalogued (title only) |
+| 23 | How I Plan a Single Trade for intraday Trading By Intraday Hunter | ~2023 | 76K | Entry Timing | ENTRY-04 | Catalogued (title only) |
+| 24 | How to Plan a Trade Before You Enter | ~Sep 2026 | 15K | Entry Timing | ENTRY-04 | Catalogued (title only) |
+| 25 | 🔍 Weekly Market Analysis: Key Trends & Opportunities | ~Oct 2026 | 15K | Momentum & Confusion | MOM-04 | Catalogued (title only) |
+| 26 | 📊 Time vs Process: What Really Matters? \| Weekly Analysis | ~Sep 2026 | 15K | Mindset | MIND-01 | Catalogued (title only) |
+| 27 | Trading का Weekly Recap Step 2 Step By Intraday Hunter | — | — | Momentum & Confusion | MOM-01 | Catalogued (title only) |
+| 28 | 💡 The Real Benefits of Chart Trading \| Trade Smarter | ~Oct 2026 | 16K | Key Lines | KEY-03 | Catalogued (title only) |
+| 29 | The Power of an Edge in Trading \| How It Actually Works | ~Oct 2026 | 21K | Risk & Survival | RISK-02 | Catalogued (title only) |
+| 30 | The Hidden Mistakes Behind Trading Losses \| By Intraday Hunter | ~6 Dec 2026 | 16K | Mindset | MIND-02 | Catalogued (title only) |
+| 31 | Why Traders Lose Money at All-Time Highs — Psychology & Strategy | — | 11,864 | Mindset | MIND-03 | Catalogued (title only) |
+| 32 | How to Take Quick Trade Decisions Without Panic or Fear | — | 12,113 | Mindset | MIND-04 | Catalogued (title only) |
+| 33 | How to Progress in Trading Over Time \|\| By Intraday Hunter | — | 14,617 | Mindset | MIND-05 | Catalogued (title only) |
+| 34 | HOW TO INCREASE PROFIT \| MANAGE PSYCHOLOGY AND PATIENCE \| BECOME A SUCCESSFUL TRADER \| INTRADAY | ~2022 | 76K | Mindset | MIND-06 | Catalogued (title only) |
+
+## Evening Plan
+Daily next-day branch plans for Nifty / Bank Nifty / Sensex. Concept group is provisional (The Open) until transcripts confirm the day's actual read.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 35 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 11 DEC 2026 | ~10 Dec 2026 | 11K | The Open | OPEN-03 | Catalogued (title only) |
+| 36 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 10 DEC 2026 | ~9 Dec 2026 | 12K | The Open | OPEN-03 | Catalogued (title only) |
+| 37 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 09 DEC 2026 | ~8 Dec 2026 | 11K | The Open | OPEN-03 | Catalogued (title only) |
+| 38 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 08 DEC 2026 | ~7 Dec 2026 | 11K | The Open | OPEN-03 | Catalogued (title only) |
+| 39 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 07 DEC 2026 | ~6 Dec 2026 | 12K | The Open | OPEN-03 | Catalogued (title only) |
+| 40 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 03 DEC 2026 | 2 Dec 2026 | — | The Open | OPEN-03 | Catalogued (title only) |
+| 41 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 02 DEC 2026 | 1 Dec 2026 | — | The Open | OPEN-03 | Catalogued (title only) |
+| 42 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 01 DEC 2026 | 30 Nov 2026 | — | The Open | OPEN-03 | Catalogued (title only) |
+| 43 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 29 JAN 2026 | ~28 Jan 2026 | 10,377 | The Open | OPEN-03 | Catalogued (title only) |
+| 44 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 28 JAN 2026 | ~27 Jan 2026 | 10,338 | The Open | OPEN-03 | Catalogued (title only) |
+| 45 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 27 JAN 2026 | ~26 Jan 2026 | 11,329 | The Open | OPEN-03 | Catalogued (title only) |
+| 46 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 23 JAN 2026 | ~22 Jan 2026 | 11,305 | The Open | OPEN-03 | Catalogued (title only) |
+| 47 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 22 JAN 2026 | ~21 Jan 2026 | 11,326 | The Open | OPEN-03 | Catalogued (title only) |
+| 48 | Nifty & Bank nifty \| SENSEX Analysis \| Prediction For 21 JAN 2026 | ~20 Jan 2026 | — | The Open | OPEN-03 | Catalogued (title only) |
+
+## Morning Live Trade
+Generic repeated title; rows distinguished by session date/relative time as shown by the source. Concept group provisional until transcripts are read.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 49 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~11 Dec 2026 | 18K | Trapped Crowd | — | Catalogued (title only) |
+| 50 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~10 Dec 2026 | 23K | Trapped Crowd | — | Catalogued (title only) |
+| 51 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~9 Dec 2026 | 24K | Trapped Crowd | — | Catalogued (title only) |
+| 52 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~8 Dec 2026 | 23K | Trapped Crowd | — | Catalogued (title only) |
+| 53 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~7 Dec 2026 | 26K | Trapped Crowd | — | Catalogued (title only) |
+| 54 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~4 Dec 2026 | 28K | Trapped Crowd | — | Catalogued (title only) |
+| 55 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | 3 Dec 2026 | — | Trapped Crowd | — | Catalogued (title only) |
+| 56 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | 2 Dec 2026 | — | Trapped Crowd | — | Catalogued (title only) |
+| 57 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | 1 Dec 2026 | — | Trapped Crowd | — | Catalogued (title only) |
+| 58 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~29 Jan 2026 | 12,477 | Trapped Crowd | — | Catalogued (title only) |
+| 59 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~28 Jan 2026 | 20,136 | Trapped Crowd | — | Catalogued (title only) |
+| 60 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~27 Jan 2026 | 22,702 | Trapped Crowd | — | Catalogued (title only) |
+| 61 | Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter | ~23 Jan 2026 | 23,942 | Trapped Crowd | — | Catalogued (title only) |
+| 62 | Live Intraday Trade Option Trading 3,50,000+ Profit Booking In Banknifty \| 25 April 2022 | 25 Apr 2022 | 93K | Exit & Booking | EXIT-02 | Catalogued (title only) |
+
+## Q&A/Mindset
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 63 | Analysis Q&A 🤔 \| Most Asked Questions | — | — | Mindset | MIND-07 | Catalogued (title only) |
+| 64 | How to Apply SL-Hunting Rules and Ultimate Q&A Series | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 65 | SL-Hunting Rules and Ultimate Q&A Series - PART 2 | — | — | Trapped Crowd | TRAP-01 | Catalogued (title only) |
+| 66 | Why Most Traders Struggle in the Market By Intraday Hunter | — | — | Mindset | MIND-02 | Catalogued (title only) |
+| 67 | This Is Why You're Not in the 1% of Profitable Traders | — | — | Mindset | MIND-05 | Catalogued (title only) |
+
+## Other/Parked
+Crypto sessions and off-topic items: catalogued for completeness, not part of the index-psychology library unless a unique concept appears.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 68 | Live Crypto Trading 📈 07 NOV 2026 by Intraday Hunter | 7 Nov 2026 | — | — | — | Catalogued (title only) |
+| 69 | Live Crypto Trading 📈 18 OCT 2026 by Intraday Hunter | 18 Oct 2026 | — | — | — | Catalogued (title only) |
+| 70 | Live Crypto Trading 📈 27 SEP 2026 by Intraday Hunter | 27 Sep 2026 | — | — | — | Catalogued (title only) |
+| 71 | Live Crypto Trading 📈 13 SEP 2026 by Intraday Hunter | 13 Sep 2026 | — | — | — | Catalogued (title only) |
+| 72 | Live Crypto Trading 📈 22 August 2026 by Intraday Hunter | 22 Aug 2026 | — | — | — | Catalogued (title only) |
+| 73 | 🚀 Bull vs Bear Breakdown: July 18 Bitcoin Prediction & Live Trading Session | 18 Jul 2026 | — | — | — | Catalogued (title only) |
+| 74 | 🚀 Live Crypto Trading 📈 27 JUNE 2026 | 27 Jun 2026 | — | — | — | Catalogued (title only) |
+| 75 | 🚀 Live Crypto Trading 📈 13 JUNE 2026 \| Position Yourself Before the Breakout | 13 Jun 2026 | — | — | — | Catalogued (title only) |
+| 76 | 🚀 Live Crypto Trading 📈 31 MAY 2026 \| The Next BIG Move ahead! | 31 May 2026 | — | — | — | Catalogued (title only) |
+| 77 | 🚀 Live Crypto Trading 📈 23 MAY 2026 \| The Next BIG Move ahead! | 23 May 2026 | — | — | — | Catalogued (title only) |
+| 78 | 🚀 Live Crypto Trading 📈 09 MAY 2026 \| The Next BIG Move Starts Now! | 9 May 2026 | — | — | — | Catalogued (title only) |
+| 79 | Live Crypto Trading 📈 19 APRIL 2026 \| Don't Miss This Crypto Wave!! | 19 Apr 2026 | — | — | — | Catalogued (title only) |
+
+---
+
+## Next steps
+1. Continue enumeration in batches (newest → oldest) until the full ~1,642-video catalogue is registered; update counts above after each batch.
+2. Read transcripts for the first concept batch (suggested: TRAP-01 SL-hunting series, rows 7–13, 64–65) and confirm concept codes.
+3. Merge each concept's videos into one original Dalal Desk blog draft for Satish's dictation/approval, with recreated candle charts from >30-day-old examples.

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#050f0b">
+<title>Market Desk — Nifty &amp; Bank Nifty Charts, 3-Check, Options Lab | Dalal Desk</title>
+<meta name="description" content="Learn with the market in front of you: delayed Nifty and Bank Nifty charts via TradingView, today's 3-Check day classifier, an option payoff simulator and a sample option-chain explainer for PCR and max pain. Education only, not investment advice.">
+<meta name="keywords" content="nifty chart, bank nifty chart, option chain explained, pcr max pain, option payoff calculator, 3-check method, dalal desk market desk">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaissatish-web.github.io/INDEX/market.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Market Desk — Charts, 3-Check &amp; Options Lab | Dalal Desk">
+<meta property="og:description" content="Delayed Nifty/Bank Nifty charts, today's 3-Check verdict, option payoff simulator and a sample option chain you can play with. Education only.">
+<meta property="og:url" content="https://jaissatish-web.github.io/INDEX/market.html">
+<meta property="og:site_name" content="Dalal Desk">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Market Desk — Charts, 3-Check &amp; Options Lab">
+<meta name="twitter:description" content="Learn concepts with practical examples: delayed charts, day classification, option payoff and PCR/max pain. Education only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Market Desk — Dalal Desk",
+      "url": "https://jaissatish-web.github.io/INDEX/market.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (browser-based)",
+      "description": "Delayed Nifty and Bank Nifty charts via TradingView, a 3-Check day classifier, an option payoff simulator and a sample option-chain explainer for PCR and max pain. Education only, not investment advice.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+      "publisher": { "@type": "Organization", "name": "Dalal Desk" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jaissatish-web.github.io/INDEX/" },
+        { "@type": "ListItem", "position": 2, "name": "Market Desk" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Are the charts on Market Desk live?", "acceptedAnswer": { "@type": "Answer", "text": "No. The Nifty and Bank Nifty charts are delayed data shown through TradingView's free widget, for learning only — not for trading decisions." } },
+        { "@type": "Question", "name": "Is the option chain real market data?", "acceptedAnswer": { "@type": "Answer", "text": "No. It is a clearly labelled sample chain with illustrative open-interest numbers so you can learn how PCR and max pain are calculated. Change the numbers and watch the results update." } },
+        { "@type": "Question", "name": "Does the portfolio tracker fetch live prices?", "acceptedAnswer": { "@type": "Answer", "text": "No. Prices are updated manually or by CSV import, and your holdings stay in your own browser." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">₹</span> Dalal Desk</a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="market.html" class="active">Market</a>
+      <a href="tools.html">Tools</a>
+      <a href="tools.html#position-size" class="nav-cta">Size Your Trade</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span>Market Desk</span></nav>
+
+  <div class="page-head" style="padding-top:36px">
+    <span class="article-kicker">Market Desk · Learn by doing</span>
+    <h1>The market in front of you. <em style="color:var(--accent)">The concept beside it.</em></h1>
+    <p>See the delayed chart, classify the day with the 3-Check Method, then practise options math with your own numbers. Everything here is for learning — delayed or sample data, never a trading signal.</p>
+    <div class="hero-actions">
+      <span data-market-status class="chip closed"><span class="dot"></span> Checking market…</span>
+      <a class="btn btn-ghost" href="#three-check">Run today's 3-Check</a>
+      <a class="btn btn-ghost" href="#practice-checklist">Practice checklist</a>
+    </div>
+  </div>
+
+  <!-- ---------- delayed charts ---------- -->
+  <section class="market-section" id="charts" aria-labelledby="charts-h">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div>
+        <h2 id="charts-h">Delayed index charts</h2>
+        <p>Delayed data via TradingView — for learning, not trading decisions. Prices here can lag the real market, so never place an order from this screen.</p>
+      </div>
+    </div>
+    <div class="tool-panel">
+      <div class="market-tabs" role="tablist" aria-label="Choose index chart">
+        <button type="button" class="market-tab active" role="tab" aria-selected="true" data-symbol="NSE:NIFTY" data-name="Nifty 50">Nifty 50</button>
+        <button type="button" class="market-tab" role="tab" aria-selected="false" data-symbol="NSE:BANKNIFTY" data-name="Bank Nifty">Bank Nifty</button>
+      </div>
+      <div class="tv-wrap" id="tv-wrap">
+        <div id="tv-chart" aria-label="Delayed TradingView chart"></div>
+        <div class="tv-fallback" id="tv-fallback" hidden>
+          <div class="es-ico" aria-hidden="true">▦</div>
+          <p><strong>The chart could not load here.</strong><br>
+          Your network or browser may be blocking TradingView's widget. You can open the same delayed chart directly on TradingView:</p>
+          <p style="margin-top:14px"><a class="btn btn-accent" id="tv-fallback-link" href="https://www.tradingview.com/symbols/NSE-NIFTY/" target="_blank" rel="noopener">Open Nifty 50 on TradingView →</a></p>
+        </div>
+        <div class="tv-loading" id="tv-loading">Loading delayed chart…</div>
+      </div>
+      <p class="calc-hint" style="margin-top:16px">Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">TradingView</a> · Delayed data · For learning, not trading decisions.</p>
+    </div>
+  </section>
+
+  <!-- ---------- today's 3-check ---------- -->
+  <section class="market-section" id="three-check" aria-labelledby="check-h">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div>
+        <h2 id="check-h">Today's 3-Check</h2>
+        <p>Look at the chart above, answer the three checks honestly, and get the day's verdict. New here? Read <a href="blog/3-check-method.html" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">the 3-Check Method article</a> first — it takes two minutes a day.</p>
+      </div>
+    </div>
+    <div class="tool-panel">
+      <div class="check-grid">
+        <fieldset class="check-group">
+          <legend>1 · Momentum — fast or slow?</legend>
+          <p>Long-bodied candles closing near their extremes = fast. Small alternating candles with long wicks = slow.</p>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="ck-momentum" value="fast" checked><span>Fast</span></label>
+            <label class="choice"><input type="radio" name="ck-momentum" value="slow"><span>Slow</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="check-group">
+          <legend>2 · Trade / OI — building, unwinding, or range?</legend>
+          <p>Positions building behind the move = positive. Closing out against it = negative. Writers at both ends = range.</p>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="ck-oi" value="positive" checked><span>Positive</span></label>
+            <label class="choice"><input type="radio" name="ck-oi" value="negative"><span>Negative</span></label>
+            <label class="choice"><input type="radio" name="ck-oi" value="range"><span>Range</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="check-group">
+          <legend>3 · Gap — who is trapped overnight?</legend>
+          <p>The gap is not a signal. It is a map of who is already emotional before the first candle.</p>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="ck-gap" value="up"><span>Gap up</span></label>
+            <label class="choice"><input type="radio" name="ck-gap" value="down"><span>Gap down</span></label>
+            <label class="choice"><input type="radio" name="ck-gap" value="flat" checked><span>Flat</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="verdict" id="ck-verdict" aria-live="polite">
+        <div class="verdict-badge" id="ck-badge">FAST</div>
+        <div>
+          <h3 id="ck-title">A day worth trading — with discipline.</h3>
+          <p id="ck-text"></p>
+        </div>
+      </div>
+
+      <div class="calc-actions">
+        <button type="button" class="btn btn-primary" id="ck-save">Save today's check</button>
+        <span class="calc-hint" id="ck-status">Saved only in your browser. One entry per day — saving again updates today.</span>
+      </div>
+
+      <div class="check-history">
+        <h3>Your recent checks <span class="streak" id="ck-streak"></span></h3>
+        <ul id="ck-history"></ul>
+        <p class="calc-hint" id="ck-empty">No checks saved yet. Run the three checks each morning and build the habit — flat on a WAIT day is also a position.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- practice checklist ---------- -->
+  <section class="market-section" id="practice-checklist" aria-labelledby="practice-h">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div>
+        <h2 id="practice-h">Practice checklist</h2>
+        <p>A paper-practice routine for index options: plan both branches before the open, name who is trapped, respect your invalidation line, and journal the process — not just profit or loss. Education only, never a trading signal.</p>
+      </div>
+    </div>
+    <div class="tool-panel">
+      <div class="practice-progress">
+        <div class="practice-bar" aria-hidden="true"><div class="practice-fill" id="pc-fill"></div></div>
+        <span class="calc-hint" id="pc-status" aria-live="polite">0 of 24 done · saved only in your browser</span>
+        <button type="button" class="btn btn-ghost" id="pc-reset">Reset for tomorrow</button>
+      </div>
+      <div class="practice-grid" id="pc-grid">
+        <fieldset class="check-group"><legend>Before the open</legend>
+          <label class="practice-item"><input type="checkbox" data-pc="pre-1"><span>Mark the prior close for Nifty, Bank Nifty and Sensex — your main line for the day</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="pre-2"><span>Mark the nearest round numbers (500-multiples) above and below price</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="pre-3"><span>Write both branches: gap-up plan and flat/gap-down plan</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="pre-4"><span>Expiry day? Expect faster moves both ways — reduce size or skip</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="pre-5"><span>Decide your maximum paper loss before the market opens</span></label>
+        </fieldset>
+        <fieldset class="check-group"><legend>First 15 minutes</legend>
+          <label class="practice-item"><input type="checkbox" data-pc="open-1"><span>Gap-up, flat or gap-down? Write it down</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="open-2"><span>Name who is trapped — yesterday's buyers, early sellers, or nobody clearly</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="open-3"><span>Is price holding above or below the prior close?</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="open-4"><span>Are all three indices aligned, or is one diverging?</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="open-5"><span>Verdict: FAST, WAIT or NEVER — WAIT and NEVER mean no practice trade</span></label>
+        </fieldset>
+        <fieldset class="check-group"><legend>Entry — all must be yes</legend>
+          <label class="practice-item"><input type="checkbox" data-pc="entry-1"><span>I can name who is trapped and where they will be forced to exit</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="entry-2"><span>Same direction across indices — never long one, short another</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="entry-3"><span>I am not chasing a vertical runaway move</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="entry-4"><span>Invalidation level is written down (for example, reclaim of the prior close)</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="entry-5"><span>Target and maximum loss are written before entry; size fits my risk</span></label>
+        </fieldset>
+        <fieldset class="check-group"><legend>During the trade</legend>
+          <label class="practice-item"><input type="checkbox" data-pc="trade-1"><span>Invalidation hit = exit. Do not hope or argue with the market</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="trade-2"><span>Never average a losing position</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="trade-3"><span>Indices diverging or momentum stalling? Lean toward booking</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="trade-4"><span>Normal target reached and momentum stalls? Book — do not get greedy</span></label>
+        </fieldset>
+        <fieldset class="check-group"><legend>Journal — 5 minutes</legend>
+          <label class="practice-item"><input type="checkbox" data-pc="journal-1"><span>Did the open match my branch plan?</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="journal-2"><span>Was my trapped-crowd read right?</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="journal-3"><span>Did I follow invalidation, or hold and hope?</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="journal-4"><span>One lesson for tomorrow, in one sentence</span></label>
+          <label class="practice-item"><input type="checkbox" data-pc="journal-5"><span>Score the process — followed checklist: yes, partly or no</span></label>
+        </fieldset>
+      </div>
+      <p class="calc-hint" style="margin-top:18px">Options can lose the full premium quickly. Practise on paper first, never copy another trader's quantity, and never trade money you cannot afford to lose.</p>
+    </div>
+  </section>
+
+  <!-- ---------- options lab ---------- -->
+  <section class="market-section" id="options" aria-labelledby="options-h">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div>
+        <h2 id="options-h">Options lab</h2>
+        <p>Two practical exercises: what a bought option actually pays at expiry, and how PCR and max pain are calculated from an option chain. Sample numbers only — change them and learn.</p>
+      </div>
+    </div>
+
+    <div class="tool-panel" aria-label="Option payoff simulator">
+      <h3 class="panel-title">1 · Option payoff simulator <span class="sample-badge">Buying one lot · expiry payoff</span></h3>
+      <p class="calc-hint" style="margin-bottom:20px">A bought option can lose at most the premium paid. Drag the spot price and watch where profit actually starts — after breakeven, not at the strike.</p>
+      <form class="field-grid" id="payoff-form">
+        <div class="field"><label for="po-type">Option type</label>
+          <select id="po-type"><option value="CE" selected>CE — Call (bet on up)</option><option value="PE">PE — Put (bet on down)</option></select></div>
+        <div class="field"><label for="po-strike">Strike price</label><input id="po-strike" type="number" min="1" step="50" value="24000"></div>
+        <div class="field"><label for="po-premium">Premium paid (₹)</label><input id="po-premium" type="number" min="0" step="1" value="120"></div>
+        <div class="field"><label for="po-lot">Lot size (editable example)</label><input id="po-lot" type="number" min="1" step="1" value="25"></div>
+        <div class="field"><label for="po-spot-num">Spot at expiry</label><input id="po-spot-num" type="number" min="1" step="10" value="24300"></div>
+      </form>
+      <div class="field" style="margin-top:18px">
+        <label for="po-spot">Drag the expiry spot price</label>
+        <input id="po-spot" type="range" min="21600" max="26400" step="10" value="24300" aria-describedby="po-note">
+      </div>
+      <div class="payoff-chart" id="po-chart" role="img" aria-label="Option payoff at expiry chart"></div>
+      <div class="result-grid">
+        <div class="result-cell"><div class="r-label">Breakeven</div><div class="r-value" id="po-breakeven">—</div></div>
+        <div class="result-cell"><div class="r-label">Max loss (1 lot)</div><div class="r-value" id="po-maxloss">—</div></div>
+        <div class="result-cell hero-cell"><div class="r-label">Payoff at chosen spot</div><div class="r-value" id="po-payoff">—</div></div>
+      </div>
+      <p class="calc-hint" id="po-note" style="margin-top:16px"></p>
+    </div>
+
+    <div class="tool-panel" style="margin-top:24px" aria-label="Sample option chain explainer">
+      <h3 class="panel-title">2 · Sample option chain — PCR &amp; max pain <span class="sample-badge">Sample data · not market data</span></h3>
+      <p class="calc-hint" style="margin-bottom:8px"><strong>Open interest (OI)</strong> is how many contracts are still open at a strike. <strong>PCR</strong> (put-call ratio) = total put OI ÷ total call OI. <strong>Max pain</strong> is the expiry level where option buyers, together, lose the most — a learning concept, not a prediction.</p>
+      <p class="calc-hint" style="margin-bottom:20px">These are illustrative numbers, not NSE data. Edit any OI value and watch PCR and max pain recalculate.</p>
+      <div style="overflow-x:auto">
+        <table class="holdings-table chain-table" id="chain-table">
+          <thead><tr><th>Call OI</th><th>Strike</th><th>Put OI</th></tr></thead>
+          <tbody id="chain-body"></tbody>
+        </table>
+      </div>
+      <div class="result-grid">
+        <div class="result-cell"><div class="r-label">Total call OI</div><div class="r-value" id="chain-call-total">—</div></div>
+        <div class="result-cell"><div class="r-label">Total put OI</div><div class="r-value" id="chain-put-total">—</div></div>
+        <div class="result-cell hero-cell"><div class="r-label">PCR (puts ÷ calls)</div><div class="r-value" id="chain-pcr">—</div></div>
+      </div>
+      <div class="result-grid" style="grid-template-columns:1fr">
+        <div class="result-cell"><div class="r-label">Max pain strike (sample)</div><div class="r-value" id="chain-maxpain">—</div></div>
+      </div>
+      <p class="calc-hint" id="chain-note" style="margin-top:16px"></p>
+    </div>
+  </section>
+
+  <!-- ---------- portfolio ---------- -->
+  <section class="market-section" id="portfolio" aria-labelledby="pf-h">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div>
+        <h2 id="pf-h">Track your portfolio</h2>
+        <p>Honest and free: prices do not update automatically here. You update market prices manually, or import/export a CSV — and your holdings never leave your browser.</p>
+      </div>
+      <a class="btn btn-ghost" href="tools/portfolio-tracker.html">Open Portfolio Tracker</a>
+    </div>
+    <div class="edu-list">
+      <div class="edu-item reveal">
+        <div class="edu-num">01</div>
+        <h3>Add holdings once</h3>
+        <p>Symbol, quantity, average buy price. Saved privately in your browser — no account, no upload.</p>
+        <a class="more" href="tools/portfolio-tracker.html">Add holdings →</a>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-num">02</div>
+        <h3>Update prices your way</h3>
+        <p>Type the latest price from your broker app, or import a CSV. P&amp;L recomputes instantly, per stock and overall.</p>
+        <a class="more" href="tools/portfolio-tracker.html">Update prices →</a>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-num">03</div>
+        <h3>Back up with CSV</h3>
+        <p>Export your portfolio to a CSV file anytime, and import it back on another device or after clearing browser data.</p>
+        <a class="more" href="tools/portfolio-tracker.html">Export / import →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions about Market Desk</h2>
+    <details><summary>Are these charts live?</summary><p>No. The Nifty and Bank Nifty charts are delayed data shown through TradingView's free widget. They are for learning chart reading — never place an order from a delayed screen.</p></details>
+    <details><summary>Is the option chain real?</summary><p>No. It is a sample chain with illustrative open-interest numbers, built so you can learn how PCR and max pain are calculated. Real option-chain data needs a licensed feed, which this free site does not use.</p></details>
+    <details><summary>Where is my 3-Check history stored?</summary><p>Only in your own browser's local storage, like the portfolio tracker. Nothing is uploaded and there is no account.</p></details>
+    <details><summary>Is any of this a trading recommendation?</summary><p>No. Market Desk is education only. A FAST verdict means the day's structure agrees — it does not tell you what to buy or sell, and it cannot remove risk.</p></details>
+  </section>
+
+  <section class="related-strip" aria-label="Related reading and tools">
+    <a class="related-card" href="blog/3-check-method.html"><div class="rc-k">Reading</div><h3>The 3-Check Method</h3><p>Classify the day before you touch the order button.</p></a>
+    <a class="related-card" href="tools/day-classifier.html"><div class="rc-k">Tool</div><h3>Day Classifier</h3><p>More practice classifying FAST, WAIT and NEVER days.</p></a>
+    <a class="related-card" href="tools/portfolio-tracker.html"><div class="rc-k">Tool</div><h3>Portfolio Tracker</h3><p>Holdings and P&amp;L, saved privately in your browser.</p></a>
+  </section>
+
+  <div style="height:56px"></div>
+</main>
+
+<section class="block footer-cta">
+  <div class="wrap">
+    <div class="fc-grid">
+      <div>
+        <h2>Classify the day before you trade it</h2>
+        <p>One article, two minutes of checks, and a habit that protects every trade after it.</p>
+      </div>
+      <div class="fc-actions">
+        <a class="btn btn-primary" href="blog/3-check-method.html">Read the article</a>
+        <a class="btn btn-ghost" href="#three-check">Run today's 3-Check</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">₹</span> Dalal Desk</a>
+        <p>Clarity-first education and tools for the Indian stock market. Built for learners, by a learner.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="market.html">Market Desk</a></li>
+          <li><a href="tools.html">Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Next up</h4>
+        <ul>
+          <li><a href="tools.html#sip">SIP calculator</a></li>
+          <li><a href="tools.html#portfolio">Portfolio tracker</a></li>
+          <li><a href="tools.html#position-size">Position size calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer"><strong>Disclaimer:</strong> All content on Dalal Desk is for educational purposes only and does not constitute investment advice or stock recommendations. Charts shown here are delayed data via TradingView; the option chain and payoff examples are illustrative samples, not live market data. Trading in securities involves risk of loss. Please consult a SEBI-registered investment adviser before making financial decisions.</div>
+    <div class="footer-bottom"><span>© 2026 Dalal Desk</span><span>Made in India</span></div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/market.js"></script>
+<script src="js/autotranslate.js" defer></script>
+</body>
+</html>

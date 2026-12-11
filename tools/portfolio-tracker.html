@@ -4,7 +4,7 @@
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#fbfaf5">
+<meta name="theme-color" content="#050f0b">
 <title>Portfolio Tracker — Track Stocks &amp; P&amp;L Free, No Sign-Up | Dalal Desk</title>
 <meta name="description" content="Free portfolio tracker for Indian stock market investors. Add holdings, update market prices, and see per-stock and overall P&L instantly — saved privately in your browser, no account needed.">
 <meta name="keywords" content="portfolio tracker india, stock portfolio manager, free portfolio tracker, track stock profit loss, stock holdings tracker">
@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/tools/portfolio-tracker.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Portfolio Tracker — Track Stocks & P&L Free, No Sign-Up">
-<meta property="og:description" content="Add holdings, update market prices, see live P&L per stock and overall. Saved privately in your browser — refresh-proof, account-free.">
+<meta property="og:description" content="Add holdings, update market prices, see P&L per stock and overall. Saved privately in your browser — refresh-proof, account-free.">
 <meta property="og:url" content="https://jaissatish-web.github.io/INDEX/tools/portfolio-tracker.html">
 <meta property="og:site_name" content="Dalal Desk">
 <meta name="twitter:card" content="summary_large_image">
@@ -66,6 +66,7 @@
     <nav class="nav">
       <a href="../index.html">Home</a>
       <a href="../blog.html">Blog</a>
+      <a href="../market.html">Market</a>
       <a href="../tools.html" class="active">Tools</a>
       <a href="../blog/3-check-method.html" class="nav-cta">Start Learning</a>
     </nav>
@@ -103,6 +104,11 @@
       <div class="result-cell"><div class="r-label">Current value</div><div class="r-value" id="pf-current">₹0</div></div>
       <div class="result-cell"><div class="r-label">P&amp;L</div><div class="r-value" id="pf-pnl">₹0</div></div>
     </div>
+    <div class="csv-actions">
+      <button class="btn btn-ghost" type="button" id="pf-export">Export CSV</button>
+      <label class="btn btn-ghost file-btn">Import CSV<input type="file" id="pf-import" accept=".csv,text/csv"></label>
+      <span class="calc-hint" id="pf-csv-status">Back up or move your portfolio as a CSV file. Import merges by symbol — matching symbols are updated.</span>
+    </div>
     <div style="overflow-x:auto">
       <table class="holdings-table" id="pf-table">
         <thead><tr><th>Symbol</th><th>Qty</th><th>Avg</th><th>Market</th><th>Invested</th><th>Value</th><th>P&amp;L</th><th></th></tr></thead>
@@ -113,7 +119,8 @@
 
   <section class="faq">
     <h2>Questions about tracking your portfolio here</h2>
-    <details><summary>Where is my data stored?</summary><p>Only in your own browser's local storage — nothing is uploaded, no account exists. Clearing your browser data clears the tracker, so keep a broker screenshot as backup.</p></details>
+    <details><summary>Where is my data stored?</summary><p>Only in your own browser's local storage — nothing is uploaded, no account exists. Clearing your browser data clears the tracker, so export a CSV backup first — you can import it back anytime.</p></details>
+    <details><summary>Can I back up or move my portfolio?</summary><p>Yes. Export CSV downloads your holdings as a file; Import CSV reads it back (matching symbols are updated, new ones added). A simple sheet with symbol, quantity, average price and market price columns also works.</p></details>
     <details><summary>How do I update prices?</summary><p>Type the latest market price into the Market column of any row (from your broker app or NSE). Invested, current value and P&amp;L recompute instantly.</p></details>
     <details><summary>Can I track options and mutual funds?</summary><p>Anything with a quantity and a price works — lots of options, fund units, ETFs. The math is the same.</p></details>
   </section>
@@ -146,6 +153,7 @@
         <ul>
           <li><a href="../index.html">Home</a></li>
           <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../market.html">Market Desk</a></li>
           <li><a href="../tools.html">All tools</a></li>
         </ul>
       </div>

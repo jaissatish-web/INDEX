@@ -478,5 +478,77 @@ const num = (id) => parseFloat(document.getElementById(id)?.value) || 0;
     const t = e.target.closest('[data-del]'); if (!t) return;
     holdings.splice(+t.dataset.del, 1); save(); render();
   });
+
+  /* CSV export / import (same localStorage key; import merges by symbol) */
+  const csvStatus = document.getElementById('pf-csv-status');
+  const setCsvStatus = msg => { if (csvStatus) csvStatus.textContent = msg; };
+  const csvCell = v => /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);
+  const exportBtn = document.getElementById('pf-export');
+  if (exportBtn) exportBtn.addEventListener('click', () => {
+    if (!holdings.length) { setCsvStatus('Nothing to export yet — add a holding first.'); return; }
+    const lines = ['symbol,qty,avg_price,market_price',
+      ...holdings.map(h => [h.symbol.toUpperCase(), h.qty, h.avg, h.mkt].map(csvCell).join(','))];
+    const url = URL.createObjectURL(new Blob([lines.join('\n') + '\n'], { type: 'text/csv' }));
+    const a = document.createElement('a');
+    a.href = url; a.download = 'dalaldesk-portfolio.csv'; a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setCsvStatus(`Exported ${holdings.length} holding${holdings.length === 1 ? '' : 's'} to dalaldesk-portfolio.csv.`);
+  });
+  const parseCsv = text => {
+    const rows = []; let row = [], cell = '', quoted = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (quoted) {
+        if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+        else if (ch === '"') quoted = false;
+        else cell += ch;
+      } else if (ch === '"') quoted = true;
+      else if (ch === ',') { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') {
+        if (ch === '\r' && text[i + 1] === '\n') i++;
+        row.push(cell); cell = '';
+        if (row.some(c => c.trim() !== '')) rows.push(row);
+        row = [];
+      } else cell += ch;
+    }
+    row.push(cell);
+    if (row.some(c => c.trim() !== '')) rows.push(row);
+    return rows;
+  };
+  const importInput = document.getElementById('pf-import');
+  if (importInput) importInput.addEventListener('change', async () => {
+    const file = importInput.files && importInput.files[0];
+    importInput.value = '';
+    if (!file) return;
+    try {
+      const rows = parseCsv(await file.text());
+      if (!rows.length) { setCsvStatus('That CSV looks empty — nothing imported.'); return; }
+      const head = rows[0].map(h => h.trim().toLowerCase().replace(/[^a-z]/g, ''));
+      const col = (...names) => head.findIndex(h => names.includes(h));
+      const iSym = col('symbol', 'stock', 'scrip', 'name');
+      const iQty = col('qty', 'quantity', 'shares', 'units');
+      const iAvg = col('avgprice', 'avg', 'averageprice', 'buyprice', 'avgbuyprice', 'cost');
+      const iMkt = col('marketprice', 'market', 'ltp', 'currentprice', 'price', 'cmp');
+      const hasHeader = iSym >= 0 && iQty >= 0 && iAvg >= 0;
+      const data = hasHeader ? rows.slice(1) : rows;
+      const at = (r, i, fallback) => (i >= 0 ? r[i] : r[fallback]);
+      let added = 0, updated = 0, skipped = 0;
+      data.forEach(r => {
+        const symbol = String(at(r, iSym, 0) || '').trim().toUpperCase();
+        const qty = parseFloat(String(at(r, iQty, 1) || '').replace(/,/g, ''));
+        const avg = parseFloat(String(at(r, iAvg, 2) || '').replace(/,/g, ''));
+        const mktRaw = parseFloat(String(at(r, iMkt, 3) || '').replace(/,/g, ''));
+        const mkt = Number.isFinite(mktRaw) && mktRaw > 0 ? mktRaw : avg;
+        if (!symbol || !(qty > 0) || !(avg > 0)) { skipped++; return; }
+        const existing = holdings.findIndex(h => h.symbol.toUpperCase() === symbol);
+        if (existing >= 0) { holdings[existing] = { symbol, qty, avg, mkt }; updated++; }
+        else { holdings.push({ symbol, qty, avg, mkt }); added++; }
+      });
+      save(); render();
+      setCsvStatus(`Import done: ${added} added, ${updated} updated${skipped ? `, ${skipped} skipped (missing symbol/qty/price)` : ''}.`);
+    } catch (err) {
+      setCsvStatus('Could not read that file — please choose a CSV export from this tracker.');
+    }
+  });
   render();
 })();

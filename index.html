@@ -4,17 +4,17 @@
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#fbfaf5">
-<title>Dalal Desk — Candle-wise Indian Stock Market Education</title>
+<meta name="theme-color" content="#050f0b">
+<title>Dalal Desk — Trading Psychology, Candle by Candle</title>
 <meta name="description" content="Candle-wise education for Indian traders: learn the 3-Check Method and stoploss hunting with real candle illustrations, then practise with 13 free browser-based tools. Education only, not investment advice.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a7c42'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia' text-anchor='middle' fill='white'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://jaissatish-web.github.io/INDEX/index.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dalal Desk — Candle-wise Indian Stock Market Education">
+<meta property="og:title" content="Dalal Desk — Trading Psychology, Candle by Candle">
 <meta property="og:description" content="Learn the 3-Check Method and stoploss hunting with candle illustrations, then practise with 13 free browser-based tools. Education only.">
 <meta property="og:url" content="https://jaissatish-web.github.io/INDEX/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dalal Desk — Candle-wise Indian Stock Market Education">
+<meta name="twitter:title" content="Dalal Desk — Trading Psychology, Candle by Candle">
 <meta name="twitter:description" content="Candle-wise education and free tools for Indian traders. Education only, not investment advice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,213 +26,317 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Dalal Desk","url":"https://jaissatish-web.github.io/INDEX/","description":"Clarity-first education and tools for the Indian stock market. Built for learners, by a learner."}
 </script>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#e8efe9;line-height:1.55;
+background:
+ radial-gradient(900px 520px at 85% -5%,rgba(20,160,105,.28),transparent 60%),
+ radial-gradient(760px 480px at -10% 22%,rgba(201,164,92,.14),transparent 60%),
+ radial-gradient(900px 700px at 50% 115%,rgba(14,90,64,.35),transparent 65%),
+ #050f0b}
+body::before{content:"";position:absolute;top:0;left:0;right:0;height:1400px;pointer-events:none;opacity:.5;
+background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+background-size:72px 72px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+a{text-decoration:none;color:inherit}.wrap{max-width:1280px;margin:auto;padding:0 34px;position:relative}
+.num{font-variant-numeric:tabular-nums}
+nav{position:sticky;top:0;z-index:9;background:rgba(5,15,11,.78);border-bottom:1px solid rgba(255,255,255,.07)}
+.navin{display:flex;align-items:center;gap:36px;padding:15px 0}
+.logo{display:flex;align-items:center;gap:12px;font-family:Fraunces,Georgia,serif;font-size:24px;letter-spacing:.01em}
+.mark{width:41px;height:41px;border-radius:12px;display:grid;place-items:center;color:#0a1f15;font-weight:900;
+background:linear-gradient(140deg,#f0d79a,#c9a45c 55%,#9a7a36);box-shadow:0 8px 22px rgba(201,164,92,.35),inset 0 1px 0 rgba(255,255,255,.6)}
+.logo small{display:block;font-family:Manrope,Inter,sans-serif;font-size:9.5px;letter-spacing:.3em;color:#8fae9c;font-weight:700}
+.links{display:flex;gap:30px;margin-left:auto;font-size:14.5px;font-weight:600;color:#b9c9bd}.links a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 25px;border-radius:999px;font-weight:700;font-size:15px;transition:.2s}
+.btn-p{color:#08170f;background:linear-gradient(180deg,#ffe9b0,#e3c276 45%,#c9a45c);box-shadow:0 12px 30px rgba(201,164,92,.32),inset 0 1px 0 rgba(255,255,255,.75)}
+.btn-p:hover{transform:translateY(-1px);box-shadow:0 16px 36px rgba(201,164,92,.42),inset 0 1px 0 rgba(255,255,255,.8)}
+.btn-g{border:1px solid rgba(255,255,255,.18);color:#e8efe9;background:rgba(255,255,255,.04)}
+.btn-g:hover{border-color:rgba(255,255,255,.4)}
+.hero{display:grid;grid-template-columns:.92fr 1.08fr;gap:54px;align-items:center;padding:74px 0 58px}
+.eyebrow{display:flex;align-items:center;gap:12px;letter-spacing:.26em;font-size:11.5px;font-weight:800;color:#d8b978;text-transform:uppercase}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,#d8b978)}
+h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:68px;line-height:1.02;letter-spacing:-.015em;font-weight:600;margin:20px 0 22px;color:#f4f7f2}
+h1 em{font-style:italic;background:linear-gradient(100deg,#3ddc97,#d8b978);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:18.5px;color:#a9bcae;max-width:520px}
+.ctas{display:flex;gap:14px;margin:32px 0 30px;flex-wrap:wrap}
+.stats{display:flex;gap:38px;border-top:1px solid rgba(255,255,255,.09);padding-top:22px}
+.stats b{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:600;color:#fff;display:block;line-height:1}
+.stats span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7e978a;font-weight:700}
+/* terminal */
+.term{background:linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.028) 45%,rgba(255,255,255,.015));
+border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:24px;
+box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14);}
+.term-top{display:flex;align-items:center;gap:10px;padding-bottom:17px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:18px}
+.dot{width:10px;height:10px;border-radius:50%}.term-top h3{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-left:8px}
+.live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.18em;font-weight:800;color:#3ddc97}
+.live i{width:8px;height:8px;border-radius:50%;background:#3ddc97;box-shadow:0 0 12px #3ddc97}
+.tiles{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:13px}
+.tile{background:rgba(3,12,8,.55);border:1px solid rgba(255,255,255,.09);border-radius:17px;padding:16px}
+.tile small{display:block;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:#7e978a;font-weight:800;margin-bottom:9px}
+.wait{display:inline-block;background:linear-gradient(180deg,#ffe9b0,#d8b978);color:#241a05;font-weight:900;padding:4px 17px;border-radius:999px;letter-spacing:.1em;font-size:15px;box-shadow:0 6px 18px rgba(216,185,120,.35)}
+.tile p{font-size:12.5px;color:#9db8a8;margin-top:9px;line-height:1.45}
+.big{font-family:Fraunces,Georgia,serif;font-size:32px;line-height:1;color:#fff}.big span{font-size:16px;color:#7e978a}
+.ringwrap{display:flex;align-items:center;gap:13px}
+.bar{height:6px;background:rgba(255,255,255,.1);border-radius:99px;margin-top:11px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#17b978,#3ddc97,#d8b978);border-radius:99px;box-shadow:0 0 10px rgba(61,220,151,.6)}
+.chartbox{margin-top:13px;background:rgba(3,12,8,.55);border:1px solid rgba(255,255,255,.09);border-radius:17px;padding:16px 16px 10px}
+.chartbox small{font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:#7e978a;font-weight:800}
+.chartbox svg{width:100%;height:auto;display:block;margin-top:6px}
+.concept{margin-top:13px;display:flex;justify-content:space-between;align-items:center;gap:14px;
+background:linear-gradient(100deg,rgba(201,164,92,.16),rgba(61,220,151,.07));border:1px solid rgba(216,185,120,.35);border-radius:17px;padding:16px 18px}
+.code{font-size:11px;font-weight:900;letter-spacing:.16em;color:#d8b978}.concept h4{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600;margin:2px 0}
+.concept p{font-size:13px;color:#a9bcae;margin:0}
+.study{background:linear-gradient(180deg,#ffe9b0,#d8b978);color:#08170f;font-weight:800;padding:10px 19px;border-radius:999px;font-size:14px;white-space:nowrap}
+.note{font-size:11px;color:#6d8577;margin-top:11px}
+section{padding:52px 0}.sec-head{max-width:760px;margin-bottom:32px}
+h2{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;letter-spacing:-.01em;font-weight:600;margin:14px 0 12px;color:#f4f7f2}
+.sec-head p{color:#a9bcae;font-size:17px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);
+border-radius:21px;padding:23px;transition:.22s;position:relative;overflow:hidden}
+.cat::after{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(216,185,120,.55),transparent)}
+.cat:hover{transform:translateY(-4px);border-color:rgba(216,185,120,.45);box-shadow:0 24px 44px rgba(0,0,0,.45)}
+.cat .ic{width:45px;height:45px;border-radius:13px;display:grid;place-items:center;margin-bottom:17px;
+background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.28);color:#3ddc97}
+.cat small{font-size:10.5px;font-weight:900;letter-spacing:.16em;color:#d8b978}
+.cat h3{font-family:Fraunces,Georgia,serif;font-size:21.5px;font-weight:600;margin:5px 0 7px;color:#fff}
+.cat p{font-size:13.5px;color:#9db8a8;min-height:62px}
+.catfoot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:12.5px}
+.catfoot b{color:#3ddc97}.lvl{font-size:10px;font-weight:900;letter-spacing:.12em;padding:4px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#b9c9bd}
+.cat .bar{margin-top:12px}
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{border-radius:23px;padding:29px;background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.1)}
+.step.mid{background:linear-gradient(160deg,rgba(23,185,120,.2),rgba(201,164,92,.1));border-color:rgba(61,220,151,.4);box-shadow:0 26px 50px rgba(0,0,0,.4)}
+.step small{font-size:10.5px;font-weight:900;letter-spacing:.2em;color:#d8b978}
+.step h3{font-family:Fraunces,Georgia,serif;font-size:27px;font-weight:600;margin:9px 0;color:#fff}
+.step p{font-size:14.5px;color:#a9bcae}
+.step ul{list-style:none;padding:0;margin-top:16px;font-size:13.5px;color:#c9d8cc}.step li{padding:6px 0;border-top:1px solid rgba(255,255,255,.07)}
+.lock{color:#d8b978;font-size:12px;font-weight:700}
+.case{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.11);border-radius:27px;padding:38px;box-shadow:0 30px 64px rgba(0,0,0,.45)}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:27px}
+.frame{background:rgba(3,12,8,.6);border:1px solid rgba(255,255,255,.09);border-radius:19px;padding:20px}
+.frame small{font-size:10.5px;font-weight:900;letter-spacing:.17em;color:#d8b978}
+.frame svg{width:100%;height:auto;margin:13px 0}.frame p{font-size:13.5px;color:#a9bcae}.frame b{color:#fff}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 46px;color:#7e978a;font-size:13.5px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel2{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.11);border-radius:23px;padding:26px}
+.panel2 h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600;color:#fff;margin:4px 0 6px}
+.tag{font-size:10px;font-weight:900;letter-spacing:.14em;padding:4px 10px;border-radius:999px;background:rgba(216,185,120,.14);border:1px solid rgba(216,185,120,.4);color:#d8b978}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:14px}
+th{text-align:left;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#7e978a;padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.12)}
+td{padding:10px 6px;border-bottom:1px solid rgba(255,255,255,.06);color:#c9d8cc}
+.up{color:#3ddc97;font-weight:700}.dn{color:#f08a80;font-weight:700}
+.alloc{display:flex;height:12px;border-radius:99px;overflow:hidden;margin:16px 0 10px}
+.alloc i{display:block;height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#9db8a8}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:6px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:960px){.two,.tools{grid-template-columns:1fr}}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding:46px 0}.cats{grid-template-columns:repeat(2,1fr)}.path,.frames{grid-template-columns:1fr}h1{font-size:46px}h2{font-size:33px}.links{display:none}.wrap{padding:0 20px}.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.cats{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.concept{flex-direction:column;align-items:flex-start}.stats{gap:24px}.case{padding:24px}}
+</style>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html"><span class="brand-mark">₹</span> Dalal Desk</a>
-    <button class="menu-btn" aria-label="Toggle menu">☰</button>
-    <nav class="nav">
-      <a href="index.html" class="active">Home</a>
-      <a href="blog.html">Blog</a>
-      <a href="tools.html">Tools</a>
-      <a href="tools.html#position-size" class="nav-cta">Size Your Trade</a>
-    </nav>
-  </div>
+<nav><div class="wrap navin">
+<a class="logo" href="index.html"><span class="mark">◆</span><span>Dalal Desk<small>TRADING PSYCHOLOGY</small></span></a>
+<div class="links"><a href="index.html">Dashboard</a><a href="#learn">Learn</a><a href="market.html">Market Desk</a><a href="tools/portfolio-tracker.html">Portfolio</a><a href="tools.html">Tools</a></div>
+<a class="btn btn-p" href="blog.html">Start learning</a></div></nav>
+
+<div class="wrap">
+<header class="hero">
+<div>
+<div class="eyebrow">Read the candle · Read the crowd</div>
+<h1>Understand the <em>mind</em> behind every candle.</h1>
+<p class="sub">Markets move because people feel fear, greed, hope and panic. Learn to read that psychology candle by candle — a skill for any market, any country. Examples from Nifty &amp; Bank Nifty.</p>
+<div class="ctas"><a class="btn btn-p" href="#learn">Explore the concept library →</a><a class="btn btn-g" href="market.html#practice-checklist">Today's checklist</a></div>
+<div class="stats num">
+<div><b>8</b><span>Categories</span></div><div><b>13</b><span>Free tools</span></div>
+<div><b>24</b><span>Daily rules</span></div><div><b>0</b><span>Tips sold</span></div>
+</div></div>
+
+<div class="term">
+<div class="term-top"><span class="dot" style="background:#e0655a"></span><span class="dot" style="background:#d8b978"></span><span class="dot" style="background:#3ddc97"></span>
+<h3>Today's Desk</h3><span class="live"><i></i>DAILY ROUTINE</span></div>
+<div class="tiles">
+<div class="tile"><small>Day type · 3-Check</small><span class="wait" id="dash-verdict">—</span><p id="dash-verdict-note">Not logged yet today. Run the 3-Check on Market Desk.</p></div>
+<div class="tile"><small>Practice checklist</small><div class="ringwrap">
+<svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="6"/>
+<circle cx="26" cy="26" r="21" fill="none" stroke="#3ddc97" stroke-width="6" stroke-linecap="round" id="dash-ring" stroke-dasharray="132" stroke-dashoffset="132" transform="rotate(-90 26 26)"/>
+<text id="dash-ring-pct" x="26" y="31" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">0%</text></svg>
+<div class="big num"><span id="dash-check-done">0</span><span>/24</span></div></div><p id="dash-check-note">rules ticked — saved in your browser</p></div>
+<div class="tile"><small>3-Check streak</small><div class="big num"><span id="dash-streak">0</span><span> days</span></div><p id="dash-streak-note">Log today's 3-Check to start your streak.</p></div>
+</div>
+
+<div class="chartbox"><small>Reading the crowd · TRAP-01 · illustrative</small>
+<svg viewBox="0 0 600 215" role="img" aria-label="Annotated candlestick illustration">
+<defs><linearGradient id="tz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0655a" stop-opacity=".16"/><stop offset="1" stop-color="#e0655a" stop-opacity="0"/></linearGradient>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#d8b978"/></marker>
+<filter id="glow"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="205" y="18" width="150" height="150" fill="url(#tz)" rx="8"/>
+<text x="216" y="36" fill="#f0a49c" font-size="12" font-weight="800" letter-spacing="1.5">TRAPPED ZONE</text>
+<line x1="8" y1="80" x2="592" y2="80" stroke="#d8b978" stroke-width="1.6" stroke-dasharray="7 6" filter="url(#glow)"/>
+<text x="12" y="68" fill="#d8b978" font-size="12.5" font-weight="700">Prior close — the key line</text>
+<g stroke-width="2">
+<line x1="70" y1="94" x2="70" y2="152" stroke="#2fbf8f"/><rect x="57" y="106" width="26" height="34" rx="3" fill="#17b978"/>
+<line x1="125" y1="86" x2="125" y2="142" stroke="#2fbf8f"/><rect x="112" y="96" width="26" height="36" rx="3" fill="#17b978"/>
+<line x1="180" y1="76" x2="180" y2="130" stroke="#e0655a"/><rect x="167" y="86" width="26" height="34" rx="3" fill="#d84f45"/>
+<line x1="235" y1="66" x2="235" y2="124" stroke="#2fbf8f"/><rect x="222" y="76" width="26" height="36" rx="3" fill="#17b978"/>
+<line x1="290" y1="56" x2="290" y2="154" stroke="#e0655a"/><rect x="277" y="68" width="26" height="68" rx="3" fill="#d84f45" filter="url(#glow)"/>
+<line x1="345" y1="120" x2="345" y2="178" stroke="#e0655a"/><rect x="332" y="132" width="26" height="36" rx="3" fill="#d84f45"/>
+<line x1="400" y1="128" x2="400" y2="184" stroke="#2fbf8f"/><rect x="387" y="142" width="26" height="30" rx="3" fill="#17b978"/>
+<line x1="455" y1="104" x2="455" y2="160" stroke="#2fbf8f"/><rect x="442" y="116" width="26" height="34" rx="3" fill="#17b978"/>
+<line x1="510" y1="84" x2="510" y2="142" stroke="#2fbf8f"/><rect x="497" y="96" width="26" height="36" rx="3" fill="#17b978"/>
+<line x1="560" y1="70" x2="560" y2="124" stroke="#2fbf8f"/><rect x="547" y="80" width="26" height="34" rx="3" fill="#17b978"/>
+</g>
+<text x="238" y="50" fill="#f0c9c4" font-size="12.5" font-weight="700">Buyers trapped ↑</text>
+<path d="M316 152 Q356 198 402 188" fill="none" stroke="#d8b978" stroke-width="2.4" marker-end="url(#ah)"/>
+<text x="322" y="208" fill="#d8b978" font-size="12.5" font-weight="700">Stop-losses taken → reversal</text>
+</svg></div>
+
+<div class="concept"><div><span class="code">FEATURED LESSON · TRAP-01</span><h4>Stop-Loss Hunting</h4>
+<p>Why price takes your stop-loss, then reverses without you.</p></div><a class="study" href="blog/stoploss-hunting.html">Study lesson →</a></div>
+<div class="note">Illustrative learning chart — not live market data. Education only.</div>
+</div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="kicker">Candle-wise education · Indian markets</span>
-        <h1>Master the Indian market. <em>Clearly.</em></h1>
-        <p class="lede">Most losses come from trading on the wrong day — not from a bad entry. Learn to classify the day before you trade, read the stoploss hunt, and size every position before you enter it.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="blog/3-check-method.html">Start with the 3-Check Method</a>
-          <a class="btn btn-ghost" href="tools.html">Explore 13 free tools</a>
-        </div>
-        <div class="hero-meta">
-          <span data-market-status class="chip closed"><span class="dot"></span> Checking market…</span>
-          <span>▸ 2 in-depth articles</span>
-          <span>▸ 13 free tools</span>
-          <span>▸ No signup · data stays in your browser</span>
-        </div>
-      </div>
-      <div class="chart-card reveal">
-        <div class="chart-card-head">
-          <div class="t">Momentum, drawn</div>
-          <div class="s">What a FAST day looks like</div>
-        </div>
-        <div id="hero-chart"></div>
-        <div class="chart-note">Illustrative chart — not live market data</div>
-      </div>
-    </div>
-  </div>
+<section id="learn">
+<div class="sec-head"><div class="eyebrow">The Concept Library</div><h2>Eight shelves. One human mind.</h2>
+<p>Every lesson carries a code you will meet again in the checklist, journal and replay trainer — one language across the whole platform.</p></div>
+<div class="cats" id="cats"></div>
 </section>
 
-<section class="block">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <h2>How to start</h2>
-        <p>Three steps, in order. Each one builds on the last — and each one takes less than a day.</p>
-      </div>
-    </div>
-    <div class="edu-list">
-      <div class="edu-item reveal">
-        <div class="edu-num">01</div>
-        <h3>Learn the 3-Check Method</h3>
-        <p>Momentum, trade/OI, and the gap — three checks that classify every day as FAST or WAIT before you place an order. The two-minute ritual behind most of this site.</p>
-        <a class="more" href="blog/3-check-method.html">Read the method →</a>
-      </div>
-      <div class="edu-item reveal">
-        <div class="edu-num">02</div>
-        <h3>Read the stoploss hunt</h3>
-        <p>The market cannot move without stoplosses. See where the crowd parks them, why fake breakouts are really stop hunts, and how the two indices rotate.</p>
-        <a class="more" href="blog/stoploss-hunting.html">Read the hunt →</a>
-      </div>
-      <div class="edu-item reveal">
-        <div class="edu-num">03</div>
-        <h3>Practise with the tools</h3>
-        <p>Position sizing that names your exact loss before entry, a portfolio tracker that never leaves your browser, and compounding math that shows what patience is worth.</p>
-        <a class="more" href="tools.html">Browse all 13 tools →</a>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="block soft">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <h2>Featured article</h2>
-        <p>Every idea is drawn on candles — not buried in jargon.</p>
-      </div>
-    </div>
-    <div class="feature-article reveal">
-      <div class="fa-body">
-        <div class="fa-tag">Day Classification · Intraday</div>
-        <h3>The 3-Check Method: classify the day before you touch the order button</h3>
-        <p>Two kinds of traders log in every morning. The first asks "what should I buy?" The second asks "what kind of day is today?" One of them is already losing.</p>
-        <div class="fa-points">
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0a7c42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Momentum — fast or slow?</span>
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0a7c42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Trade / open interest — positive, negative or range?</span>
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0a7c42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>The gap — up, down or flat?</span>
-        </div>
-        <div class="fa-meta"><span>Nov 2026 · 8 min read</span><span>Includes quiz</span></div>
-        <a class="btn btn-accent" href="blog/3-check-method.html">Read the full article</a>
-      </div>
-      <div class="fa-visual" data-cover="three-checks"></div>
-    </div>
-  </div>
-</section>
+<section>
+<div class="sec-head"><div class="eyebrow">Market Desk · Indian Indices</div><h2>Watch the crowd, not the noise.</h2>
+<p>Delayed Nifty &amp; Bank Nifty charts for learning — with the option-market psychology beside them. No live tips, ever.</p></div>
+<div class="two">
+<div class="panel2"><span class="tag">DELAYED · LEARNING ONLY</span><h3>Nifty 50</h3>
+<svg viewBox="0 0 520 170" style="width:100%;height:auto"><line x1="51" y1="116" x2="51" y2="162" stroke="#17b978" stroke-width="2"/><rect x="40" y="130" width="22" height="18" rx="3" fill="#17b978"/><line x1="103" y1="106" x2="103" y2="144" stroke="#d84f45" stroke-width="2"/><rect x="92" y="120" width="22" height="10" rx="3" fill="#d84f45"/><line x1="155" y1="106" x2="155" y2="156" stroke="#17b978" stroke-width="2"/><rect x="144" y="120" width="22" height="22" rx="3" fill="#17b978"/><line x1="207" y1="84" x2="207" y2="126" stroke="#17b978" stroke-width="2"/><rect x="196" y="98" width="22" height="14" rx="3" fill="#17b978"/><line x1="259" y1="78" x2="259" y2="116" stroke="#d84f45" stroke-width="2"/><rect x="248" y="92" width="22" height="10" rx="3" fill="#d84f45"/><line x1="311" y1="78" x2="311" y2="128" stroke="#17b978" stroke-width="2"/><rect x="300" y="92" width="22" height="22" rx="3" fill="#17b978"/><line x1="363" y1="56" x2="363" y2="98" stroke="#17b978" stroke-width="2"/><rect x="352" y="70" width="22" height="14" rx="3" fill="#17b978"/><line x1="415" y1="50" x2="415" y2="88" stroke="#d84f45" stroke-width="2"/><rect x="404" y="64" width="22" height="10" rx="3" fill="#d84f45"/><line x1="467" y1="50" x2="467" y2="100" stroke="#17b978" stroke-width="2"/><rect x="456" y="64" width="22" height="22" rx="3" fill="#17b978"/><line x1="8" y1="92" x2="512" y2="92" stroke="#d8b978" stroke-dasharray="6 5"/><text x="12" y="82" fill="#d8b978" font-size="12" font-weight="700">Prior close</text></svg>
+<p style="font-size:13.5px;color:#9db8a8">Above prior close — yesterday's sellers are the trapped crowd today.</p></div>
+<div class="panel2"><span class="tag">DELAYED · LEARNING ONLY</span><h3>Bank Nifty</h3>
+<svg viewBox="0 0 520 170" style="width:100%;height:auto"><line x1="51" y1="64" x2="51" y2="110" stroke="#d84f45" stroke-width="2"/><rect x="40" y="78" width="22" height="18" rx="3" fill="#d84f45"/><line x1="103" y1="64" x2="103" y2="104" stroke="#17b978" stroke-width="2"/><rect x="92" y="78" width="22" height="12" rx="3" fill="#17b978"/><line x1="155" y1="76" x2="155" y2="128" stroke="#d84f45" stroke-width="2"/><rect x="144" y="90" width="22" height="24" rx="3" fill="#d84f45"/><line x1="207" y1="76" x2="207" y2="118" stroke="#17b978" stroke-width="2"/><rect x="196" y="90" width="22" height="14" rx="3" fill="#17b978"/><line x1="259" y1="84" x2="259" y2="134" stroke="#d84f45" stroke-width="2"/><rect x="248" y="98" width="22" height="22" rx="3" fill="#d84f45"/><line x1="311" y1="84" x2="311" y2="128" stroke="#17b978" stroke-width="2"/><rect x="300" y="98" width="22" height="16" rx="3" fill="#17b978"/><line x1="363" y1="68" x2="363" y2="116" stroke="#17b978" stroke-width="2"/><rect x="352" y="82" width="22" height="20" rx="3" fill="#17b978"/><line x1="415" y1="48" x2="415" y2="90" stroke="#17b978" stroke-width="2"/><rect x="404" y="62" width="22" height="14" rx="3" fill="#17b978"/><line x1="467" y1="40" x2="467" y2="78" stroke="#d84f45" stroke-width="2"/><rect x="456" y="54" width="22" height="10" rx="3" fill="#d84f45"/><line x1="8" y1="78" x2="512" y2="78" stroke="#d8b978" stroke-dasharray="6 5"/><text x="12" y="68" fill="#d8b978" font-size="12" font-weight="700">Prior close</text></svg>
+<p style="font-size:13.5px;color:#9db8a8">Recovered the line after a morning hunt — same side as Nifty. No divergence warning.</p></div>
+</div>
+<div class="panel2" style="margin-top:16px"><span class="tag">SAMPLE DATA · EDUCATION</span><h3>Option chain psychology</h3>
+<div class="tiles" style="margin-top:14px">
+<div class="tile"><small>Put–Call Ratio (PCR)</small><div class="big num">0.92</div><p>Balanced crowd — neither side over-parked.</p></div>
+<div class="tile"><small>Max pain</small><div class="big num">—</div><p>Where option writers lose the least. A magnet, not a promise.</p></div>
+<div class="tile"><small>Crowd parking</small><div class="big num">Round №</div><p>Heaviest OI sits at round strikes — future fuel if broken.</p></div>
+</div></div></section>
 
-<section class="block">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <h2>Tools that protect</h2>
-        <p>You cannot control whether Nifty trends today. You fully control how much you can lose on one trade.</p>
-      </div>
-      <a class="btn btn-ghost" href="tools.html">See all 13 tools</a>
-    </div>
-    <div class="tool-row reveal">
-      <div class="tool-num">01</div>
-      <div>
-        <h3>Position Size Calculator</h3>
-        <p>Enter capital, risk %, entry and stop-loss — get your exact quantity and rupee loss if stopped out.</p>
-      </div>
-      <div></div>
-      <a class="tool-link" href="tools/position-size-calculator.html">Open tool →</a>
-    </div>
-    <div class="tool-row reveal">
-      <div class="tool-num">02</div>
-      <div>
-        <h3>Portfolio Tracker</h3>
-        <p>Add holdings, update market prices, and see live P&L per stock and overall — saved privately in your browser.</p>
-      </div>
-      <div></div>
-      <a class="tool-link" href="tools/portfolio-tracker.html">Open tool →</a>
-    </div>
-    <div class="tool-row reveal">
-      <div class="tool-num">03</div>
-      <div>
-        <h3>SIP &amp; Compounding Calculator</h3>
-        <p>Set a monthly amount, expected return and horizon — see what consistency becomes with the power of compounding.</p>
-      </div>
-      <div></div>
-      <a class="tool-link" href="tools/sip-calculator.html">Open tool →</a>
-    </div>
-  </div>
-</section>
+<section>
+<div class="sec-head"><div class="eyebrow">Portfolio</div><h2>Your money, tracked honestly.</h2>
+<p>Import from CSV, update when you choose. We never fake a live price.</p></div>
+<div class="two">
+<div class="panel2"><span class="tag">MANUAL / CSV UPDATE</span><h3>Holdings</h3>
+<table><tr><th>Stock</th><th>Qty</th><th>Avg cost</th><th>Last update</th><th>P&amp;L</th></tr>
+<tr><td><b style="color:#fff">Example Bank</b></td><td class="num">40</td><td class="num">₹—</td><td>CSV · today</td><td class="up">+—</td></tr>
+<tr><td><b style="color:#fff">Example Energy</b></td><td class="num">25</td><td class="num">₹—</td><td>Manual</td><td class="dn">−—</td></tr>
+<tr><td><b style="color:#fff">Example IT</b></td><td class="num">15</td><td class="num">₹—</td><td>CSV · today</td><td class="up">+—</td></tr></table>
+<p style="font-size:12.5px;color:#7e978a;margin-top:12px">Sample rows for design preview. Your real holdings stay in your browser.</p></div>
+<div class="panel2"><span class="tag">ALLOCATION</span><h3>Where your money sits</h3>
+<div class="alloc"><i style="width:46%;background:#17b978"></i><i style="width:32%;background:#d8b978"></i><i style="width:22%;background:#3a6ea5"></i></div>
+<div class="legend"><span><i style="background:#17b978"></i>Banking 46%</span><span><i style="background:#d8b978"></i>Energy 32%</span><span><i style="background:#3a6ea5"></i>IT 22%</span></div>
+<p style="font-size:13.5px;color:#9db8a8;margin-top:16px">One sector above 40%? The journal will ask you why — concentration is a psychology decision too.</p>
+<a class="btn btn-g" style="margin-top:16px" href="tools/portfolio-tracker.html">Open portfolio tracker →</a></div>
+</div></section>
 
-<section class="block footer-cta">
-  <div class="wrap">
-    <div class="fc-grid">
-      <div>
-        <h2>Start with the 3-Check Method</h2>
-        <p>One article, two minutes a day, and the tools to act on it.</p>
-      </div>
-      <div class="fc-actions">
-        <a class="btn btn-primary" href="blog/3-check-method.html">Read the article</a>
-        <a class="btn btn-ghost" href="tools.html">Browse all tools</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section>
+<div class="sec-head"><div class="eyebrow">Tools</div><h2>Instruments for discipline.</h2>
+<p>Every tool links back to a concept code — practise and theory stay connected.</p></div>
+<div class="tools" id="tools"></div></section>
+<section>
+<div class="sec-head"><div class="eyebrow">Your Growth Path</div><h2>Beginner to experienced, step by step.</h2></div>
+<div class="path">
+<div class="step"><small>LEVEL 1 · BEGINNER</small><h3>See the crowd</h3><p>Candles, prior close, gaps and trapped traders — simple English, checklist from day one.</p>
+<ul><li>Concept basics — free</li><li>Daily 3-Check &amp; checklist</li><li>Paper practice only</li></ul></div>
+<div class="step mid"><small>LEVEL 2 · INTERMEDIATE</small><h3>Read the story</h3><p>All eight categories in order, with replay training and journal analytics.</p>
+<ul><li>Full case-study library</li><li>Replay trainer with scoring</li><li>Expiry &amp; open-interest psychology</li></ul></div>
+<div class="step"><small>LEVEL 3 · EXPERIENCED</small><h3>Master yourself</h3><p>Failure analysis, scenario classification, weekly rule-break review.</p>
+<ul><li>Advanced psychology</li><li>Scenario classifier</li><li><span class="lock">🔒</span> Premium masterclass — coming later</li></ul></div>
+</div></section>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a class="brand" href="index.html"><span class="brand-mark">₹</span> Dalal Desk</a>
-        <p>Clarity-first education and tools for the Indian stock market. Built for learners, by a learner.</p>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="tools.html">Tools</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Next up</h4>
-        <ul>
-          <li><a href="tools.html#sip">SIP calculator</a></li>
-          <li><a href="tools.html#portfolio">Portfolio tracker</a></li>
-          <li><a href="tools.html#position-size">Position size calculator</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="disclaimer"><strong>Disclaimer:</strong> All content on Dalal Desk is for educational purposes only and does not constitute investment advice or stock recommendations. Charts and examples are illustrative, not live market data. Trading in securities involves risk of loss. Please consult a SEBI-registered investment adviser before making financial decisions.</div>
-    <div class="footer-bottom"><span>© 2026 Dalal Desk</span><span>Made in India</span></div>
-  </div>
-</footer>
+<section><div class="case">
+<div class="eyebrow">Featured Case Study · TRAP-01</div>
+<h2 style="margin-bottom:8px">One setup. Three moments. Three minds.</h2>
+<p style="color:#a9bcae;max-width:700px">Every concept is taught as a story in time — what retail traders think at the setup, after 10 minutes, and after 50 minutes.</p>
+<div class="frames">
+<div class="frame"><small>T · THE SETUP</small>
+<svg viewBox="0 0 300 130"><line x1="8" y1="52" x2="292" y2="52" stroke="#d8b978" stroke-dasharray="6 5"/><g stroke-width="2"><line x1="60" y1="58" x2="60" y2="104" stroke="#2fbf8f"/><rect x="49" y="68" width="22" height="28" rx="3" fill="#17b978"/><line x1="120" y1="48" x2="120" y2="96" stroke="#2fbf8f"/><rect x="109" y="58" width="22" height="30" rx="3" fill="#17b978"/><line x1="180" y1="40" x2="180" y2="88" stroke="#e0655a"/><rect x="169" y="50" width="22" height="28" rx="3" fill="#d84f45"/><line x1="240" y1="34" x2="240" y2="82" stroke="#2fbf8f"/><rect x="229" y="44" width="22" height="28" rx="3" fill="#17b978"/></g></svg>
+<p><b>Hope.</b> Price crosses the prior close. Late buyers rush in, stops parked just below.</p></div>
+<div class="frame"><small>T + 10 MIN · THE HUNT</small>
+<svg viewBox="0 0 300 130"><line x1="8" y1="40" x2="292" y2="40" stroke="#d8b978" stroke-dasharray="6 5"/><g stroke-width="2"><line x1="60" y1="34" x2="60" y2="82" stroke="#2fbf8f"/><rect x="49" y="44" width="22" height="28" rx="3" fill="#17b978"/><line x1="120" y1="36" x2="120" y2="112" stroke="#e0655a"/><rect x="109" y="46" width="22" height="54" rx="3" fill="#d84f45"/><line x1="180" y1="86" x2="180" y2="122" stroke="#e0655a"/><rect x="169" y="96" width="22" height="20" rx="3" fill="#d84f45"/><line x1="240" y1="82" x2="240" y2="118" stroke="#2fbf8f"/><rect x="229" y="92" width="22" height="18" rx="3" fill="#17b978"/></g></svg>
+<p><b>Fear.</b> One sharp fall takes every stop-loss. Trapped buyers exit together — that exit is the move.</p></div>
+<div class="frame"><small>T + 50 MIN · THE SHIFT</small>
+<svg viewBox="0 0 300 130"><line x1="8" y1="34" x2="292" y2="34" stroke="#d8b978" stroke-dasharray="6 5"/><g stroke-width="2"><line x1="60" y1="84" x2="60" y2="120" stroke="#e0655a"/><rect x="49" y="94" width="22" height="18" rx="3" fill="#d84f45"/><line x1="120" y1="74" x2="120" y2="112" stroke="#2fbf8f"/><rect x="109" y="84" width="22" height="20" rx="3" fill="#17b978"/><line x1="180" y1="58" x2="180" y2="98" stroke="#2fbf8f"/><rect x="169" y="68" width="22" height="22" rx="3" fill="#17b978"/><line x1="240" y1="42" x2="240" y2="84" stroke="#2fbf8f"/><rect x="229" y="52" width="22" height="24" rx="3" fill="#17b978"/></g></svg>
+<p><b>Regret.</b> With stops taken, price recovers. Know where the crowd's stops live.</p></div>
+</div></div></section>
 
-<script src="js/app.js"></script>
+<footer><span><b style="color:#fff;font-family:Georgia,serif;font-size:17px">Dalal Desk</b> · Learn the psychology. Respect the risk.</span>
+<span>Education only — not investment advice. Trading involves risk of loss.</span></footer>
+</div>
 <script>
-/* hero chart — illustrative momentum sequence */
-const heroEl = document.getElementById('hero-chart');
-if (heroEl) {
-  renderCandles(heroEl, [
-    {o:100,h:103,l:99,c:102},
-    {o:102,h:105,l:101,c:104},
-    {o:104,h:106,l:102,c:103},
-    {o:103,h:107,l:102,c:106},
-    {o:106,h:109,l:104,c:108},
-    {o:108,h:110,l:106,c:107},
-    {o:107,h:111,l:106,c:110},
-    {o:110,h:113,l:108,c:112},
-    {o:112,h:114,l:109,c:110},
-    {o:110,h:115,l:109,c:114},
-    {o:114,h:117,l:112,c:116},
-    {o:116,h:118,l:113,c:114}
-  ], { width: 420, height: 250, level: 108, levelLabel: 'momentum zone', delayStep: 35 });
-}
+const ic=p=>`<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const cats=[
+['OPEN','The Open','Gap-up, gap-down, flat — the first candle tells you who is in trouble.',6,'BEGINNER',35,ic('<path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M2 21h20"/>')],
+['TRAP','Trapped Crowd','Stop-loss hunting, short covering, and the fuel behind big moves.',8,'CORE',58,ic('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>')],
+['LINE','Key Lines','Prior close and round numbers — where the crowd parks its hope.',5,'BEGINNER',20,ic('<path d="M3 12h18" stroke-dasharray="4 3"/><path d="M7 12V6M7 12v6M17 12V4M17 12v8"/>')],
+['MOM','Momentum & Confusion','Fast tape, slow tape, sideways traps — knowing when to do nothing.',5,'INTERMEDIATE',12,ic('<path d="M3 17c3-6 6 2 9-4s6 2 9-6"/><path d="M15 7h6v6"/>')],
+['ENTRY','Entry Timing','Early, late, or chasing — the cost of every minute of delay.',5,'INTERMEDIATE',0,ic('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>')],
+['EXIT','Exit & Booking','Book on the stall, control greed, leave the party on time.',4,'INTERMEDIATE',0,ic('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/>')],
+['RISK','Risk & Survival','Invalidation, position size, expiry caution — stay in the game.',6,'CORE',44,ic('<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>')],
+['MIND','Mindset','Patience, revenge trading, overtrading — mastering yourself first.',6,'ALL LEVELS',66,ic('<path d="M12 4a4 4 0 0 1 4 4c2 .6 3 2.2 3 4a5 5 0 0 1-3 4.6V20H8v-3.4A5 5 0 0 1 5 12c0-1.8 1-3.4 3-4a4 4 0 0 1 4-4z"/>')]];
+document.getElementById('cats').innerHTML=cats.map(c=>`<a class="cat" href="blog.html"><div class="ic">${c[6]}</div>
+<small>${c[0]}-01 →</small><h3>${c[1]}</h3><p>${c[2]}</p>
+<div class="catfoot"><b>Lessons in preparation</b><span class="lvl">${c[4]}</span></div></a>`).join('');
+
+const tools=[
+['RISK-02','Position Size','tools/position-size-calculator.html','How many lots can this idea afford to be wrong with?',ic('<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>')],
+['EXIT-02','Payoff Simulator','market.html#options','See CE/PE payoff, breakeven and max loss before you enter.',ic('<path d="M3 20L10 10l4 5 7-11"/><path d="M3 20h18"/>')],
+['MIND-02','Trade Journal','tools/trade-journal.html','Tag every trade with a concept. Review your rule-breaks weekly.',ic('<path d="M5 3h14v18H5z"/><path d="M9 8h6M9 12h6M9 16h4"/>')],
+['EXIT-03','Options Lab','market.html#options','Payoff simulator and sample option chain — PCR and max pain, explained.',ic('<circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/>')],
+['OPEN-01',"Today's 3-Check","market.html#three-check",'Momentum, crowd, gap — FAST, WAIT or NEVER in one minute.',ic('<path d="M4 12l5 5L20 6"/>')],
+['MIND-01','Practice Checklist','market.html#practice-checklist','24 rules before, during and after the trade. Tick — do not hope.',ic('<path d="M9 6h11M9 12h11M9 18h11"/><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/>')]];
+document.getElementById('tools').innerHTML=tools.map(t=>`<a class="cat" href="${t[2]}"><div class="ic">${t[4]}</div>
+<small>${t[0]}</small><h3>${t[1]}</h3><p>${t[3]}</p>
+<div class="catfoot"><b>Open tool →</b><span class="lvl">FREE</span></div></a>`).join('');
 </script>
-<script src="js/autotranslate.js" defer></script>
-</body>
-</html>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function read(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+  // Practice checklist (real, from Market Desk)
+  var pc=read('dalaldesk_practice_checklist_v1')||{};
+  var done=Object.keys(pc).filter(function(k){return pc[k]}).length;
+  if(done>24)done=24;
+  var pct=Math.round(done/24*100);
+  $('dash-check-done').textContent=done;
+  $('dash-ring-pct').textContent=pct+'%';
+  $('dash-ring').setAttribute('stroke-dashoffset',String(Math.round(132*(1-done/24))));
+  if(done===24)$('dash-check-note').textContent='all 24 rules ticked — full discipline today';
+  else if(done>0)$('dash-check-note').textContent='rules ticked — saved in your browser';
+  // 3-Check history (real, from Market Desk)
+  var hist=read('dalaldesk_3check_v1'); if(!Array.isArray(hist))hist=[];
+  var ist=function(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(d||new Date())};
+  var today=ist();
+  var entry=hist.filter(function(h){return h&&h.date===today})[0];
+  var notes={FAST:'Logged today: momentum and positioning agree. Trade the plan, size first.',
+             WAIT:'Logged today: patience is today\'s position. Wait for proof.',
+             NEVER:'Logged today: the correct trade is zero. Protect capital.'};
+  if(entry&&notes[entry.verdict]){
+    $('dash-verdict').textContent=entry.verdict;
+    $('dash-verdict-note').textContent=notes[entry.verdict];
+  }
+  var dates={}; hist.forEach(function(h){if(h&&h.date)dates[h.date]=1});
+  var cursor=new Date(today+'T12:00:00');
+  if(!dates[ist(cursor)])cursor.setDate(cursor.getDate()-1);
+  var streak=0;
+  while(dates[ist(cursor)]){streak++;cursor.setDate(cursor.getDate()-1)}
+  $('dash-streak').textContent=streak;
+  if(streak>1)$('dash-streak-note').textContent='consecutive days logged — process quality rising';
+  else if(hist.length)$('dash-streak-note').textContent=hist.length+' day'+(hist.length>1?'s':'')+' logged in your browser';
+})();
+</script>
+</body></html>
