@@ -1,0 +1,20 @@
+# Dalal Desk Lesson Review Rubric — the 75 gate
+
+Every concept lesson is reviewed **as a real user** before it is presented as final.
+Reviewer mindset: a serious Indian index trader (beginner to experienced) on a phone,
+who wants value in simple English and must feel in control — never jumping around.
+
+## Scoring (100)
+| Area | Weight | What earns marks |
+|---|---:|---|
+| UX & control | 25 | Breadcrumb (Learn > Shelf > Lesson), position in path, sticky contents, prev/next, back-to-shelf, read time, summary box (learn/practice/checklist), consistent section order, mobile no-overflow, one clear next action |
+| Visual understanding | 25 | REAL Nifty/Bank Nifty historical candles (>30 days old), index/date/timeframe/source labelled, annotations tied to actual candles, T/T+10/T+50 story visible, no demo-only candles, no copied video screenshots |
+| Concept clarity | 20 | Simple English, one concept, who is trapped, conditions, invalidation/failure case, common mistakes, no transcript copying, no jargon without explanation |
+| Market fitness / value | 20 | User can apply next session: pre-open marks, checklist/journal link, practice exercise, honest probability (no tips/guarantees), SEBI-safe education framing |
+| SEO & discoverability | 10 | Title/meta description, one H1, semantic headings/anchors, internal links (library, related lesson, tool), image alt text, sitemap entry |
+
+## Gate
+- **>=75: PASS** — may publish (draft badge until Satish dictation finalises voice).
+- **70–74: FIX** — fix every listed item, then re-review.
+- **<70: REWRITE** — restructure/rewrite the lesson and re-review from zero.
+Scores must be honest: synthetic/demo candles cap Visual at 10/25; missing contents/breadcrumb caps UX at 15/25; copied transcript/screenshots = automatic fail regardless of total.

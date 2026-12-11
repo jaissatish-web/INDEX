@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" role="img" aria-label="Real case: Bank Nifty flat opening">
+<rect width="980" height="520" rx="18" fill="#071a12"/>
+<line x1="70" x2="870" y1="466" y2="466" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="470" fill="#9db8a8" font-size="12" font-family="monospace">54,180</text>
+<line x1="70" x2="870" y1="366" y2="366" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="370" fill="#9db8a8" font-size="12" font-family="monospace">54,352</text>
+<line x1="70" x2="870" y1="265" y2="265" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="269" fill="#9db8a8" font-size="12" font-family="monospace">54,523</text>
+<line x1="70" x2="870" y1="164" y2="164" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="168" fill="#9db8a8" font-size="12" font-family="monospace">54,695</text>
+<line x1="70" x2="870" y1="64" y2="64" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="68" fill="#9db8a8" font-size="12" font-family="monospace">54,867</text>
+<line x1="70" x2="870" y1="419" y2="419" stroke="#e8c476" stroke-width="1.6" stroke-dasharray="7 6"/><text x="700" y="411" fill="#e8c476" font-size="13" font-weight="700" font-family="sans-serif">Prior close 54,260</text>
+<line x1="101" x2="101" y1="257" y2="427" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="83" y="321" width="36" height="107" rx="1.5" fill="#2fbf71"/>
+<text x="101" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:15</text>
+<line x1="162" x2="162" y1="205" y2="319" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="144" y="222" width="36" height="96" rx="1.5" fill="#2fbf71"/>
+<line x1="224" x2="224" y1="209" y2="259" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="206" y="223" width="36" height="10" rx="1.5" fill="#e4572e"/>
+<line x1="285" x2="285" y1="238" y2="297" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="268" y="240" width="36" height="49" rx="1.5" fill="#e4572e"/>
+<line x1="347" x2="347" y1="249" y2="290" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="329" y="271" width="36" height="19" rx="1.5" fill="#2fbf71"/>
+<text x="347" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:35</text>
+<line x1="408" x2="408" y1="208" y2="280" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="391" y="208" width="36" height="63" rx="1.5" fill="#2fbf71"/>
+<line x1="470" x2="470" y1="177" y2="227" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="452" y="208" width="36" height="4" rx="1.5" fill="#e4572e"/>
+<line x1="532" x2="532" y1="182" y2="223" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="514" y="186" width="36" height="27" rx="1.5" fill="#2fbf71"/>
+<line x1="593" x2="593" y1="178" y2="213" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="575" y="187" width="36" height="23" rx="1.5" fill="#e4572e"/>
+<text x="593" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:55</text>
+<line x1="655" x2="655" y1="168" y2="223" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="637" y="173" width="36" height="38" rx="1.5" fill="#2fbf71"/>
+<line x1="716" x2="716" y1="142" y2="176" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="698" y="150" width="36" height="25" rx="1.5" fill="#2fbf71"/>
+<line x1="778" x2="778" y1="112" y2="151" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="760" y="115" width="36" height="35" rx="1.5" fill="#2fbf71"/>
+<line x1="839" x2="839" y1="103" y2="130" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="821" y="111" width="36" height="5" rx="1.5" fill="#2fbf71"/>
+<text x="839" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">10:15</text>
+<circle cx="101" cy="427" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="120" y="463" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="start" font-family="sans-serif">1 · Flat open at prior close</text>
+<circle cx="224" cy="233" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="224" y="217" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="start" font-family="sans-serif">2 · Acceptance above</text>
+<circle cx="839" cy="111" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="790" y="95" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="end" font-family="sans-serif">3 · +60 min: answer clear</text>
+<text x="70" y="32" fill="#ffffff" font-size="19" font-weight="700" font-family="sans-serif">Real case: Bank Nifty flat opening</text>
+<text x="70" y="52" fill="#9db8a8" font-size="13" font-family="sans-serif">Bank Nifty · 30 Sep 2026 · 5-minute candles · Source: Yahoo Finance (^NSEBANK)</text></svg>

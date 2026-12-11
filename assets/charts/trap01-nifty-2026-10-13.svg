@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" role="img" aria-label="Real case: Nifty stop hunt and reclaim">
+<rect width="980" height="520" rx="18" fill="#071a12"/>
+<line x1="70" x2="870" y1="466" y2="466" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="470" fill="#9db8a8" font-size="12" font-family="monospace">22,254</text>
+<line x1="70" x2="870" y1="366" y2="366" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="370" fill="#9db8a8" font-size="12" font-family="monospace">22,344</text>
+<line x1="70" x2="870" y1="265" y2="265" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="269" fill="#9db8a8" font-size="12" font-family="monospace">22,435</text>
+<line x1="70" x2="870" y1="164" y2="164" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="168" fill="#9db8a8" font-size="12" font-family="monospace">22,525</text>
+<line x1="70" x2="870" y1="64" y2="64" stroke="#ffffff" stroke-opacity=".07"/><text x="878" y="68" fill="#9db8a8" font-size="12" font-family="monospace">22,616</text>
+<line x1="70" x2="870" y1="344" y2="344" stroke="#e8c476" stroke-width="1.6" stroke-dasharray="7 6"/><text x="700" y="336" fill="#e8c476" font-size="13" font-weight="700" font-family="sans-serif">Prior close 22,363</text>
+<line x1="103" x2="103" y1="239" y2="427" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="84" y="263" width="39" height="77" rx="1.5" fill="#2fbf71"/>
+<text x="103" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:15</text>
+<line x1="170" x2="170" y1="236" y2="293" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="151" y="240" width="39" height="23" rx="1.5" fill="#2fbf71"/>
+<line x1="237" x2="237" y1="217" y2="245" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="217" y="224" width="39" height="17" rx="1.5" fill="#2fbf71"/>
+<line x1="303" x2="303" y1="198" y2="236" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="284" y="201" width="39" height="24" rx="1.5" fill="#2fbf71"/>
+<line x1="370" x2="370" y1="170" y2="220" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="351" y="172" width="39" height="29" rx="1.5" fill="#2fbf71"/>
+<text x="370" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:35</text>
+<line x1="437" x2="437" y1="145" y2="175" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="417" y="156" width="39" height="14" rx="1.5" fill="#2fbf71"/>
+<line x1="503" x2="503" y1="114" y2="156" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="484" y="125" width="39" height="31" rx="1.5" fill="#2fbf71"/>
+<line x1="570" x2="570" y1="117" y2="139" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="551" y="119" width="39" height="6" rx="1.5" fill="#2fbf71"/>
+<line x1="637" x2="637" y1="103" y2="121" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="617" y="118" width="39" height="2" rx="1.5" fill="#2fbf71"/>
+<text x="637" y="496" fill="#9db8a8" font-size="12" text-anchor="middle" font-family="monospace">09:55</text>
+<line x1="703" x2="703" y1="107" y2="129" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="684" y="118" width="39" height="6" rx="1.5" fill="#e4572e"/>
+<line x1="770" x2="770" y1="112" y2="124" stroke="#2fbf71" stroke-width="1.6"/>
+<rect x="751" y="114" width="39" height="9" rx="1.5" fill="#2fbf71"/>
+<line x1="837" x2="837" y1="113" y2="132" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="817" y="115" width="39" height="13" rx="1.5" fill="#e4572e"/>
+<circle cx="103" cy="427" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="120" y="461" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="start" font-family="sans-serif">1 · Hunt: wick below line</text>
+<circle cx="103" cy="263" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="120" y="247" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="start" font-family="sans-serif">2 · Close back above</text>
+<circle cx="770" cy="114" r="5" fill="none" stroke="#e8c476" stroke-width="2.4"/>
+<text x="770" y="98" fill="#f3e5bd" font-size="14" font-weight="700" text-anchor="end" font-family="sans-serif">3 · +50 min: reversal runs</text>
+<text x="70" y="32" fill="#ffffff" font-size="19" font-weight="700" font-family="sans-serif">Real case: Nifty stop hunt and reclaim</text>
+<text x="70" y="52" fill="#9db8a8" font-size="13" font-family="sans-serif">Nifty 50 · 13 Oct 2026 · 5-minute candles · Source: Yahoo Finance (^NSEI)</text></svg>
