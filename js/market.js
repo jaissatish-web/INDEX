@@ -264,9 +264,9 @@
     ];
     chainBody.innerHTML = SAMPLE.map((r, i) =>
       `<tr data-row="${i}">
-         <td><input class="chain-input" type="number" min="0" step="1000" value="${r.callOI}" data-side="callOI" data-i="${i}" aria-label="Sample call open interest at strike ${r.strike}"></td>
+         <td><input class="chain-input" type="number" inputmode="decimal" min="0" step="1000" value="${r.callOI}" data-side="callOI" data-i="${i}" aria-label="Sample call open interest at strike ${r.strike}"></td>
          <td class="sym">${plainFmt(r.strike)}</td>
-         <td><input class="chain-input" type="number" min="0" step="1000" value="${r.putOI}" data-side="putOI" data-i="${i}" aria-label="Sample put open interest at strike ${r.strike}"></td>
+         <td><input class="chain-input" type="number" inputmode="decimal" min="0" step="1000" value="${r.putOI}" data-side="putOI" data-i="${i}" aria-label="Sample put open interest at strike ${r.strike}"></td>
        </tr>`).join('');
     function renderChain() {
       const rows = SAMPLE.map((r, i) => ({

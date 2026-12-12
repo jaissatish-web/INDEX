@@ -191,3 +191,4 @@ Gate: pass ≥75 · 70–74 fix + re-review · <70 rewrite. MOM-01/EXIT-01 total
 | MIND-02 FOMO | 21 | 21 | 18 | 18 | 6 | **84** | PASS (≥75) |
 | MIND-03 Journal & review | 21 | 20 | 17 | 18 | 6 | **82** | PASS (≥75) |
 
+- 2026-12-11 night: **Mobile-first is the primary design target** (Satish: maximum users are mobile). Reusable skill `dalal-desk-mobile-ux` created; site-wide mobile layer `css/mobile.css` loaded last on all 40 pages: fixed bottom thumb nav (Home/Learn/Market/Portfolio/Tools, safe-area, active state) replaces top links on phones, 16px+ inputs, 44px+ targets, tables scroll internally, white charts 320-340px with vertical page scroll never trapped (vertTouchDrag off), lazy chart init, deferred scripts, PWA-lite manifest/icons. Mobile review gate >=85 added to rubric.

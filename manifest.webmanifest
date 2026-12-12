@@ -1,0 +1,46 @@
+{
+  "background_color": "#050f0b",
+  "categories": [
+    "education",
+    "finance"
+  ],
+  "description": "Candle-wise education for Indian traders: trading-psychology concept lessons with real candle charts, plus 13 free browser-based tools. Education only, not investment advice.",
+  "dir": "ltr",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "assets/icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": ".",
+  "lang": "en-IN",
+  "name": "Dalal Desk \u2014 Trading Psychology, Candle by Candle",
+  "orientation": "portrait-primary",
+  "scope": ".",
+  "short_name": "Dalal Desk",
+  "shortcuts": [
+    {
+      "description": "Trading-psychology lessons, candle by candle",
+      "name": "Concept Library",
+      "short_name": "Learn",
+      "url": "learn.html"
+    },
+    {
+      "description": "13 free browser-based calculators and trackers",
+      "name": "Free Trading Tools",
+      "short_name": "Tools",
+      "url": "tools.html"
+    },
+    {
+      "description": "Delayed Nifty and Bank Nifty charts for learning",
+      "name": "Market Desk",
+      "short_name": "Market",
+      "url": "market.html"
+    }
+  ],
+  "start_url": ".",
+  "theme_color": "#050f0b"
+}

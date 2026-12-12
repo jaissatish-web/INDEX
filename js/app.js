@@ -437,7 +437,7 @@ const num = (id) => parseFloat(document.getElementById(id)?.value) || 0;
         <td class="sym">${h.symbol.toUpperCase()}</td>
         <td>${h.qty.toLocaleString('en-IN')}</td>
         <td>${inr(h.avg)}</td>
-        <td><input class="mkt-input" type="number" step="0.05" min="0" value="${h.mkt}" data-edit="${i}" aria-label="Market price for ${h.symbol}"></td>
+        <td><input class="mkt-input" type="number" inputmode="decimal" step="0.05" min="0" value="${h.mkt}" data-edit="${i}" aria-label="Market price for ${h.symbol}"></td>
         <td>${inr(inv)}</td>
         <td>${inr(cur)}</td>
         <td class="${cls}">${inr(pnl)}<br><small>${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%</small></td>

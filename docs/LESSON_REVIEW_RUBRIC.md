@@ -29,3 +29,12 @@ Scores must be honest: synthetic/demo candles cap Visual at 10/25; missing conte
   5. Lookalike/trap case + practice case (question to reader, answer reveal).
   If real 1m data for >30-day-old sessions is not legitimately available free, use real 5m zooms labelled honestly — never fabricate 1m from 5m. Fewer than 3 real scenarios caps Visual at 15/25; 5 real scenarios required for Visual >20.
 - Base-rate honesty note in every lesson (how often this roughly happens / it is a probability, not a promise).
+
+## Mobile-first gate (Satish, 2026-12-11 night — maximum users are mobile)
+Reviewer scores mobile UX /100 separately for home, learn, lesson, market,
+tool at 360/390/430px using skill `dalal-desk-mobile-ux`: layout/no-overflow
+20, bottom thumb nav + 44px targets 15, type/inputs >=16px 10, white charts
+(page scroll never trapped, big Overview/Zoom) 15, lesson flow 10, tools
+one-handed 10, performance/CLS 10, accessibility 10. **>=85 pass**;
+75-84 fix + re-verify; <75 rework. Auto-caps: horizontal overflow,
+scroll-trapping chart, input <16px, content hidden under bottom nav.

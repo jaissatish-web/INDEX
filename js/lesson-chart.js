@@ -111,12 +111,13 @@
       '<div class="tvchart-bar">' +
         '<div class="tvchart-legend"><strong>' + esc(data.name) +
         ' · ' + esc(tf) + ' · NSE</strong><span class="tv-ohlc"></span></div>' +
-        (hasOverview && hasZoom
-          ? '<div class="tvchart-btns" role="group" aria-label="Chart view">' +
-              '<button type="button" data-view="overview">Overview: prev day + today</button>' +
-              '<button type="button" data-view="zoom">Zoom: the open</button>' +
-            '</div>'
-          : '') +
+        '<div class="tvchart-btns" role="group" aria-label="Chart view">' +
+          (hasOverview && hasZoom
+            ? '<button type="button" data-view="overview">Overview: prev day + today</button>' +
+              '<button type="button" data-view="zoom">Zoom: the open</button>'
+            : '') +
+          '<button type="button" data-view="reset" aria-label="Reset chart view">Reset</button>' +
+        '</div>' +
       '</div>' +
       '<div class="tvchart-canvas"></div>' +
       '<div class="tvchart-foot">Real ' + esc(tf) + '-minute candles · ' +
@@ -128,10 +129,12 @@
 
     var el = wrap.querySelector('.tvchart-canvas');
     var height = parseInt(mount.dataset.chartHeight, 10);
+    var mobile = window.innerWidth <= 820;
+    if (mobile) height = window.innerWidth <= 380 ? 320 : 340;
     if (height > 0) el.style.height = height + 'px';
     var chart = LightweightCharts.createChart(el, {
       width: el.clientWidth || undefined,
-      height: height > 0 ? height : 460,
+      height: height > 0 ? height : (mobile ? 340 : 460),
       layout: { background: { type: 'solid', color: '#ffffff' },
                 textColor: '#5d606b',
                 fontFamily: 'Arial, sans-serif', fontSize: 12 },
@@ -142,7 +145,10 @@
       timeScale: { borderColor: '#d1d4dc', timeVisible: true,
                    secondsVisible: false },
       crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
-      handleScroll: true, handleScale: true
+      handleScroll: { mouseWheel: false, pressedMouseMove: true,
+                        horzTouchDrag: true, vertTouchDrag: false },
+      handleScale: { mouseWheel: true, pinch: true,
+                     axisPressedMouseMove: true }
     });
     var series = chart.addCandlestickSeries({
       upColor: '#089981', downColor: '#f23645',
@@ -197,8 +203,16 @@
         b.classList.toggle('on', b.dataset.view === name);
       });
     }
+    var currentView = null;
+    var origSetView = setView;
+    setView = function (name) { currentView = name; origSetView(name); };
     wrap.querySelectorAll('button').forEach(function (b) {
-      b.addEventListener('click', function () { setView(b.dataset.view); });
+      b.addEventListener('click', function () {
+        if (b.dataset.view === 'reset') {
+          if (currentView) origSetView(currentView);
+          else chart.timeScale().fitContent();
+        } else setView(b.dataset.view);
+      });
     });
     function resize() {
       if (el.clientWidth) chart.applyOptions({ width: el.clientWidth });
@@ -225,7 +239,7 @@
   }
 
   // New multi-chart containers first; one bad chart must not kill others.
-  document.querySelectorAll('[data-chart-id]').forEach(function (mount) {
+  function initMount(mount) {
     var code = mount.dataset.chartId;
     try {
       if (initChart(mount, byCode[code])) hideFallback(code);
@@ -236,7 +250,18 @@
     } catch (e) {
       if (window.console) console.warn('lesson-chart:', code, e);
     }
-  });
+  }
+  var mounts = document.querySelectorAll('[data-chart-id]');
+  if (window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { io.unobserve(en.target); initMount(en.target); }
+      });
+    }, { rootMargin: '700px 0px' });
+    mounts.forEach(function (m) { io.observe(m); });
+  } else {
+    mounts.forEach(initMount);
+  }
 
   // Legacy single mount (existing 3 lessons): first/only scenario,
   // unless that scenario already rendered into its own container.
