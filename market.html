@@ -62,6 +62,17 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Dalal Desk">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+  /* INDEX-03 (Market Desk only): the global mobile rule places #to-top at
+     bottom-left, where it covered the start of a learn-row lesson link.
+     On this page keep the control at bottom-right, above the bottom nav,
+     and give the learn rows scroll clearance so no row link sits under it.
+     The back-to-top control is unchanged on every other page. */
+  @media (max-width:820px){
+    #to-top{left:auto!important;right:14px!important;bottom:calc(88px + env(safe-area-inset-bottom))!important}
+  }
+  .learn-rows{padding-bottom:72px}
+</style>
 </head>
 <body>
 
@@ -131,14 +142,14 @@
             <strong>Sideways market</strong><br>
             <a href="blog/mom-02-sideways-chop.html" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">Lesson: Sideways Chop — the Confusion Zone</a>
           </div>
-          <a class="btn" href="tools/trade-journal.html">Log one reason to wait in the Trade Journal &#8599;</a>
+          <a class="btn" href="tools/trade-journal.html">Log a reason to wait &#8599;</a>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
           <div style="flex:1 1 200px;min-width:0">
             <strong>False breakout</strong><br>
             <a href="blog/trap-03-fake-breakout.html" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">Lesson: Fake Breakout — the Break That Eats the Breakers</a>
           </div>
-          <a class="btn" href="blog/trap-03-fake-breakout.html#see-it-on-candles">Compare the breakout candle with the next candle &#8599;</a>
+          <a class="btn" href="blog/trap-03-fake-breakout.html#see-it-on-candles">Compare the next candle &#8599;</a>
         </div>
       </div>
     </div>
