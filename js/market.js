@@ -19,7 +19,6 @@
   const tabs = [...document.querySelectorAll('.market-tab')];
   let tvScriptPromise = null;
   let tvTimer = null;
-  let tvPoll = null;
   let currentSymbol = 'NSE:NIFTY';
   let currentName = 'Nifty 50';
 
@@ -53,19 +52,8 @@
     if (tvFallback) tvFallback.hidden = true;
     if (tvLoading) { tvLoading.hidden = false; tvLoading.textContent = 'Loading delayed ' + currentName + ' chart…'; }
     clearTimeout(tvTimer);
-    clearInterval(tvPoll);
-    // Hide the host "Loading..." overlay as soon as the widget iframe is in
-    // the DOM, instead of leaving it over the widget until the 9s timer.
-    // (Iframe presence alone is not proof the provider rendered candles.)
-    tvPoll = setInterval(() => {
-      if (tvBox.querySelector('iframe')) {
-        clearInterval(tvPoll);
-        if (tvLoading) tvLoading.hidden = true;
-      }
-    }, 250);
     // If no iframe appears, the widget was blocked — show the fallback.
     tvTimer = setTimeout(() => {
-      clearInterval(tvPoll);
       if (!tvBox.querySelector('iframe')) showFallback();
       else if (tvLoading) tvLoading.hidden = true;
     }, 9000);

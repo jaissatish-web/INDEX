@@ -103,29 +103,16 @@
       </div>
     </div>
     <div class="tool-panel">
-      <!-- INDEX-02: compact shortcuts to the official index pages. These are
-           shortcuts only, not a market snapshot: no figures are shown here. -->
+      <!-- INDEX-02 (links-first): TradingView's embedded widget returns
+           "symbol isn't available here" for NSE:NIFTY and NSE:BANKNIFTY
+           (verified on localhost and the live GitHub Pages site), so no
+           inline chart is initialized here. These buttons open the charts
+           on TradingView. No figures are shown on this page. -->
       <div class="index-shortcuts" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px">
-        <span style="font-weight:700">Index shortcuts (not a market snapshot):</span>
-        <a class="btn" href="https://www.tradingview.com/symbols/NSE-NIFTY/" target="_blank" rel="noopener">Nifty 50 on TradingView &#8599;</a>
-        <a class="btn" href="https://www.tradingview.com/symbols/NSE-BANKNIFTY/" target="_blank" rel="noopener">Bank Nifty on TradingView &#8599;</a>
+        <a class="btn btn-accent" href="https://www.tradingview.com/symbols/NSE-NIFTY/" target="_blank" rel="noopener">Open Nifty 50 chart &#8599;</a>
+        <a class="btn btn-accent" href="https://www.tradingview.com/symbols/NSE-BANKNIFTY/" target="_blank" rel="noopener">Open Bank Nifty chart &#8599;</a>
       </div>
-      <p class="calc-hint" style="margin:0 0 12px">Chart by TradingView. Prices may be delayed.</p>
-      <div class="market-tabs" role="tablist" aria-label="Choose index chart">
-        <button type="button" class="market-tab active" role="tab" aria-selected="true" data-symbol="NSE:NIFTY" data-name="Nifty 50">Nifty 50</button>
-        <button type="button" class="market-tab" role="tab" aria-selected="false" data-symbol="NSE:BANKNIFTY" data-name="Bank Nifty">Bank Nifty</button>
-      </div>
-      <div class="tv-wrap" id="tv-wrap">
-        <div id="tv-chart" aria-label="Delayed TradingView chart"></div>
-        <div class="tv-fallback" id="tv-fallback" hidden>
-          <div class="es-ico" aria-hidden="true">▦</div>
-          <p><strong>The chart could not load here.</strong><br>
-          Your network or browser may be blocking TradingView's widget. You can open the same delayed chart directly on TradingView:</p>
-          <p style="margin-top:14px"><a class="btn btn-accent" id="tv-fallback-link" href="https://www.tradingview.com/symbols/NSE-NIFTY/" target="_blank" rel="noopener">Open Nifty 50 on TradingView →</a></p>
-        </div>
-        <div class="tv-loading" id="tv-loading">Loading delayed chart…</div>
-      </div>
-      <p class="calc-hint" style="margin-top:16px">Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">TradingView</a> · Delayed data · For learning, not trading decisions.</p>
+      <p class="calc-hint" style="margin:0">Charts open on TradingView. This page does not display live prices.</p>
     </div>
   </section>
 
