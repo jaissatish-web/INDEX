@@ -2,6 +2,7 @@
 
 **Date filed:** 2026-12-16
 **Status:** NOT TRIGGERED on both candidate sessions; intended session unresolved
+**Closure (2026-12-16, Jarvis-ordered):** case CLOSED as not triggered on either candidate date; intended session unresolved. Excluded from any success-rate count.
 **Source (plan):** row 25, `dVCXZ1PXVYI` — "Weekly Market Analysis: Key Trends & Opportunities", published Sat 2026-09-26 13:27 IST, ~13:31 duration. <https://www.youtube.com/watch?v=dVCXZ1PXVYI>
 **Channel:** Intraday Hunter (<https://www.youtube.com/channel/UCJq6I2JomkH1V9Arzv9VKyg>)
 
