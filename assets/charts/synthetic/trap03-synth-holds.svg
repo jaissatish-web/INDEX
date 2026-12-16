@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<rect width="800" height="440" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="40" fill="#fff3cd"/>
+<text x="400.0" y="26" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#8a5a00">SYNTHETIC PRACTICE CHART — INVENTED DATA, NOT REAL MARKET DATA</text>
+<text x="400.0" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#444444">Invented session B: the same poke shape. Question: fake break or real one?</text>
+<line x1="78" y1="382.0" x2="776" y2="382.0" stroke="#eceff1" stroke-width="1"/>
+<text x="70" y="386.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#787b86">99.1</text>
+<line x1="78" y1="305.0" x2="776" y2="305.0" stroke="#eceff1" stroke-width="1"/>
+<text x="70" y="309.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#787b86">99.6</text>
+<line x1="78" y1="228.0" x2="776" y2="228.0" stroke="#eceff1" stroke-width="1"/>
+<text x="70" y="232.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#787b86">100.1</text>
+<line x1="78" y1="151.0" x2="776" y2="151.0" stroke="#eceff1" stroke-width="1"/>
+<text x="70" y="155.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#787b86">100.6</text>
+<line x1="78" y1="74.0" x2="776" y2="74.0" stroke="#eceff1" stroke-width="1"/>
+<text x="70" y="78.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#787b86">101.1</text>
+<line x1="78" y1="243.3" x2="776" y2="243.3" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="770" y="238.3" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" fill="#c0392b">level 100.00 (invented)</text>
+<line x1="107.1" y1="304.4" x2="107.1" y2="365.5" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="96.1" y="334.9" width="22.0" height="15.3" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<line x1="165.2" y1="289.1" x2="165.2" y2="365.5" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="154.2" y="304.4" width="22.0" height="45.8" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="223.4" y1="273.8" x2="223.4" y2="334.9" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="212.4" y="304.4" width="22.0" height="15.3" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<line x1="281.6" y1="258.6" x2="281.6" y2="334.9" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="270.6" y="273.8" width="22.0" height="45.8" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="339.7" y1="166.9" x2="339.7" y2="289.1" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="328.7" y="197.4" width="22.0" height="76.4" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="397.9" y1="151.6" x2="397.9" y2="228.0" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="386.9" y="182.2" width="22.0" height="15.3" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="456.1" y1="166.9" x2="456.1" y2="235.6" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="445.1" y="182.2" width="22.0" height="30.6" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<line x1="514.2" y1="136.3" x2="514.2" y2="228.0" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="503.2" y="151.6" width="22.0" height="61.1" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="572.4" y1="121.1" x2="572.4" y2="182.2" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="561.4" y="151.6" width="22.0" height="15.3" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<line x1="630.6" y1="105.8" x2="630.6" y2="182.2" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="619.6" y="121.1" width="22.0" height="45.8" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<line x1="688.8" y1="90.5" x2="688.8" y2="151.6" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="677.8" y="121.1" width="22.0" height="15.3" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<line x1="746.9" y1="105.8" x2="746.9" y2="151.6" stroke="#1b7a3e" stroke-width="1.4"/>
+<rect x="735.9" y="105.8" width="22.0" height="30.6" fill="#1b7a3e" stroke="#1b7a3e" stroke-width="1"/>
+<text x="78" y="426" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#444444">Invented 5-minute-style candles, invented price units, no date. Drawn for Dalal Desk practice only.</text>
+<text x="776" y="426" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#8a5a00" font-weight="bold">SYNTHETIC</text>
+</svg>

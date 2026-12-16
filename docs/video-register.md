@@ -175,6 +175,31 @@ Public teaching videos read in full transcript for concept LINE-01 (Prior Close:
 
 ---
 
+## OPEN-02 / MOM-02 source batch (added 2026-12-15, transcripts read)
+
+Six candidates targeted at the three thinnest featured concepts (gap opens, sideways, false breakouts); 4 public transcripts read in full, 2 turned out members-only and were not accessed. Concept codes are first guesses from content until the remap pass confirms them. Paraphrase only — no transcript text stored.
+
+| # | Title | Published | Views | Concept group | Concept code | Status |
+|---:|---|---|---|---|---|---|
+| 87 | [BIG Gap Up & BIG Gap Down Trading Q&A \| Real Trading Questions](https://www.youtube.com/watch?v=ldLC70Q8i1E) | 1 Aug 2026 | — | The Open | OPEN-02 | **Members-only — not read (checked 2026-12-15)**; do not attempt access |
+| 88 | [Most Asked Questions 🤔 \| Spot vs premium chart — which to follow?](https://www.youtube.com/watch?v=qpBajd6b8CQ) | — | — | Momentum & Confusion | MOM-02 | **Members-only — not read (checked 2026-12-15)**; do not attempt access (title lists a "Why is the market sideways" chapter) |
+| 89 | [Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter](https://www.youtube.com/watch?v=0jt8c4MX-hA) | 7 Oct 2026 | — | Momentum & Confusion | MOM-02 | Transcript read (public, Hindi auto, 10:57, 2026-12-15) |
+| 90 | [Live Bank Nifty Option Trading 📈 \| Intraday Trading by Intraday Hunter](https://www.youtube.com/watch?v=a38ioF5qi2w) | 3 Nov 2026 | — | The Open | OPEN-02/MOM-02 | Transcript read (public, Hindi auto, 8:03, 2026-12-15) |
+| 91 | [Live Stock Market Option Trading 📈 \| Intraday Trading by Intraday Hunter](https://www.youtube.com/watch?v=Yvzgcg-I3Fo) | — | — | The Open | OPEN-01/OPEN-02 | Transcript read (public, Hindi auto, 6:54, 2026-12-15) |
+| 92 | [How Found This Week Best Trades Opportunity \| By Intraday Hunter](https://www.youtube.com/watch?v=poSiCmlOK9s) | ~late Nov 2026 | 14K | The Open | OPEN-02/TRAP-01 | Transcript read (public, Hindi auto, 16:22, 2026-12-15) |
+
+What each read established (paraphrased, mapped to existing concepts — no new articles):
+
+- **Row 89 (MOM-02):** the narrator attributes the chop to there being no stop-loss pool on either side — winners booked out, sellers absent — after a 3–4-hour up-move was rejected in ~1 minute; his trade rule was to trade only the retracement, off the fresh chart, not yesterday's. Recorded as the narrator's framing: candles show price behaviour, not who holds positions. **Failure case (~07:00):** the sideways read broke — a small breakdown turned directional, loss grew to the pre-set limit and was booked; the day was saved only because Bank Nifty moved while Nifty/Sensex stayed sideways.
+- **Row 90 (OPEN-02):** on a big gap-up the narrator describes a buyers-only crowd and "nobody left to sell"; on his chart this showed as sideways drift or a rejection inviting sellers, not continuation, with profit-booking risk dominant after multi-day rallies. Recorded as the narrator's framing — candles show price behaviour, not who holds positions. **Failure case:** the whole session ran against the put-side trade; loss held within a declared limit and was booked near close — a straight losing day, narrated without spin, plus an explicit warning against averaging to "cover" the loss.
+- **Row 91 (OPEN-01/OPEN-02):** after a rejection flushes buyers, re-entering traders book early out of fear, so positions do not hold and continuation follows the flush direction; the only open that flips structure is a directly big gap-down (trap signal); small gap-down/flat/gap-up keep following momentum. **Limitation:** profit was booked smaller than its peak as the market kept making noise after the flush; the narrator attributed that noise to an absence of seller stops, which chart evidence alone cannot confirm — certainty bought at the cost of size.
+- **Row 92 (OPEN-02/TRAP-01):** branch plans differ by where the trapped crowd sits: after a huge one-way rally the big-profit buyers have already booked ("fed"), so flat-to-gap-down targets the remaining buyers' stops while gap-up stays with the trend; the narrator treated a 2-day holiday in between as removing seller risk entirely, so even gap-up opens got sell-side plans. Recorded as the narrator's framing — candles show price behaviour, not who holds positions. **Failure case:** the rejection-following plan hit its stop when positive momentum fired — an honest plan still losing, taken without regret.
+- **Rows 87–88:** members-only levels ("Timeless Trading Secrets"); unavailable, not read, not bypassed.
+
+Corrections recorded per Jarvis review (2026-12-15): rows 81 and 85 are the same lesson (85 is the English auto-dub referenced in row 81) — **7 distinct lessons studied** across the 8 transcript-read rows. The "~1,642 videos" channel figure remains an unverified third-party estimate and is **not** a verified denominator for coverage claims.
+
+---
+
 ## Overnight concept records (added 2026-12-11 night)
 
 Concept records created in `docs/concepts/` for **17 new concepts**, joining the 3 records from earlier on 2026-12-11 (TRAP-01, OPEN-01, LINE-01) for **20 concept records / 20 draft lessons** total. Draft lesson pages live in `blog/` under the same codes; all are drafts awaiting Satish's dictation and review-gate scores.
