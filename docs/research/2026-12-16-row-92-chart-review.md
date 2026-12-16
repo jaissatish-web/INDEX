@@ -14,10 +14,13 @@ TradingView (in.tradingview.com) chart of NSE Nifty Bank Index, 1-minute candles
 
 At 3:25 he says a rejection came there; in the rejection his loss limit got consumed and he had to take the trade into a loss. This is retrospective narration of the move, delivered while pointing at the marked area.
 
+## What would confirm the alignment
+
+- If a single candle could be identified whose high sits above 63,206.50 and whose close sits below it, the rejection would be pinned to one candle and the visual match with the narrator's marked area would be stronger. As recorded, the tie runs through his doodle markers instead, so no single candle is confirmed yet. Pinning one candle would not establish when the level line was drawn, and it would not by itself verify the reported loss.
+
 ## What would invalidate this interpretation
 
 - If the 63,206.50 line had been drawn/plotted on the chart only *after* the spike-and-close-back pattern completed, the "rejection at a pre-marked level" reading collapses into a level fitted to a completed move. The video's own timeline does not demonstrate when the line was placed.
-- If a single candle could be identified whose high and close both sit relative to 63,206.50 (high above, close below), the rejection would be pinned to one candle; as recorded, the tie runs through his doodle markers instead, so no single candle is confirmed.
 
 ## Outcome visibility
 

@@ -8,7 +8,7 @@
 
 ## Case 1 — condition stated before the outcome (0:47–1:02)
 
-On screen at ~0:50: a 1-minute "S&P BSE Sensex Index" chart with red axis labels 77,752.67 / 77,407.93 and teal 77,264.51 (live price) / 77,000.48, plus a hand-drawn concept flow ([Trade] → [Setup] → Price Action, with a "Profit" label).
+On screen at ~0:50: a 1-minute "S&P BSE Sensex Index" chart with red axis labels 77,752.67 / 77,407.93 and teal 77,264.51 (a price label visible in the recording, not a live quote) / 77,000.48, plus a hand-drawn concept flow ([Trade] → [Setup] → Price Action, with a "Profit" label).
 
 Paraphrase: he names a condition first — sellers are assumed to be sitting at a spot with their stop-loss there; for their stop to be hit, the market must give a breakout there; therefore the plan is to set the target up to that breakout and buy there. The named condition (seller-stop placement / breakout requirement) precedes the planned outcome (target to the breakout, buy there).
 
@@ -18,7 +18,7 @@ Marking per review decision: the sellers' stop diagram is narrated; the Sensex f
 
 On screen at ~8:17: the same Sensex chart covered in his doodles (circled T markers, Risk / R:R labels, circled Exit and S marks); the burned-in subtitle at that second carries the same line.
 
-Paraphrase: a trader enlarges quantity and shrinks the target ("the target I used to take here, I now take like this") and treats that as better accuracy. He says such accuracy has no benefit and warns against compromising there.
+Paraphrase: a trader enlarges quantity and moves the target to a nearer spot than the one he used to take, then treats the resulting hit-rate as better accuracy. He says such accuracy has no benefit and warns against compromising there.
 
 Marking per review decision: this is a warning about confusing accuracy with better results — it is **not** a failed-breakout case and must not be filed as one.
 
