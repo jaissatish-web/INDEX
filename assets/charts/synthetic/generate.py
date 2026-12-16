@@ -2,8 +2,9 @@
 # All data invented. No real market values, no dates.
 import os
 
-ROOT = r"C:/Users/dell/AppData/Local/hermes/cache/scratch/INDEX-audit"
-OUT = os.path.join(ROOT, "assets", "charts", "synthetic")
+# Portable: write the SVGs beside this script (assets/charts/synthetic/),
+# whatever checkout it lives in.
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 W, H = 800, 440
