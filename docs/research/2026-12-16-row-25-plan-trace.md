@@ -1,7 +1,7 @@
-# Row 25 plan trace — forward-looking conditional vs a later public recording
+# Row 25 plan trace — Neither candidate session triggered; intended session unresolved
 
 **Date filed:** 2026-12-16
-**Status:** NOT TRIGGERED
+**Status:** NOT TRIGGERED on both candidate sessions; intended session unresolved
 **Source (plan):** row 25, `dVCXZ1PXVYI` — "Weekly Market Analysis: Key Trends & Opportunities", published Sat 2026-09-26 13:27 IST, ~13:31 duration. <https://www.youtube.com/watch?v=dVCXZ1PXVYI>
 **Channel:** Intraday Hunter (<https://www.youtube.com/channel/UCJq6I2JomkH1V9Arzv9VKyg>)
 
@@ -14,6 +14,8 @@ On-screen at 7:40 the chart is TradingView, symbol NSE:BANKNIFTY ("Nifty Bank In
 ## Intended session
 
 The video was published Saturday 26 Sep 2026 (a weekend). Its own chart data stops at the "24" session boundary, so the conditional could target either the next uncharted session after the chart (Fri 25 Sep) or the next session after publication (Mon 28 Sep — Sunday is a holiday). The video never names a date. **The intended session stays UNRESOLVED.** Both candidate sessions were checked and the trigger verdict is the same for either one, but which session the conditional actually targeted cannot be established from the video or the upload sequence — the two readings are kept as separate findings.
+
+**Friday predates publication, so the video cannot count as a publicly issued Friday forecast.** The conditional was published Sat 26 Sep, after the Fri 25 Sep session had ended — at most it was a publicly issued forecast for Mon 28 Sep. The Fri 25 Sep reading below is a chart-data reading of the record, not a test of a public forecast.
 
 ## Public recordings checked for the intended session
 
@@ -34,13 +36,16 @@ Channel upload sequence around the window (newest first in the list): `mlKuAuR_U
 ## What the recording shows (reported separately)
 
 1. **Did the opening condition occur? — NO (recording view; officially verified below).** The live recording's watchlist reads BANKN 55,230.45 (−349.95, −0.63%) at 09:15:10 (<https://www.youtube.com/watch?v=KCZM3Q96m1w&t=8s>) and 55,146.35 (−434.05, −0.78%) at 09:15:42. Both snapshots imply the same previous close: 55,580.40. The market opened near that prior close and fell immediately ("open ho chuka hai… open hote hi giraavat", narrator's words paraphrased). These are first-minute quotes only — they show where price stood in the first minute, not the official open and not the full session (see the official verification section below).
-2. **Did price cross the level? — NO (recording view; settled by the official full-day high below).** Price opened near 55.6k, crashed through the prediction video's 55,200 / 55,000 supports within the first minute of the recording, and the next-day video (`5p9RdcrWy0k`, "Prediction For 29 SEP 2026") recaps Monday as continuous selling with fresh supports at 54,200 / 54,000 — i.e., the day closed far below the conditional zone.
+2. **Did price cross the level? — NO (recording view; settled by the official full-day high below).** Price opened near 55.6k and fell immediately. The two first-minute watchlist snapshots show no timestamped print of where the low was, so no claim is made that Monday crossed the prediction video's 55,200 / 55,000 supports within the first minute — that part is unverified from the recording. What is settled is the outcome level: the next-day video (`5p9RdcrWy0k`, "Prediction For 29 SEP 2026") recaps Monday as continuous selling with fresh supports at 54,200 / 54,000 — i.e., the day closed far below the conditional zone.
 3. **Fri 25 Sep reading (the other candidate): also NOT TRIGGERED.** The official NSE bhavcopy (below) gives Friday's open 55,373.75 and session high 55,762.60 — both far below the zone — so the condition never occurred on the Friday reading either. An earlier recording-only reading (Thursday's tab price 55,589.40, Friday's close inferred from watchlist arithmetic) is superseded by the official figures; note that a recording's tab price during the video is not proof of the official close, which is why the official source was checked.
 4. The live recording shows the narrator trading the flat/gap-down branch (put-side entries across indices, profit recaps ~1 lakh, exits) — that is his own trading, and per the trace rule candles alone cannot show whether the hypothetical call/futures buyers of the conditional ever cut their positions. Not claimed.
 
 ## Official open / high verification (permitted historical source)
 
-Per the review, the official open and session high for both candidate dates were verified from the **NSE daily indices bhavcopy** — a public, free official archive (no live feed, no paid data, no broker access). Source files `nsearchives.nseindia.com/content/indices/ind_close_all_25092026.csv` and `ind_close_all_28092026.csv`, row "Nifty Bank", fetched 2026-12-16:
+Per the review, the official open and session high for both candidate dates were verified from the **NSE daily indices bhavcopy** — a public, free official archive (no live feed, no paid data, no broker access). Both source files linked directly, row "Nifty Bank", fetched 2026-12-16:
+
+- Fri 25 Sep 2026 file: <https://nsearchives.nseindia.com/content/indices/ind_close_all_25092026.csv>
+- Mon 28 Sep 2026 file: <https://nsearchives.nseindia.com/content/indices/ind_close_all_28092026.csv>
 
 | Date | Official open | Official session high | Official low | Official close | vs the 56,650–56,750 zone |
 |---|---|---|---|---|---|
@@ -55,7 +60,9 @@ What this settles and what it does not:
 
 ## Conclusion
 
-The forward-looking conditional in row 25 is **NOT TRIGGERED**, now on official data: on both candidate dates the official open was far below the 56,650–56,750 zone and the official full-day high never reached the zone, so the condition never occurred on either reading and there is no hold-or-reverse sequence to compare. The two findings are kept separate: **the intended session remains UNRESOLVED**, while the trigger question is answered for each candidate date on verified official figures. No unverifiable upgrade is made. The comparison table in `2026-12-16-case-comparison.md` stays at rows 24 / 27 / 92.
+The forward-looking conditional in row 25 is **NOT TRIGGERED** on both candidate sessions: on both dates the official open was far below the 56,650–56,750 zone and the official full-day high never reached the zone, so the condition never occurred on either reading and there is no hold-or-reverse sequence to compare. The intended session remains **UNRESOLVED**, and since Friday predates publication the video cannot count as a publicly issued Friday forecast — at most it was issued for Monday. No unverifiable upgrade is made. The comparison table in `2026-12-16-case-comparison.md` stays at rows 24 / 27 / 92.
+
+**What this case is and is not:** it is a useful example of a condition that did not occur. It is **not** a test of what would have happened if the condition had occurred — nothing here measures the zone's hold-or-reverse behavior, because price never traded near it on either candidate date.
 
 ## Gaps / caveats
 
