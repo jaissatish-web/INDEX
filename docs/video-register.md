@@ -47,10 +47,10 @@ Titles and facts only. No transcript text, screenshots, thumbnails, or other cop
 |---:|---|---|---|---|---|---|
 | 1 | [Early Entry vs Late Entry: आपके लिए कौन सी सही है? Stock Market Entry Strategy](https://www.youtube.com/watch?v=K9aPIvP5nfc) | — | — | Entry Timing | ENTRY-01 | Members-only — not read (checked 2026-12-11) |
 | 2 | [Right Entry in Intraday Trading –Perfect Entry कैसे लें?](https://www.youtube.com/watch?v=LQGBATpIakA) | — | — | Entry Timing | ENTRY-02 | Members-only — not read (checked 2026-12-11) |
-| 3 | Master Advanced Analysis: How to Predict Price Targets in Intraday \| Part-8 | — | — | Exit & Booking | EXIT-01 | Catalogued (title only) |
-| 4 | Master Advanced Analysis: Unlocking the Secret of Flat Opening \| Part-7 | — | — | The Open | OPEN-01 | Catalogued (title only) |
-| 5 | How to Handle Extreme Stock Market Highs & Lows \| Chart Analysis | — | — | Key Lines | KEY-01 | Catalogued (title only) |
-| 6 | How to Analyze session Recap | — | — | Momentum & Confusion | MOM-01 | Catalogued (title only) |
+| 3 | Master Advanced Analysis: How to Predict Price Targets in Intraday \| Part-8 | — | — | Exit & Booking | EXIT-01 | Unresolved — no public channel-owned match found (searched 2026-12-16; no reason assumed) |
+| 4 | Master Advanced Analysis: Unlocking the Secret of Flat Opening \| Part-7 | — | — | The Open | OPEN-01 | Unresolved — no public channel-owned match found (searched 2026-12-16; no reason assumed) |
+| 5 | How to Handle Extreme Stock Market Highs & Lows \| Chart Analysis | — | — | Key Lines | KEY-01 | Unresolved — no public channel-owned match found (searched 2026-12-16; no reason assumed) |
+| 6 | How to Analyze session Recap | — | — | Momentum & Confusion | MOM-01 | Unresolved — no public channel-owned match found (searched 2026-12-16; no reason assumed) |
 | 7 | [What Happens to the Market When SL Is Hit or Created?](https://www.youtube.com/watch?v=m79HfFq8ibY) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
 | 8 | [The SL Hunting Trap: How Big Money Fuels the Next Big Move!](https://www.youtube.com/watch?v=WKI6fGV8JAs) | 16 May 2026 | 17K | Trapped Crowd | TRAP-01 | Transcript read (public, 2026-12-11) |
 | 9 | [RULES OF SL-HUNTING BY INTRADAY HUNTER](https://www.youtube.com/watch?v=GXaiEw-_9p0) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
@@ -58,27 +58,29 @@ Titles and facts only. No transcript text, screenshots, thumbnails, or other cop
 | 11 | [RULES OF SL-HUNTING PART 3 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=Yv00Jfg8Yyg) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
 | 12 | [RULES OF SL-HUNTING PART 4 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=PvaI_ByD4Us) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
 | 13 | [RULES OF SL-HUNTING PART 5 BY INTRADAY HUNTER](https://www.youtube.com/watch?v=52lHGb0_TV8) | — | — | Trapped Crowd | TRAP-01 | Members-only — not read |
-| 14 | How Market or Operator Trap Buyer and Seller Position By Intraday Hunter | ~2023 | 77K | Trapped Crowd | TRAP-02 | Catalogued (title only) |
-| 15 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING | 30 Jan 2022 | 168K | Risk & Survival | RISK-01 | Catalogued (title only) |
-| 16 | HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING (second video, same title) | 6 Feb 2022 | 104K | Risk & Survival | RISK-01 | Catalogued (title only) |
-| 17 | How to Trade in Stock Market Using Stoploss | ~2022 | 89K | Risk & Survival | RISK-01 | Catalogued (title only) |
-| 18 | Price Action Trading Masterclass By Intraday Hunter | 27 Feb 2022 | 157K | Momentum & Confusion | MOM-02 | Catalogued (title only) |
-| 19 | How To Use My Intraday Trading Setup By Intraday Hunter | 24 Apr 2022 | 114K | Entry Timing | ENTRY-03 | Catalogued (title only) |
-| 20 | HOW TO FIND CHART PATTERNS IN LIVE MARKET \| BEGINNER'S GUIDE | 9 Jan 2022 | 97K | Momentum & Confusion | MOM-03 | Catalogued (title only) |
-| 21 | How to Trade with Opening and Closing Prices by Intraday Hunter | ~2023 | 79K | The Open | OPEN-02 | Catalogued (title only) |
-| 22 | GANN SQUARE OF NINE INTRADAY TRADING STRATEGY FOR BEGINNERS | ~2022 | 78K | Key Lines | KEY-02 | Catalogued (title only) |
-| 23 | How I Plan a Single Trade for intraday Trading By Intraday Hunter | ~2023 | 76K | Entry Timing | ENTRY-04 | Catalogued (title only) |
-| 24 | How to Plan a Trade Before You Enter | ~Sep 2026 | 15K | Entry Timing | ENTRY-04 | Catalogued (title only) |
-| 25 | 🔍 Weekly Market Analysis: Key Trends & Opportunities | ~Oct 2026 | 15K | Momentum & Confusion | MOM-04 | Catalogued (title only) |
-| 26 | 📊 Time vs Process: What Really Matters? \| Weekly Analysis | ~Sep 2026 | 15K | Mindset | MIND-01 | Catalogued (title only) |
-| 27 | Trading का Weekly Recap Step 2 Step By Intraday Hunter | — | — | Momentum & Confusion | MOM-01 | Catalogued (title only) |
-| 28 | 💡 The Real Benefits of Chart Trading \| Trade Smarter | ~Oct 2026 | 16K | Key Lines | KEY-03 | Catalogued (title only) |
-| 29 | The Power of an Edge in Trading \| How It Actually Works | ~Oct 2026 | 21K | Risk & Survival | RISK-02 | Catalogued (title only) |
-| 30 | The Hidden Mistakes Behind Trading Losses \| By Intraday Hunter | ~6 Dec 2026 | 16K | Mindset | MIND-02 | Catalogued (title only) |
-| 31 | Why Traders Lose Money at All-Time Highs — Psychology & Strategy | — | 11,864 | Mindset | MIND-03 | Catalogued (title only) |
-| 32 | How to Take Quick Trade Decisions Without Panic or Fear | — | 12,113 | Mindset | MIND-04 | Catalogued (title only) |
-| 33 | How to Progress in Trading Over Time \|\| By Intraday Hunter | — | 14,617 | Mindset | MIND-05 | Catalogued (title only) |
-| 34 | HOW TO INCREASE PROFIT \| MANAGE PSYCHOLOGY AND PATIENCE \| BECOME A SUCCESSFUL TRADER \| INTRADAY | ~2022 | 76K | Mindset | MIND-06 | Catalogued (title only) |
+| 14 | [How Market or Operator Trap Buyer and Seller Position By Intraday Hunter](https://www.youtube.com/watch?v=37Fh2gDpBxA) | 3 Jul 2022 | 77K | Trapped Crowd | TRAP-02 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 15 | [HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING](https://www.youtube.com/watch?v=rz5tQaWLfgo) | 30 Jan 2022 | 168K | Risk & Survival | RISK-01 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 16 | [HOW TO FIND STOPLOSS IN STOCK MARKET \| PRICE ACTION TRADING (second video, same title)](https://www.youtube.com/watch?v=9wGgKx2xYMg) | 6 Feb 2022 | 104K | Risk & Survival | RISK-01 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 17 | [How to Trade in Stock Market Using Stoploss](https://www.youtube.com/watch?v=QNGxHWPC-rQ) | 13 Feb 2022 | 89K | Risk & Survival | RISK-01 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 18 | [Price Action Trading Masterclass By Intraday Hunter](https://www.youtube.com/watch?v=2lkbhXYXyrU) | 27 Feb 2022 | 157K | Momentum & Confusion | MOM-02 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 19 | [How To Use My Intraday Trading Setup By Intraday Hunter](https://www.youtube.com/watch?v=xGcbcBeMHHE) | 24 Apr 2022 | 114K | Entry Timing | ENTRY-03 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 20 | [HOW TO FIND CHART PATTERNS IN LIVE MARKET \| BEGINNER'S GUIDE](https://www.youtube.com/watch?v=h2PMw2aO5Rc) | 9 Jan 2022 | 97K | Momentum & Confusion | MOM-03 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 21 | How to Trade with Opening and Closing Prices by Intraday Hunter | ~2023 | 79K | The Open | OPEN-02 | Likely duplicate of row 85 (only public title match = jPuXxt5bUTc, row 85's dub). Kept for traceability; no second ID, not counted as a separate lesson (Jarvis decision 2026-12-16) |
+| 22 | [GANN SQUARE OF NINE INTRADAY TRADING STRATEGY FOR BEGINNERS](https://www.youtube.com/watch?v=fO00Vw4vZyU) | 1 Jan 2022 | 78K | Key Lines | KEY-02 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 23 | [How I Plan a Single Trade for intraday Trading By Intraday Hunter](https://www.youtube.com/watch?v=6RtWjwDoqN0) | 14 May 2023 | 76K | Entry Timing | ENTRY-04 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 24 | [How to Plan a Trade Before You Enter](https://www.youtube.com/watch?v=HkJ2PdmpPc8) | 30 Aug 2026 | 15K | Entry Timing | ENTRY-04 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 25 | [🔍 Weekly Market Analysis: Key Trends & Opportunities](https://www.youtube.com/watch?v=dVCXZ1PXVYI) | 26 Sep 2026 | 15K | Momentum & Confusion | MOM-04 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 26 | [📊 Time vs Process: What Really Matters? \| Weekly Analysis](https://www.youtube.com/watch?v=3NgY1QjfDdg) | 6 Sep 2026 | 15K | Mindset | MIND-01 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 27 | [Trading का Weekly Recap Step 2 Step By Intraday Hunter](https://www.youtube.com/watch?v=yRITNBXsAXY) | 3 May 2026 | — | Momentum & Confusion | MOM-01 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 28 | [💡 The Real Benefits of Chart Trading \| Trade Smarter](https://www.youtube.com/watch?v=DNb7XmCK7C8) | 4 Oct 2026 | 16K | Key Lines | KEY-03 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 29 | [The Power of an Edge in Trading \| How It Actually Works](https://www.youtube.com/watch?v=uC4PeLdGFmo) | 13 Sep 2026 | 21K | Risk & Survival | RISK-02 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 30 | [The Hidden Mistakes Behind Trading Losses \| By Intraday Hunter](https://www.youtube.com/watch?v=Y2itDc2lHCc) | 6 Dec 2026 | 16K | Mindset | MIND-02 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 31 | [Why Traders Lose Money at All-Time Highs — Psychology & Strategy](https://www.youtube.com/watch?v=9gcKTGcHN8w) | 30 Nov 2025 | 11,864 | Mindset | MIND-03 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 32 | [How to Take Quick Trade Decisions Without Panic or Fear](https://www.youtube.com/watch?v=0lWj6kaDpFU) | 4 Jan 2026 | 12,113 | Mindset | MIND-04 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 33 | [How to Progress in Trading Over Time \|\| By Intraday Hunter](https://www.youtube.com/watch?v=DOe17juqG2Y) | 21 Dec 2025 | 14,617 | Mindset | MIND-05 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+| 34 | [HOW TO INCREASE PROFIT \| MANAGE PSYCHOLOGY AND PATIENCE \| BECOME A SUCCESSFUL TRADER \| INTRADAY](https://www.youtube.com/watch?v=8SPKMfAlCLY) | 18 Dec 2021 | 76K | Mindset | MIND-06 | Catalogued (title only); ID + exact date recovered, watch-page verified 2026-12-16 |
+
+**ID-recovery batch (2026-12-16, Jarvis-ordered):** 25 no-ID teaching/weekly rows checked via channel-scoped public search (channel UCJq6I2JomkH1V9Arzv9VKyg) plus global YouTube search; **20 IDs + exact watch-page dates recovered** (rows 14–20, 22–34), every candidate re-verified on its own watch page (exact title, exact publish date, channel ID match, public playback). Rows 15/16 are two different same-title videos, disambiguated by register view counts + exact dates. Row 21 = likely duplicate of row 85, kept for traceability, no second ID. Rows 3–6 unresolved — no public channel-owned match found; left open with no reason assumed. A URL match does **not** count as a transcript or chart review; statuses above stay "Catalogued (title only)".
 
 ## Evening Plan
 Daily next-day branch plans for Nifty / Bank Nifty / Sensex. Concept group is provisional (The Open) until transcripts confirm the day's actual read.
