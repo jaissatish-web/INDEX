@@ -13,13 +13,13 @@ On-screen at 7:40 the chart is TradingView, symbol NSE:BANKNIFTY ("Nifty Bank In
 
 ## Intended session
 
-The video was published Saturday 26 Sep 2026 (a weekend). Its own chart data stops at the "24" session boundary, so the conditional could target either the next uncharted session after the chart (Fri 25 Sep) or the next session after publication (Mon 28 Sep — Sunday is a holiday). The video never names a date. **Both candidates were checked and resolved the same way, so the ambiguity does not change the result.**
+The video was published Saturday 26 Sep 2026 (a weekend). Its own chart data stops at the "24" session boundary, so the conditional could target either the next uncharted session after the chart (Fri 25 Sep) or the next session after publication (Mon 28 Sep — Sunday is a holiday). The video never names a date. **The intended session stays UNRESOLVED.** Both candidate sessions were checked and the trigger verdict is the same for either one, but which session the conditional actually targeted cannot be established from the video or the upload sequence — the two readings are kept as separate findings.
 
 ## Public recordings checked for the intended session
 
 Channel upload sequence around the window (newest first in the list): `mlKuAuR_U2I` "Prediction For 25 SEP 2026" → `Y0tPI9uWJVU` "Live Bank Nifty Option Trading" (uploaded 2026-09-25) → `dVCXZ1PXVYI` (row 25, 26 Sep) → `lLE8gqRk_Qk` "Live Crypto Trading 27 SEP 2026" (**members-only, excluded**) → `E55DWhSiEW4` "Prediction For 28 SEP 2026" (uploaded 2026-09-27) → `KCZM3Q96m1w` "Live Bank Nifty Option Trading" (uploaded 2026-09-28) → `5p9RdcrWy0k` "Prediction For 29 SEP 2026".
 
-- `E55DWhSiEW4` — "Nifty & Bank nifty | SENSEX Analysis | Prediction For 28 SEP 2026", 2:08, public: <https://www.youtube.com/watch?v=E55DWhSiEW4>. Restates the same two-branch plan (flat/gap-down → selling-side setup; gap-up with immediate positive momentum → buying-side setup) and gives Bank Nifty levels 56,000 / 55,800 (resistances) and 55,200 / 55,000 (supports) at ~0:55. The 56,750 / 700 / 650 numbers do not reappear.
+- `E55DWhSiEW4` — "Nifty & Bank nifty | SENSEX Analysis | Prediction For 28 SEP 2026", 2:08, public: <https://www.youtube.com/watch?v=E55DWhSiEW4>. Restates the same two-branch plan (flat/gap-down → selling-side setup; gap-up with immediate positive momentum → buying-side setup) and gives Bank Nifty levels 56,000 / 55,800 (resistances) and 55,200 / 55,000 (supports) at ~0:55. The 56,750 / 700 / 650 numbers do not reappear. **This is a separate plan, not confirmation of row 25's conditional:** different video, different levels; it neither restates nor corroborates the 56,750 / 700 / 650 open-zone condition.
 - `KCZM3Q96m1w` — "Live Bank Nifty Option Trading", 7:46, public, uploaded Mon 28 Sep 2026: <https://www.youtube.com/watch?v=KCZM3Q96m1w>. This is the live recording of the 28 Sep session.
 
 ## Match checks (per the trace order)
@@ -33,18 +33,33 @@ Channel upload sequence around the window (newest first in the list): `mlKuAuR_U
 
 ## What the recording shows (reported separately)
 
-1. **Did the opening condition occur? — NO.** The live recording's watchlist reads BANKN 55,230.45 (−349.95, −0.63%) at 09:15:10 (<https://www.youtube.com/watch?v=KCZM3Q96m1w&t=8s>) and 55,146.35 (−434.05, −0.78%) at 09:15:42. Both snapshots imply the same previous close: 55,580.40. The market opened near that prior close and fell immediately ("open ho chuka hai… open hote hi giraavat", narrator's words paraphrased) — it never came near 56,650–56,750, roughly 1,070 points above. The conditional open never happened.
-2. **Did price cross the level? — NO, and it never got close.** Price opened near 55.6k, crashed through the prediction video's 55,200 / 55,000 supports within the first minute of the recording, and the next-day video (`5p9RdcrWy0k`, "Prediction For 29 SEP 2026") recaps Monday as continuous selling with fresh supports at 54,200 / 54,000 — i.e., the day closed far below the conditional zone. The zone was not crossed in either direction.
-3. **Fri 25 Sep reading (the other candidate): also NOT TRIGGERED.** Thursday 24 Sep's close was 55,589.40 (visible as the BANKNIFTY tab price in row 25's own frame at 7:40), and Friday traded flat near it, closing 55,580.40 (implied by the 28-Sep live watchlist arithmetic). Friday's session stayed ~1,000 points below the zone all day.
+1. **Did the opening condition occur? — NO (recording view; officially verified below).** The live recording's watchlist reads BANKN 55,230.45 (−349.95, −0.63%) at 09:15:10 (<https://www.youtube.com/watch?v=KCZM3Q96m1w&t=8s>) and 55,146.35 (−434.05, −0.78%) at 09:15:42. Both snapshots imply the same previous close: 55,580.40. The market opened near that prior close and fell immediately ("open ho chuka hai… open hote hi giraavat", narrator's words paraphrased). These are first-minute quotes only — they show where price stood in the first minute, not the official open and not the full session (see the official verification section below).
+2. **Did price cross the level? — NO (recording view; settled by the official full-day high below).** Price opened near 55.6k, crashed through the prediction video's 55,200 / 55,000 supports within the first minute of the recording, and the next-day video (`5p9RdcrWy0k`, "Prediction For 29 SEP 2026") recaps Monday as continuous selling with fresh supports at 54,200 / 54,000 — i.e., the day closed far below the conditional zone.
+3. **Fri 25 Sep reading (the other candidate): also NOT TRIGGERED.** The official NSE bhavcopy (below) gives Friday's open 55,373.75 and session high 55,762.60 — both far below the zone — so the condition never occurred on the Friday reading either. An earlier recording-only reading (Thursday's tab price 55,589.40, Friday's close inferred from watchlist arithmetic) is superseded by the official figures; note that a recording's tab price during the video is not proof of the official close, which is why the official source was checked.
 4. The live recording shows the narrator trading the flat/gap-down branch (put-side entries across indices, profit recaps ~1 lakh, exits) — that is his own trading, and per the trace rule candles alone cannot show whether the hypothetical call/futures buyers of the conditional ever cut their positions. Not claimed.
+
+## Official open / high verification (permitted historical source)
+
+Per the review, the official open and session high for both candidate dates were verified from the **NSE daily indices bhavcopy** — a public, free official archive (no live feed, no paid data, no broker access). Source files `nsearchives.nseindia.com/content/indices/ind_close_all_25092026.csv` and `ind_close_all_28092026.csv`, row "Nifty Bank", fetched 2026-12-16:
+
+| Date | Official open | Official session high | Official low | Official close | vs the 56,650–56,750 zone |
+|---|---|---|---|---|---|
+| Fri 25 Sep 2026 | 55,373.75 | 55,762.60 | 55,373.75 | 55,580.40 | open ~1,276 pts below the zone low; high ~887 pts below — zone never reached |
+| Mon 28 Sep 2026 | 55,347.80 | 55,390.10 | 54,437.70 | 54,471.65 | open ~1,302 pts below the zone low; high ~1,260 pts below — zone never reached |
+
+What this settles and what it does not:
+
+- The **official open rules out the opening condition on both candidate dates** — verified, not inferred. Friday's official close 55,580.40 matches the previous close implied by the Monday watchlist arithmetic, and Monday's official −1,108.75-point change confirms the same previous close, so the video-internal readings and the official data agree where they overlap.
+- The **official full-day high closes the "first-minute quotes don't prove the zone was never crossed later" gap**: the highest price traded in either session never came within ~880 points of the zone low. The zone was never reached on either day.
+- The official figures **do not resolve the intended session** — that stays unresolved.
 
 ## Conclusion
 
-The forward-looking conditional in row 25 is **NOT TRIGGERED**: in both candidate sessions the market opened near the prior close (~55.6k), never near the 56,650–56,750 zone, and the zone was never crossed, so there is no hold-or-reverse sequence to compare. No unverifiable upgrade is made. The comparison table in `2026-12-16-case-comparison.md` stays at rows 24 / 27 / 92.
+The forward-looking conditional in row 25 is **NOT TRIGGERED**, now on official data: on both candidate dates the official open was far below the 56,650–56,750 zone and the official full-day high never reached the zone, so the condition never occurred on either reading and there is no hold-or-reverse sequence to compare. The two findings are kept separate: **the intended session remains UNRESOLVED**, while the trigger question is answered for each candidate date on verified official figures. No unverifiable upgrade is made. The comparison table in `2026-12-16-case-comparison.md` stays at rows 24 / 27 / 92.
 
 ## Gaps / caveats
 
-- The video does not name the intended session; the chart-data end ("24") and the publication date (26 Sep) point to different next sessions. Both were checked; the verdict is the same either way.
-- Open/previous-close values are read from the recording's own watchlist and tab prices (arithmetic cross-checked across two snapshots), not from any external data source.
+- The video does not name the intended session; the chart-data end ("24") and the publication date (26 Sep) point to different next sessions. Both were checked on official figures; the trigger verdict is the same either way, but the intended session itself stays unresolved.
+- Open/previous-close values were first read from the recording's own watchlist and tab prices (arithmetic cross-checked across two snapshots); they are now superseded by the official NSE bhavcopy figures above, which they match where comparable.
 - Members-only content (`lLE8gqRk_Qk`, Live Crypto 27 SEP) was excluded per the audit rule; it is also a crypto session, not Bank Nifty.
-- No price feeds, no external data, no trading rule.
+- The only external source used is the free official NSE daily indices bhavcopy (public archive) — no live feeds, no paid data, no broker access. No trading rule.
