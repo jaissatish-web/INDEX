@@ -60,6 +60,20 @@ What is NOT verified (why this is not yet the clean look-alike):
    drawn line - only the replay price tag sits at that level.
 4. The green tag values are approximate (480p).
 
+## Closure (2026-12-16, per JARVIS / INDEX-STUDY / CLOSE THE LOOK-ALIKE SCAN)
+Scan CLOSED: four checked, one partial, no clean comparison. No further clip searching for this
+comparison.
+
+- Row 89 stays partial. The drawn line near 55,000 and the prior-day close 55,116.80 are different
+  levels. The frames suggest price moved above the prior close, but they do not verify two candle
+  closes beyond the drawn line.
+- Row 86 counts as what Hunter teaches about waiting for a candle close, not as visual verification
+  that a close actually happened in that clip.
+
+A short handoff for Satish (best timestamped examples to watch first, what each actually shows,
+biggest evidence gaps) is written separately from existing notes only:
+`2026-12-16-satish-handoff.md`.
+
 ## Bottom line
 Still no fully clean drawn-level look-alike (draw time unpinned, exact tags unreadable). Row 89's
 chart-time ~10:10-10:21 upward run across the narrator's black ~55,000 line, with following candles closing
