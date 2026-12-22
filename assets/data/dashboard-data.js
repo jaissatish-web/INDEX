@@ -53,3 +53,31 @@ window.DASHBOARD_DATA = {
     { date: "2026-12-22", perspective: "Evening: 25,500 battlefield/max-pain magnet; bounce buyers trapped above, fresh put defence 25,400/25,300. Satish view pending.", result: "Pending next session", lesson: "" }
   ]
 };
+
+/* Structured fields driving every dashboard panel (same 22 Dec summary numbers).
+   Daily update edits this file only: indices/walls above + fields below. */
+window.DASHBOARD_DATA.view = {
+  dateLabel: "22 Dec 2026",
+  verdict: "25,500 is the battlefield. Bounce buyers trapped above, fresh put defence below.",
+  heroSub: "Acceptance decides tomorrow — a hunt first is likely. Panic shorts near 25,250–25,300 were already squeezed; that fuel is spent.",
+  scale: { lo: 25000, hi: 26000, spot: 25465, battlefield: 25500, putDefence: 25400, freshCall: 25700, callWall: 26000, putWall: 25000 },
+  doors: [
+    { kind:"up", tag:"Door 1 · Relief", title:"↑ Reclaim", trigger:"25,500 → 25,667",
+      detail:"Accept above 25,500 and stay. Trapped bounce buyers get a relief exit. Fresh call wall at 25,700 (+82%) is where sellers defend next.",
+      invalidation:"rejection back below 25,500 — relief was only an exit." },
+    { kind:"flat", tag:"Door 2 · Magnet", title:"↔ Sideways", trigger:"25,400 – 25,667",
+      detail:"Max pain 25,500 pulls price like a magnet. Both sides bleed premium. Best discipline may be WAIT and protect capital.",
+      invalidation:"acceptance beyond 25,667 up or 25,333 down." },
+    { kind:"down", tag:"Door 3 · Pressure", title:"↓ Defence break", trigger:"25,400 → 25,333",
+      detail:"Accept below 25,400. Fresh put writers (+175%) become trapped fuel. Watch how fast they unwind toward 25,300 defence.",
+      invalidation:"quick reclaim of 25,500 — the break was a hunt." }
+  ],
+  oiHighlights: [
+    {label:"25,400 Put",pct:175,side:"put"},{label:"25,300 Put",pct:102,side:"put"},
+    {label:"25,700 Call",pct:82,side:"call"},{label:"25,500 Call",pct:45,side:"call"},
+    {label:"26,000 Call",pct:23,side:"call"},{label:"25,500 Put",pct:17,side:"put"}
+  ],
+  pcr: { low: 0.8, high: 0.95 },
+  ivData: { vix: 13.4, niftyIv: 10.9, niftyIvp: 27, bankIv: 14.4, bankIvp: 44 },
+  fiiDiiData: { fii: -2534, dii: 3331 }
+};
