@@ -216,6 +216,35 @@ main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:18px 16px 30px;min
  background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a1f15;font-weight:800;text-decoration:none}
 .btn-link:active{transform:scale(.97)}
 .pending{border:2px dashed rgba(216,185,120,.5);background:rgba(216,185,120,.06)}
+
+/* FII participant explorer */
+.fii-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+.fii-tabs button{min-height:52px;padding:10px 6px;border-radius:14px;cursor:pointer;border:1px solid var(--line);
+ background:var(--card);color:#dbe7dd;font-weight:800;font-size:15px}
+.fii-tabs button.active{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a1f15;border-color:transparent}
+.fii-tabs button:active{transform:scale(.97)}
+.fii-chart{width:100%;height:auto;display:block}
+.fii-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;
+ -webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.fii-table{width:100%;min-width:560px;border-collapse:collapse;font-size:15px}
+.fii-table th,.fii-table td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.fii-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.fii-table th:first-child,.fii-table td:first-child{text-align:left}
+.fii-table tbody tr:last-child td{border-bottom:0}
+.fii-table tr.latest{background:rgba(216,185,120,.10)}
+.fii-table td.net{font-family:"JetBrains Mono",monospace;font-weight:700}
+.badge{display:inline-block;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:800;border:1px solid}
+.badge.bear{background:rgba(224,101,90,.16);border-color:rgba(224,101,90,.5);color:#ffb3a7}
+.badge.bear-strong{background:#a83a30;border-color:#ff8a7a;color:#fff}
+.badge.bull{background:rgba(61,220,151,.14);border-color:rgba(61,220,151,.5);color:#8ff0c4}
+.badge.bull-strong{background:#147a4d;border-color:#3ddc97;color:#fff}
+.badge.flat{background:rgba(255,255,255,.07);border-color:var(--line);color:var(--muted)}
+@media(max-width:520px){.fii-table{min-width:0;font-size:14px}
+ .fii-table th,.fii-table td{padding:10px 6px}
+ .fii-table .badge{white-space:normal;text-align:center}
+ .fii-table-wrap{mask-image:none}
+ .fii-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fii-tabs.seg{grid-template-columns:repeat(4,minmax(0,1fr))}.fii-tabs.seg button{font-size:13.5px;padding:10px 2px}}
 footer{max-width:1080px;margin:0 auto;width:100%;padding:10px 16px 26px;color:var(--faint);font-size:14px}
 footer a{display:inline-flex;align-items:center;min-height:44px;padding:8px 6px}
 
@@ -333,6 +362,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;padding:8px 6px}
 </nav>
 
 <script src="assets/data/dashboard-data.js"></script>
+<script src="assets/data/fii-history.js"></script>
 <script>
 const D=window.DASHBOARD_DATA;
 const V=D.view;
@@ -545,23 +575,33 @@ iv:()=>`<div class="panel-head"><div class="eyebrow">IV &amp; VIX</div>
   <div class="meaning"><b>What it means:</b> ${D.iv.note} Cheap IV helps buyers only if a real move
   comes; in the sideways magnet, decay still wins.</div></div>`,
 
-fiidii:()=>`<div class="panel-head"><div class="eyebrow">FII / DII cash</div>
- <h2>${V.fiiDiiData.fii<0?"Foreign selling":"Foreign buying"}, domestic ${V.fiiDiiData.dii>0?"absorbing":"selling"}</h2>
- <p>Big-money cash flow for 22 Dec. DII buying was bigger than FII selling — dip buyers exist below.</p></div>
- <div class="card"><h3>Net cash flow (₹ crore)</h3>
-  <div class="diverge">
-   <div class="div-row"><span class="who">FII</span>
-    <span class="div-track"><span class="div-fill neg" style="width:${Math.abs(V.fiiDiiData.fii)/V.fiiDiiData.dii*50}%"></span></span>
-    <span class="amt down">${fmt(V.fiiDiiData.fii)}</span></div>
-   <div class="div-row"><span class="who">DII</span>
-    <span class="div-track"><span class="div-fill pos" style="width:50%"></span></span>
-    <span class="amt up">+${fmt(V.fiiDiiData.dii)}</span></div>
-  </div>
-  <div class="legend"><span><i class="sw-call"></i>Sold</span><span><i class="sw-put"></i>Bought</span>
-  <span>Net together: +₹${fmt(V.fiiDiiData.fii+V.fiiDiiData.dii)} Cr</span></div>
-  <div class="meaning"><b>What it means:</b> ${D.fiiDii.note} Flow is background support,
-  not a timing signal — the 25,500 fight still decides tomorrow.</div></div>`,
-
+fiidii:()=>`<div class="panel-head"><div class="eyebrow">FII / DII / Client / Pro · 1 month</div>
+ <h2>Who is positioned which way?</h2>
+ <p>20 trading days, 25 Nov–22 Dec 2026, Sensibull Summary Net / Change / View.
+ Pick a participant, pick a segment — trend chart and date table update together.</p></div>
+ <div class="tiles" id="fii-latest"></div>
+ <div class="card"><div class="eyebrow">1-month direction</div>
+  <h3 style="margin-top:6px">FII bearish position reduced, still bearish</h3>
+  <p class="muted">FII Index Options Net: <b>-3.93L</b> on 25 Nov → <b>-19.27L</b> on 27 Nov
+  (Strong Bearish) → <b>-4.99L</b> on 22 Dec (Medium Bearish). The extreme bearish crowd
+  has covered a lot, but FII is not bullish yet. Client Index Options mirror it:
+  +19.66L on 27 Nov → +2.27L on 22 Dec — client bullish crowd also reduced.</p>
+  <div class="meaning"><b>Cash, same 20 days:</b> FII net <b>-₹23,963 Cr</b> sold,
+  DII net <b>+₹59,070 Cr</b> bought. Latest 22 Dec: FII -₹2,534 Cr, DII +₹3,331 Cr —
+  domestic buying is absorbing foreign selling.</div></div>
+ <div class="card"><h3>Participant</h3>
+  <div class="fii-tabs" id="fii-who" role="group" aria-label="Participant"></div>
+  <h3>Segment</h3>
+  <div class="fii-tabs seg" id="fii-seg" role="group" aria-label="Segment"></div>
+  <p id="fii-status" class="small muted" aria-live="polite"></p><div id="fii-explorer"></div>
+  <p class="small muted" style="margin-top:12px">“—” means Sensibull showed no readable View label that day. Summary change is used consistently;
+  Sensibull History change definitions differ, so they are not mixed.</p></div>
+ <div class="card pending"><h3>Satish interpretation rule — to be added</h3>
+  <p class="muted">Satish will explain how he reads FII / DII / Client / Pro together.
+  That rule will be written here in his words.</p>
+  <div class="meaning"><b>Simple meaning for now:</b> Net shows the crowd's parked direction,
+  Change shows today's fresh move, View is Sensibull's label. Read all three together —
+  one day alone is noise, the 1-month trend is the story. Education only, not a tip.</div></div>`,
 psychology:()=>`<div class="panel-head"><div class="eyebrow">Psychology map</div>
  <h2>Parked. Trapped. Exit.</h2>
  <p>The human story behind every number on this dashboard.</p></div>
@@ -689,6 +729,83 @@ function renderChecks(){
     saved.length+" of "+CHECKS.length+" done"+(saved.length===CHECKS.length?" — evening preparation complete ✓":"");
 }
 renderChecks();
+
+/* FII participant explorer */
+(function(){
+ const H=window.FII_HISTORY; if(!H)return;
+ const rows=H.rows, latest=rows[rows.length-1];
+ const WHO=["FII","DII","Client","Pro"];
+ const SEG=[["indexFutures","Futures","Index Futures"],["indexOptions","Options","Index Options"],
+            ["call","Call","Call Options"],["put","Put","Put Options"]];
+ let who="FII",seg="indexOptions";
+ const badge=v=>{
+   if(!v||v==="—")return '<span class="badge flat" aria-label="No view label">—</span>';
+   const cls=/Strong Bearish/.test(v)?"bear-strong":/Bearish/.test(v)?"bear":
+             /Strong Bullish/.test(v)?"bull-strong":/Bullish/.test(v)?"bull":"flat";
+   return `<span class="badge ${cls}">${v}</span>`;};
+ const dLabel=d=>{const x=new Date(d+"T00:00:00");
+   return x.toLocaleDateString("en-IN",{day:"numeric",month:"short"});};
+ document.getElementById("fii-latest").innerHTML=WHO.map(w=>{
+   const r=latest[w].indexOptions;
+   return `<div class="tile ${r.net<0?"call":"put"}"><small>${w} · Index Options · ${dLabel(latest.date)}</small>
+    <div class="num">${r.netLabel}</div><p>${badge(r.view)}</p>
+    <p>Change ${r.changeLabel}</p></div>`;}).join("");
+ const whoEl=document.getElementById("fii-who"),segEl=document.getElementById("fii-seg");
+ whoEl.innerHTML=WHO.map(w=>`<button type="button" data-who="${w}">${w}</button>`).join("");
+ segEl.innerHTML=SEG.map(([id,short,full])=>
+   `<button type="button" data-seg="${id}" aria-label="${full}">${short}</button>`).join("");
+ function chart(){
+   const vals=rows.map(r=>r[who][seg].net);
+   const maxV=Math.max(...vals),minV=Math.min(...vals);
+   const max=Math.max(maxV,0),min=Math.min(minV,0),span=(max-min)||1;
+   const W=320,Ht=210,padT=30,padB=34,plot=Ht-padT-padB;
+   const zero=padT+(max/span)*plot,bw=W/rows.length;
+   const bars=vals.map((v,i)=>{
+     const h=Math.max(Math.abs(v)/span*plot,2),y=v>=0?zero-h:zero;
+     const fill=v>=0?"#3ddc97":"#e0655a",last=i===vals.length-1;
+     return `<rect x="${(i*bw+1.5).toFixed(1)}" y="${y.toFixed(1)}" width="${(bw-3).toFixed(1)}"
+       height="${h.toFixed(1)}" rx="2" fill="${fill}" ${last?'stroke="#ffe9b0" stroke-width="3"':""}>
+       <title>${dLabel(rows[i].date)}: ${rows[i][who][seg].netLabel}</title></rect>`;}).join("");
+   const segName=SEG.find(x=>x[0]===seg)[2];
+   return `<svg class="fii-chart" viewBox="0 0 ${W} ${Ht}" role="img"
+     aria-label="${who} ${segName} net trend, 25 November to 22 December 2026. Latest ${latest[who][seg].netLabel}.">
+     <line x1="0" x2="${W}" y1="${zero}" y2="${zero}" stroke="rgba(255,255,255,.45)" stroke-width="2"/>
+     ${bars}
+     <text x="4" y="20" fill="#aec6b4" font-size="13" font-weight="700">Max ${rows[vals.indexOf(maxV)][who][seg].netLabel} · Min ${rows[vals.indexOf(minV)][who][seg].netLabel}</text>
+     <text x="${W-4}" y="20" fill="#ffe9b0" font-size="13" font-weight="700" text-anchor="end">Latest ${latest[who][seg].netLabel}</text>
+     <text x="4" y="${Ht-12}" fill="#8fae9c" font-size="12.5">${dLabel(rows[0].date)}</text>
+     <text x="${W/2}" y="${Ht-12}" fill="#8fae9c" font-size="14" text-anchor="middle">${dLabel(rows[9].date)}</text>
+     <text x="${W-4}" y="${Ht-12}" fill="#8fae9c" font-size="14" text-anchor="end">${dLabel(latest.date)}</text>
+    </svg>
+    <div class="legend"><span><i class="sw-put"></i>Net positive</span>
+    <span><i class="sw-call"></i>Net negative</span><span>Gold outline = latest day</span></div>`;
+ }
+ function render(){
+   whoEl.querySelectorAll("button").forEach(b=>{
+     const on=b.dataset.who===who;b.classList.toggle("active",on);
+     b.setAttribute("aria-pressed",on);});
+   segEl.querySelectorAll("button").forEach(b=>{
+     const on=b.dataset.seg===seg;b.classList.toggle("active",on);
+     b.setAttribute("aria-pressed",on);});
+   const segName=SEG.find(x=>x[0]===seg)[2];
+   const trs=[...rows].reverse().map((r,i)=>{
+     const v=r[who][seg];
+     return `<tr${i===0?' class="latest"':""}><td>${dLabel(r.date)}</td>
+      <td class="net ${v.net<0?"down":"up"}">${v.netLabel}</td>
+      <td>${v.changeLabel}</td><td>${badge(v.view)}</td></tr>`;}).join("");
+   document.getElementById("fii-status").textContent=
+     who+" "+segName+" shown, latest "+latest[who][seg].netLabel;
+   document.getElementById("fii-explorer").innerHTML=
+    `<h3 style="margin-top:8px">${who} · ${segName} · Net trend (1 month)</h3>${chart()}
+     <h3 style="margin:20px 0 12px">${who} · ${segName} · Date table (2026)</h3>
+     <div class="fii-table-wrap" tabindex="0" aria-label="${who} ${segName} daily table, scrollable">
+     <table class="fii-table"><caption class="small muted" style="text-align:left;padding:10px 14px">${who} ${segName} daily net, change and view, newest first</caption><thead><tr><th scope="col">Date</th><th scope="col">Net</th><th scope="col">Change</th><th scope="col">View</th></tr></thead>
+     <tbody>${trs}</tbody></table></div>`;
+ }
+ whoEl.addEventListener("click",e=>{const b=e.target.closest("button");if(b){who=b.dataset.who;render();}});
+ segEl.addEventListener("click",e=>{const b=e.target.closest("button");if(b){seg=b.dataset.seg;render();}});
+ render();
+})();
 
 document.getElementById("top-meta").innerHTML=
  `<b>${V.dateLabel} evening</b> · Expiry ${D.indices.nifty.expiry} · Sensibull summary · Psychology first`;
